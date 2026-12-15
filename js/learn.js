@@ -1,6 +1,7 @@
 // Tryb nauki: jedno losowe pytanie z wybranego zakresu, od razu z prawidłową odpowiedzią.
 import { el, pick, questionsLabel, shuffle, store } from './util.js';
 import { letter, optionFromKey, optionList } from './options.js';
+import { reportButton } from './report.js';
 
 export function initLearn(root, data) {
   const { categories, decks } = data;
@@ -179,6 +180,7 @@ export function initLearn(root, data) {
       el('p', { text: q.why }));
     view.next.textContent = 'Następne pytanie';
     view.next.classList.remove('quiet');
+    view.next.after(reportButton(q));
   }
 
   function advance() {

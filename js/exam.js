@@ -1,6 +1,7 @@
 // Egzamin próbny: 40 pytań ze wszystkich kategorii i licznik czasu.
 import { el, formatTime, pick, questionsLabel, shuffle, store } from './util.js';
 import { letter, optionFromKey, optionList } from './options.js';
+import { reportButton } from './report.js';
 
 // Tak wygląda część pisemna egzaminu zawodowego MED.10.
 const QUESTIONS = 40;
@@ -207,7 +208,8 @@ export function initExam(root, { categories, decks }) {
         !ok && (answers[i] < 0 ? el('p', { class: 'bad', text: 'Brak odpowiedzi' }) : line('bad', 'Twoja odpowiedź:', answers[i])),
         line('good', ok ? 'Dobrze:' : 'Prawidłowa odpowiedź:', item.right),
         item.why && el('p', { text: item.why }),
-        el('p', { class: 'source' }, `${item.category} `, el('span', { text: item.deck })));
+        el('p', { class: 'source' }, `${item.category} `, el('span', { text: item.deck })),
+        reportButton({ ...item, correct: item.options[item.right], wrong: item.options.filter((_, n) => n !== item.right) }));
     }));
     const onlyWrong = el('input', { type: 'checkbox', onchange: () => review.classList.toggle('only-wrong', onlyWrong.checked) });
     const hasWrong = good < items.length;

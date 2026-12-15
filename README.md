@@ -4,6 +4,7 @@ Darmowa strona do nauki teorii przed egzaminem zawodowym MED.10 (technik masaży
 
 - **Nauka** – jedno losowe pytanie, po wyborze odpowiedzi od razu widać prawidłową. Zakres można zawęzić do wybranych prezentacji. Rozwiązane pytania nie wracają, dopóki nie skończy się pula.
 - **Egzamin** – 40 pytań ze wszystkich kategorii, 60 minut, próg 50%.
+- **Zgłoś błąd** – przycisk przy rozwiązanym pytaniu i w przeglądzie egzaminu. Przygotowuje treść zgłoszenia do udostępnienia, skopiowania albo dodania w [Issues](https://github.com/Bartmannn/teoretyczne-quizy/issues).
 
 Strona to zwykły HTML, CSS i JavaScript, bez bazy danych i bez budowania. Postęp zapisuje się tylko w przeglądarce użytkownika.
 
