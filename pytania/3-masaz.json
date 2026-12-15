@@ -1,0 +1,1989 @@
+{
+  "kategoria": "Masaż",
+  "prezentacje": [
+    {
+      "id": "teoria-masazu",
+      "nazwa": "1. Teoria masażu – wprowadzenie",
+      "pytania": [
+        {
+          "pytanie": "Kogo nazywa się ojcem masażu naukowego?",
+          "poprawna": "Johana Mezgera",
+          "bledne": [
+            "Ambrożego Paré",
+            "Pera Henrika Linga",
+            "Hipokratesa"
+          ],
+          "wyjasnienie": "Holender Mezger opracował system masażu z zasadami, wskazaniami i przeciwwskazaniami."
+        },
+        {
+          "pytanie": "Z kim wiąże się powstanie masażu szwedzkiego?",
+          "poprawna": "Z Perem Henrikiem Lingiem",
+          "bledne": [
+            "Z Elisabeth Dicke",
+            "Z Frédérickiem Leboyerem",
+            "Z Emilem Vodderem"
+          ],
+          "wyjasnienie": "Masaż szwedzki dał początek masażowi klasycznemu."
+        },
+        {
+          "pytanie": "Kto opracował manualny drenaż limfatyczny?",
+          "poprawna": "Emil Vodder",
+          "bledne": [
+            "Izydor Zabłudowski",
+            "Henry Head",
+            "Johan Mezger"
+          ],
+          "wyjasnienie": "Metoda powstała w latach 30. XX wieku."
+        },
+        {
+          "pytanie": "Strefy Heada to strefy zmian odruchowych występujące w:",
+          "poprawna": "skórze",
+          "bledne": [
+            "mięśniach",
+            "okostnej",
+            "tkance łącznej"
+          ],
+          "wyjasnienie": "Zmiany w mięśniach opisał Mackenzie, a w tkance łącznej Elisabeth Dicke."
+        },
+        {
+          "pytanie": "Strefy Mackenziego opisują powiązanie narządów wewnętrznych z:",
+          "poprawna": "mięśniami",
+          "bledne": [
+            "skórą",
+            "kośćmi",
+            "naczyniami chłonnymi"
+          ],
+          "wyjasnienie": "Choroba narządu może się objawiać wzmożonym napięciem mięśni unerwianych z tego samego segmentu rdzenia."
+        },
+        {
+          "pytanie": "W jakim kierunku wykonuje się masaż klasyczny kończyn?",
+          "poprawna": "Dosercowo",
+          "bledne": [
+            "Odsercowo",
+            "Wyłącznie poprzecznie",
+            "W dowolnym kierunku"
+          ],
+          "wyjasnienie": "Kierunek dosercowy wspomaga odpływ krwi żylnej i chłonki."
+        },
+        {
+          "pytanie": "Co oznacza zasada warstwowości w masażu klasycznym?",
+          "poprawna": "Przechodzenie od tkanek powierzchownych do głębokich",
+          "bledne": [
+            "Przechodzenie od tkanek głębokich do powierzchownych",
+            "Nakładanie kilku warstw środka poślizgowego",
+            "Masowanie tylko jednej warstwy tkanek w zabiegu"
+          ],
+          "wyjasnienie": "Tkanki głębokie opracowuje się dopiero po przygotowaniu warstw powierzchownych."
+        },
+        {
+          "pytanie": "Od której techniki zaczyna się i na której kończy masaż klasyczny?",
+          "poprawna": "Od głaskania",
+          "bledne": [
+            "Od rozcierania",
+            "Od ugniatania",
+            "Od oklepywania"
+          ],
+          "wyjasnienie": "Głaskanie przygotowuje i uspokaja pacjenta, rozprowadza środek poślizgowy i pozwala ocenić tkanki."
+        },
+        {
+          "pytanie": "Jakie jest tempo głaskania?",
+          "poprawna": "22–25 ruchów na minutę",
+          "bledne": [
+            "40–50 ruchów na minutę",
+            "60–100 ruchów na minutę",
+            "180–240 ruchów na minutę"
+          ],
+          "wyjasnienie": "40–50 ruchów to tempo ugniatania, 60–100 rozcierania, a 180–240 wstrząsania."
+        },
+        {
+          "pytanie": "Jakie jest tempo rozcierania?",
+          "poprawna": "60–100 ruchów na minutę",
+          "bledne": [
+            "10–15 ruchów na minutę",
+            "22–25 ruchów na minutę",
+            "100–300 ruchów na minutę"
+          ],
+          "wyjasnienie": "Głaskanie jest wolniejsze, a oklepywanie może sięgać 100–300 uderzeń na minutę."
+        },
+        {
+          "pytanie": "Na czym polega rozcieranie?",
+          "poprawna": "Na przesuwaniu skóry wraz z ręką względem głębszych tkanek",
+          "bledne": [
+            "Na ślizganiu się dłoni po skórze bez przesuwania tkanek",
+            "Na chwytaniu, unoszeniu i wyciskaniu mięśnia",
+            "Na serii krótkich, sprężystych uderzeń"
+          ],
+          "wyjasnienie": "Przesuwanie tkanek wytwarza dużo ciepła i silnie przekrwienie. Ślizganie się ręki po skórze to głaskanie."
+        },
+        {
+          "pytanie": "Która technika jest podstawowa w opracowaniu stawów, ścięgien i więzadeł?",
+          "poprawna": "Rozcieranie",
+          "bledne": [
+            "Oklepywanie",
+            "Ugniatanie",
+            "Wałkowanie"
+          ],
+          "wyjasnienie": "Rozcieranie uelastycznia torebki stawowe i więzadła oraz ułatwia wchłanianie obrzęków."
+        },
+        {
+          "pytanie": "Która technika polega na uchwyceniu, uniesieniu i wyciskaniu mięśnia?",
+          "poprawna": "Ugniatanie",
+          "bledne": [
+            "Głaskanie",
+            "Wibracja",
+            "Rozcieranie"
+          ],
+          "wyjasnienie": "Ugniatanie oddziałuje głównie na tkankę mięśniową i wymaga najwięcej siły."
+        },
+        {
+          "pytanie": "Jakie jest tempo ugniatania?",
+          "poprawna": "40–50 ruchów na minutę",
+          "bledne": [
+            "10–15 ruchów na minutę",
+            "100–300 ruchów na minutę",
+            "400–500 ruchów na minutę"
+          ],
+          "wyjasnienie": "Ugniatanie jest szybsze od głaskania, ale wolniejsze od rozcierania."
+        },
+        {
+          "pytanie": "Jaki jest cel ugniatania podłużnego?",
+          "poprawna": "Przepychanie produktów przemiany materii wyciśniętych z tkanek",
+          "bledne": [
+            "Wprowadzenie tkanek w drobne drgania",
+            "Pobudzenie zakończeń nerwowych uderzeniami",
+            "Rozciągnięcie torebki stawowej"
+          ],
+          "wyjasnienie": "Ugniatanie poprzeczne wyciska substancje z tkanek, a podłużne przesuwa je w kierunku serca."
+        },
+        {
+          "pytanie": "Jak działają uciski wykonywane jednocześnie obiema rękami?",
+          "poprawna": "Rozluźniająco",
+          "bledne": [
+            "Pobudzająco",
+            "Drażniąco",
+            "Obkurczająco"
+          ],
+          "wyjasnienie": "Uciski naprzemienne działają odwrotnie, czyli pobudzająco."
+        },
+        {
+          "pytanie": "W której technice kierunek ruchu może być dowolny?",
+          "poprawna": "W oklepywaniu",
+          "bledne": [
+            "W głaskaniu",
+            "W ugniataniu",
+            "W rozcieraniu podłużnym"
+          ],
+          "wyjasnienie": "Pozostałe techniki wykonuje się zgodnie z kierunkiem odpływu żylnego i chłonnego."
+        },
+        {
+          "pytanie": "W jakiej okolicy należy unikać oklepywania lub znacznie je złagodzić?",
+          "poprawna": "W okolicy nerek",
+          "bledne": [
+            "W okolicy ud",
+            "W okolicy pośladków",
+            "W okolicy łydek"
+          ],
+          "wyjasnienie": "Nerki słabo chronią żebra XI i XII oraz mięśnie grzbietu."
+        },
+        {
+          "pytanie": "Jak silne oklepywanie wpływa na naczynia krwionośne?",
+          "poprawna": "Rozszerza je",
+          "bledne": [
+            "Zwęża je",
+            "Nie działa na nie",
+            "Zamyka je na stałe"
+          ],
+          "wyjasnienie": "Słabe oklepywanie naczynia zwęża, a silne rozszerza, co powoduje wyraźne przekrwienie."
+        },
+        {
+          "pytanie": "Które oklepywanie tworzy poduszkę powietrzną między dłonią a ciałem?",
+          "poprawna": "Łyżeczkowe",
+          "bledne": [
+            "Miotełkowe",
+            "Karatowe",
+            "Pianino"
+          ],
+          "wyjasnienie": "Dłoń ułożona w łyżeczkę daje głuchy, niebolesny dźwięk. Stosuje się je m.in. na klatce piersiowej."
+        },
+        {
+          "pytanie": "Którą częścią dłoni wykonuje się oklepywanie karatowe?",
+          "poprawna": "Brzegiem łokciowym",
+          "bledne": [
+            "Opuszkami palców",
+            "Grzbietem dłoni",
+            "Kłębem kciuka"
+          ],
+          "wyjasnienie": "Opuszkami palców wykonuje się „pianino”."
+        },
+        {
+          "pytanie": "Czym charakteryzuje się wibracja?",
+          "poprawna": "Małą amplitudą i dużą częstotliwością drgań",
+          "bledne": [
+            "Dużą amplitudą i małą częstotliwością drgań",
+            "Dużą amplitudą i brakiem rytmu",
+            "Małą amplitudą i małą częstotliwością drgań"
+          ],
+          "wyjasnienie": "Duża amplituda przy małej częstotliwości to cechy wstrząsania, czyli roztrząsania."
+        },
+        {
+          "pytanie": "Którą wibrację stosuje się na punkty bolesne?",
+          "poprawna": "Stabilną",
+          "bledne": [
+            "Labilną",
+            "Podłużną",
+            "Okrężną"
+          ],
+          "wyjasnienie": "Wibracja labilna przesuwa się wzdłuż mięśnia lub nerwu i służy do rozluźniania."
+        },
+        {
+          "pytanie": "Kiedy najczęściej stosuje się wstrząsanie (roztrząsanie)?",
+          "poprawna": "Pod koniec masażu, po ugniataniu",
+          "bledne": [
+            "Na samym początku masażu",
+            "Przed wywiadem z pacjentem",
+            "Zamiast głaskania wstępnego"
+          ],
+          "wyjasnienie": "Wstrząsanie obniża napięcie mięśni i usprawnia krążenie obwodowe."
+        },
+        {
+          "pytanie": "Z ilu zabiegów składa się przeciętna seria masażu klasycznego?",
+          "poprawna": "Z 10",
+          "bledne": [
+            "Z 3",
+            "Z 30",
+            "Z 50"
+          ],
+          "wyjasnienie": "W stanach przewlekłych zleca się 15–20 zabiegów."
+        },
+        {
+          "pytanie": "O czym należy uprzedzić pacjenta przed serią masaży?",
+          "poprawna": "Po pierwszych 3–5 zabiegach może poczuć pozorne pogorszenie",
+          "bledne": [
+            "Każdy zabieg powinien być silnie bolesny",
+            "Poprawa wystąpi zawsze po pierwszym zabiegu",
+            "Między zabiegami nie wolno się ruszać"
+          ],
+          "wyjasnienie": "To przejściowa reakcja tkanek. Warto o niej powiedzieć, aby pacjent nie przerwał serii."
+        },
+        {
+          "pytanie": "Co oznacza zasada „primum non nocere”?",
+          "poprawna": "Po pierwsze nie szkodzić",
+          "bledne": [
+            "Po pierwsze uśmierzyć ból",
+            "Po pierwsze poznać przyczynę",
+            "Po pierwsze zachować tajemnicę"
+          ],
+          "wyjasnienie": "Zasada przypisywana Hipokratesowi obowiązuje wszystkich pracowników ochrony zdrowia."
+        },
+        {
+          "pytanie": "Jak długo trwa masaż krótkobodźcowy?",
+          "poprawna": "10–20 minut",
+          "bledne": [
+            "20–30 minut",
+            "35–45 minut",
+            "Ponad 60 minut"
+          ],
+          "wyjasnienie": "Daje głównie odczyn miejscowy i można go wykonywać codziennie. Masaż długobodźcowy trwa ponad 35 minut."
+        },
+        {
+          "pytanie": "Który masaż należy do grupy neuroodruchowych?",
+          "poprawna": "Segmentarny",
+          "bledne": [
+            "Izometryczny",
+            "Sportowy",
+            "Wirowy"
+          ],
+          "wyjasnienie": "Do tej grupy należą też masaż okostnowy, łącznotkankowy, punktowy i stref refleksyjnych."
+        }
+      ]
+    },
+    {
+      "id": "tok-masazu",
+      "nazwa": "2. Tok masażu klasycznego",
+      "pytania": [
+        {
+          "pytanie": "Z jakich części składa się tok masażu klasycznego?",
+          "poprawna": "Ze wstępnej, głównej i końcowej",
+          "bledne": [
+            "Z powierzchownej, głębokiej i stawowej",
+            "Z diagnostycznej, leczniczej i relaksacyjnej",
+            "Z wywiadu, dezynfekcji i odpoczynku"
+          ],
+          "wyjasnienie": "Część główna dzieli się na fazy: przygotowawczą, właściwą i utrwalającą."
+        },
+        {
+          "pytanie": "Od czego zaczyna się część wstępna masażu leczniczego?",
+          "poprawna": "Od zapoznania się ze skierowaniem lekarskim",
+          "bledne": [
+            "Od nałożenia środka poślizgowego",
+            "Od głaskania okolicy masowanej",
+            "Od wykonania ruchów biernych"
+          ],
+          "wyjasnienie": "Dopiero potem są wywiad, przygotowanie stanowiska, pacjenta i rąk."
+        },
+        {
+          "pytanie": "Na co najpierw nakłada się środek poślizgowy?",
+          "poprawna": "Na dłonie masażysty",
+          "bledne": [
+            "Na skórę pacjenta",
+            "Na prześcieradło",
+            "Na ręcznik papierowy"
+          ],
+          "wyjasnienie": "Na dłoniach środek się ogrzewa i łatwiej ocenić jego ilość."
+        },
+        {
+          "pytanie": "Co wykonuje się w fazie utrwalającej?",
+          "poprawna": "Ruchy bierne w stawach i ćwiczenia oddechowe",
+          "bledne": [
+            "Wywiad i pomiary linijne",
+            "Dezynfekcję stołu i kształtek",
+            "Próbę uczuleniową i oczyszczenie skóry"
+          ],
+          "wyjasnienie": "Faza utrwalająca zamyka część główną i ma wyciszyć pacjenta."
+        },
+        {
+          "pytanie": "Ile zwykle trwa część główna masażu klasycznego?",
+          "poprawna": "15–20 minut",
+          "bledne": [
+            "5–10 minut",
+            "40–50 minut",
+            "60–70 minut"
+          ],
+          "wyjasnienie": "Część wstępna trwa 5–10 minut, a końcowa około 5 minut."
+        },
+        {
+          "pytanie": "Co należy do części końcowej zabiegu?",
+          "poprawna": "Uzupełnienie dokumentacji",
+          "bledne": [
+            "Ocena palpacyjna tkanek przed masażem",
+            "Głaskanie wstępne",
+            "Masaż tkanek głębokich"
+          ],
+          "wyjasnienie": "W tej części pyta się też o samopoczucie, ustala kolejną wizytę i porządkuje stanowisko."
+        },
+        {
+          "pytanie": "W jakiej kolejności opracowuje się tkanki w fazie właściwej?",
+          "poprawna": "Najpierw powierzchowne, potem głębsze",
+          "bledne": [
+            "Najpierw głębsze, potem powierzchowne",
+            "Wyłącznie głębokie",
+            "W kolejności wybranej losowo"
+          ],
+          "wyjasnienie": "To praktyczne zastosowanie zasady warstwowości."
+        },
+        {
+          "pytanie": "Przed czym należy przestrzec pacjenta po masażu?",
+          "poprawna": "Przed gwałtownym oziębieniem tkanek",
+          "bledne": [
+            "Przed piciem wody",
+            "Przed odpoczynkiem w pozycji leżącej",
+            "Przed założeniem ciepłej odzieży"
+          ],
+          "wyjasnienie": "Rozgrzane i przekrwione tkanki są wrażliwe na nagłe wychłodzenie."
+        }
+      ]
+    },
+    {
+      "id": "kompetencje-masazysty",
+      "nazwa": "3. Kompetencje psychofizyczne masażysty",
+      "pytania": [
+        {
+          "pytanie": "Co jest przeciwwskazaniem dla masażysty do wykonania zabiegu?",
+          "poprawna": "Rany i zmiany skórne na dłoniach",
+          "bledne": [
+            "Wada wzroku korygowana okularami",
+            "Wzrost powyżej 190 cm",
+            "Leworęczność"
+          ],
+          "wyjasnienie": "Zmiany na skórze dłoni zagrażają higienie zabiegu zarówno pacjentowi, jak i masażyście."
+        },
+        {
+          "pytanie": "Dlaczego masażysta nie może nosić pierścionków i zegarka podczas zabiegu?",
+          "poprawna": "Są siedliskiem drobnoustrojów i mogą zranić pacjenta",
+          "bledne": [
+            "Zakłócają pracę aparatury medycznej",
+            "Zmniejszają siłę mięśni przedramienia",
+            "Reagują ze środkami poślizgowymi"
+          ],
+          "wyjasnienie": "Z tego samego powodu paznokcie powinny być krótkie i gładko spiłowane."
+        },
+        {
+          "pytanie": "Jak powinien wyglądać strój masażysty?",
+          "poprawna": "Wygodny uniform z krótkim rękawem i płaskie obuwie",
+          "bledne": [
+            "Uniform z długim rękawem i obuwie na obcasie",
+            "Dowolne ubranie codzienne i obuwie sportowe",
+            "Fartuch z długim rękawem i rękawiczki"
+          ],
+          "wyjasnienie": "Krótki rękaw ułatwia higienę rąk i nie krępuje ruchów."
+        },
+        {
+          "pytanie": "Jak daleko sięga strefa intymna człowieka?",
+          "poprawna": "Do około 50 cm",
+          "bledne": [
+            "Do około 120 cm",
+            "Do około 350 cm",
+            "Do około 500 cm"
+          ],
+          "wyjasnienie": "Do 120 cm sięga strefa indywidualna, a do około 350 cm społeczna."
+        },
+        {
+          "pytanie": "W której strefie przestrzennej pacjenta pracuje masażysta?",
+          "poprawna": "W intymnej",
+          "bledne": [
+            "W indywidualnej",
+            "W społecznej",
+            "W publicznej"
+          ],
+          "wyjasnienie": "Dlatego tak ważne są zgoda na dotyk, okrywanie ciała i wyjaśnianie kolejnych czynności."
+        },
+        {
+          "pytanie": "Dlaczego warto zapytać pacjenta o zgodę na dotyk?",
+          "poprawna": "Przyjście na zabieg nie oznacza zgody na każdy dotyk",
+          "bledne": [
+            "Bez pytania zabieg jest nieskuteczny",
+            "Pytanie zastępuje wywiad chorobowy",
+            "Pytanie zwalnia z prowadzenia dokumentacji"
+          ],
+          "wyjasnienie": "Zgoda buduje zaufanie i wyznacza granice, których naruszenie może przerwać terapię."
+        },
+        {
+          "pytanie": "Na czym polega zdrowa empatia w pracy masażysty?",
+          "poprawna": "Na rozumieniu pacjenta przy zachowaniu dystansu",
+          "bledne": [
+            "Na przejmowaniu emocji pacjenta jako własnych",
+            "Na unikaniu rozmowy o dolegliwościach",
+            "Na utrzymywaniu towarzyskich relacji z pacjentem"
+          ],
+          "wyjasnienie": "Utrata dystansu sprzyja zmęczeniu empatią i wypaleniu zawodowemu."
+        },
+        {
+          "pytanie": "Na czym skupia się model opieki skoncentrowany na pacjencie?",
+          "poprawna": "Na czynnikach biologicznych, psychicznych i społecznych",
+          "bledne": [
+            "Wyłącznie na chorym narządzie",
+            "Wyłącznie na wynikach badań obrazowych",
+            "Na liczbie wykonanych zabiegów"
+          ],
+          "wyjasnienie": "Drugi model skupia się tylko na chorobie i traktuje leczenie jako proces biologiczny."
+        },
+        {
+          "pytanie": "Jak masażysta może zapobiegać własnym przeciążeniom?",
+          "poprawna": "Regularnie ćwiczyć i dbać o ergonomię pracy",
+          "bledne": [
+            "Pracować zawsze po tej samej stronie stołu",
+            "Wykonywać techniki wyłącznie siłą rąk",
+            "Skracać przerwy między pacjentami"
+          ],
+          "wyjasnienie": "Praca masażysty obciąża kręgosłup, barki i stawy rąk, dlatego potrzebne są ćwiczenia wzmacniające i rozciągające."
+        }
+      ]
+    },
+    {
+      "id": "gabinet-masazu",
+      "nazwa": "4. Gabinet masażu",
+      "pytania": [
+        {
+          "pytanie": "Jaką powierzchnię powinien mieć jednostanowiskowy gabinet masażu?",
+          "poprawna": "12–16 m²",
+          "bledne": [
+            "4–6 m²",
+            "25–30 m²",
+            "35–40 m²"
+          ],
+          "wyjasnienie": "W gabinecie wielostanowiskowym na jedno stanowisko przypada 6 m²."
+        },
+        {
+          "pytanie": "Jaka powierzchnia przypada na jedno stanowisko w gabinecie wielostanowiskowym?",
+          "poprawna": "6 m²",
+          "bledne": [
+            "2 m²",
+            "12 m²",
+            "16 m²"
+          ],
+          "wyjasnienie": "Stanowiska powinny być oddzielone ściankami o wysokości co najmniej 2 m."
+        },
+        {
+          "pytanie": "Jaka temperatura powinna panować w gabinecie masażu?",
+          "poprawna": "20–22°C",
+          "bledne": [
+            "15–17°C",
+            "25–27°C",
+            "28–30°C"
+          ],
+          "wyjasnienie": "Dopuszczalne minimum to 18°C, a maksimum 24°C."
+        },
+        {
+          "pytanie": "Jaka powinna być wilgotność powietrza w gabinecie?",
+          "poprawna": "40–60%",
+          "bledne": [
+            "10–20%",
+            "20–30%",
+            "80–90%"
+          ],
+          "wyjasnienie": "Zbyt suche powietrze podrażnia śluzówki, a zbyt wilgotne sprzyja rozwojowi pleśni."
+        },
+        {
+          "pytanie": "Do jakiej wysokości ściana przy umywalce musi być pokryta zmywalnym materiałem?",
+          "poprawna": "Do co najmniej 1,6 m",
+          "bledne": [
+            "Do co najmniej 0,5 m",
+            "Do co najmniej 1,0 m",
+            "Do co najmniej 2,5 m"
+          ],
+          "wyjasnienie": "Materiał musi być też odporny na wilgoć."
+        },
+        {
+          "pytanie": "Jaka powinna być powierzchnia okien w gabinecie?",
+          "poprawna": "Co najmniej 10% powierzchni podłogi",
+          "bledne": [
+            "Co najmniej 2% powierzchni podłogi",
+            "Co najmniej 50% powierzchni podłogi",
+            "Dowolna, jeśli jest światło sztuczne"
+          ],
+          "wyjasnienie": "Dobre światło pozwala ocenić skórę pacjenta i jego reakcje."
+        },
+        {
+          "pytanie": "Gdzie wykonuje się próbę uczuleniową na środek wspomagający masaż?",
+          "poprawna": "W zgięciu łokciowym",
+          "bledne": [
+            "Na podeszwie stopy",
+            "Na wewnętrznej stronie dłoni",
+            "Na skórze karku"
+          ],
+          "wyjasnienie": "Skóra jest tam cienka i wrażliwa, więc szybko pokazuje reakcję."
+        },
+        {
+          "pytanie": "Po jakim czasie ocenia się próbę uczuleniową na maść lub żel w gabinecie?",
+          "poprawna": "Po 15 minutach",
+          "bledne": [
+            "Po 1 minucie",
+            "Po 3 godzinach",
+            "Po 48 godzinach"
+          ],
+          "wyjasnienie": "Zaczerwienienie, obrzęk, świąd lub pieczenie oznaczają, że środka nie wolno użyć."
+        },
+        {
+          "pytanie": "Do czego służą kształtki (wałki i kliny)?",
+          "poprawna": "Do rozluźnienia mięśni przez właściwe ułożenie ciała",
+          "bledne": [
+            "Do zwiększania siły ucisku dłoni masażysty",
+            "Do mierzenia zakresu ruchu w stawach",
+            "Do dezynfekcji powierzchni stołu"
+          ],
+          "wyjasnienie": "Kształtki zbliżają przyczepy mięśni, odciążają ciało i ułatwiają odpływ krwi żylnej."
+        },
+        {
+          "pytanie": "Który środek poślizgowy zalicza się do stałych?",
+          "poprawna": "Talk kosmetyczny",
+          "bledne": [
+            "Olejek",
+            "Emulsja",
+            "Mleczko"
+          ],
+          "wyjasnienie": "Olejki, emulsje i mleczka to środki płynne, a kremy i żele półpłynne."
+        },
+        {
+          "pytanie": "Jaki środek wybrać do masażu skóry suchej?",
+          "poprawna": "Natłuszczający",
+          "bledne": [
+            "Wysuszający",
+            "Na bazie alkoholu",
+            "Schładzający"
+          ],
+          "wyjasnienie": "Dobór środka zależy też od rodzaju masażu oraz upodobań pacjenta i masażysty."
+        },
+        {
+          "pytanie": "Ile środka poślizgowego użyć, gdy po masażu planujesz wetrzeć maść leczniczą?",
+          "poprawna": "Jak najmniej",
+          "bledne": [
+            "Jak najwięcej",
+            "Dwa razy więcej niż zwykle",
+            "Ilość nie ma znaczenia"
+          ],
+          "wyjasnienie": "Nadmiar poślizgu zmniejsza tarcie i utrudnia wprowadzenie środka wspomagającego."
+        },
+        {
+          "pytanie": "Jak powinien być ustawiony stół do masażu?",
+          "poprawna": "Z dostępem ze wszystkich stron",
+          "bledne": [
+            "Dłuższym bokiem przy ścianie",
+            "W rogu gabinetu",
+            "Zagłówkiem przy grzejniku"
+          ],
+          "wyjasnienie": "Dostęp z każdej strony pozwala pracować ergonomicznie po obu stronach pacjenta."
+        }
+      ]
+    },
+    {
+      "id": "organizacja-pracy",
+      "nazwa": "5. Organizacja pracy masażysty",
+      "pytania": [
+        {
+          "pytanie": "Co zrobić przed masażem z niemasowanymi częściami ciała pacjenta?",
+          "poprawna": "Okryć je",
+          "bledne": [
+            "Odsłonić je",
+            "Schłodzić je",
+            "Unieść je na klinach"
+          ],
+          "wyjasnienie": "Okrycie chroni przed wychłodzeniem i zapewnia poczucie intymności."
+        },
+        {
+          "pytanie": "O co poprosić pacjenta przed wstaniem ze stołu?",
+          "poprawna": "Aby chwilę posiedział z opuszczonymi nogami",
+          "bledne": [
+            "Aby wstał szybko, jednym płynnym ruchem",
+            "Aby wykonał kilka głębokich skłonów",
+            "Aby na chwilę wstrzymał oddech"
+          ],
+          "wyjasnienie": "To zapobiega zawrotom głowy wywołanym spadkiem ciśnienia przy zmianie pozycji."
+        },
+        {
+          "pytanie": "Która reakcja po masażu jest spodziewana i niegroźna?",
+          "poprawna": "Senność i uczucie ciepła",
+          "bledne": [
+            "Utrata przytomności",
+            "Duszność z bólem w klatce piersiowej",
+            "Nagły niedowład kończyny"
+          ],
+          "wyjasnienie": "Pacjent może też odczuwać zmęczenie lub przejściowe nasilenie bólu. Pozostałe objawy wymagają pilnej pomocy."
+        },
+        {
+          "pytanie": "Które dane powinna zawierać karta pacjenta?",
+          "poprawna": "Rozpoznanie choroby i rodzaj zabiegu",
+          "bledne": [
+            "Wysokość zarobków pacjenta",
+            "Wyznanie pacjenta",
+            "Markę użytego stołu"
+          ],
+          "wyjasnienie": "W karcie są także dane osobowe, adres i czas trwania zabiegu."
+        },
+        {
+          "pytanie": "Dlaczego trzeba zapytać pacjenta o leki przeciwbólowe?",
+          "poprawna": "Mogą zafałszować obraz dolegliwości",
+          "bledne": [
+            "Uniemożliwiają użycie oliwki",
+            "Zawsze wykluczają wykonanie masażu",
+            "Wydłużają czas zabiegu dwukrotnie"
+          ],
+          "wyjasnienie": "Pacjent po leku słabiej odczuwa ból, więc łatwiej o zbyt silny bodziec."
+        },
+        {
+          "pytanie": "Skąd powinna pochodzić siła masażysty podczas pracy?",
+          "poprawna": "Z pracy tułowia i nóg",
+          "bledne": [
+            "Z mięśni palców",
+            "Z mięśni przedramion",
+            "Z samych nadgarstków"
+          ],
+          "wyjasnienie": "Balansowanie ciałem na ugiętych nogach odciąża ręce i pozwala pracować przez wiele godzin."
+        },
+        {
+          "pytanie": "Jaką pozycję powinien przyjąć masażysta przy stole?",
+          "poprawna": "Wykrok z kręgosłupem w pozycji neutralnej",
+          "bledne": [
+            "Stopy złączone i pochylony tułów",
+            "Wyprostowane kolana i zgięta szyja",
+            "Stanie na jednej nodze"
+          ],
+          "wyjasnienie": "Pozycja wykroczna pozwala przenosić ciężar ciała i chroni kręgosłup."
+        },
+        {
+          "pytanie": "Jaki kąt w łokciach wskazuje właściwą wysokość stołu, gdy dłonie leżą na grzbiecie pacjenta?",
+          "poprawna": "135–140°",
+          "bledne": [
+            "60–70°",
+            "90–100°",
+            "175–180°"
+          ],
+          "wyjasnienie": "Ten sposób jest najdokładniejszy, bo uwzględnia wysokość leżącego pacjenta."
+        },
+        {
+          "pytanie": "Jaką wadę ma szeroki stół do masażu?",
+          "poprawna": "Bardziej obciąża kręgosłup terapeuty",
+          "bledne": [
+            "Jest mniej stabilny",
+            "Jest niewygodny dla pacjenta",
+            "Nie można go dezynfekować"
+          ],
+          "wyjasnienie": "Przy szerokim stole trzeba się mocniej pochylać. Typowa szerokość wynosi 50–80 cm."
+        },
+        {
+          "pytanie": "Co zrobić, gdy płyn zaleje instalację elektryczną stołu?",
+          "poprawna": "Natychmiast odłączyć stół od prądu",
+          "bledne": [
+            "Dokończyć zabieg i osuszyć stół",
+            "Włączyć podnoszenie stołu",
+            "Przykryć stół ręcznikiem"
+          ],
+          "wyjasnienie": "Zalanie grozi porażeniem prądem, dlatego najpierw odłącza się zasilanie."
+        },
+        {
+          "pytanie": "Co trzeba zrobić ze stołem przed każdym zabiegiem?",
+          "poprawna": "Zdezynfekować go i okryć prześcieradłem",
+          "bledne": [
+            "Rozgrzać go lampą Sollux",
+            "Natłuścić jego powierzchnię",
+            "Przenieść go razem z pacjentem"
+          ],
+          "wyjasnienie": "Po każdym zabiegu również dezynfekuje się stół i kształtki."
+        }
+      ]
+    },
+    {
+      "id": "masaz-izometryczny",
+      "nazwa": "9. Masaż izometryczny",
+      "pytania": [
+        {
+          "pytanie": "Na czym polega masaż izometryczny?",
+          "poprawna": "Na masowaniu mięśni napiętych izometrycznie",
+          "bledne": [
+            "Na masowaniu mięśni w trakcie ruchu",
+            "Na rozciąganiu mięśni rozluźnionych",
+            "Na uciskaniu punktów na okostnej"
+          ],
+          "wyjasnienie": "W skurczu izometrycznym rośnie napięcie mięśnia, ale jego długość się nie zmienia."
+        },
+        {
+          "pytanie": "Jaki jest główny cel masażu izometrycznego?",
+          "poprawna": "Zwiększenie masy i siły mięśni",
+          "bledne": [
+            "Zmniejszenie obrzęku limfatycznego",
+            "Poprawa perystaltyki jelit",
+            "Uspokojenie i ułatwienie snu"
+          ],
+          "wyjasnienie": "Mięśnie wzmacnia się bez obciążania organizmu wyczerpującymi ćwiczeniami."
+        },
+        {
+          "pytanie": "Co należy zrobić przed rozpoczęciem serii masaży izometrycznych?",
+          "poprawna": "Zmierzyć obwód masowanej części ciała",
+          "bledne": [
+            "Zmierzyć długość kończyny",
+            "Schłodzić masowane mięśnie",
+            "Wykonać próbę zatrzymania oddechu"
+          ],
+          "wyjasnienie": "Obwód mierzy się w dwóch miejscach, zawsze na tych samych poziomach, aby ocenić efekt."
+        },
+        {
+          "pytanie": "Ile faz ma masaż izometryczny?",
+          "poprawna": "3",
+          "bledne": [
+            "2",
+            "4",
+            "5"
+          ],
+          "wyjasnienie": "Są to fazy: przygotowawcza, właściwa i końcowa (rozluźniająca)."
+        },
+        {
+          "pytanie": "Jak wykonuje się fazę właściwą masażu izometrycznego?",
+          "poprawna": "Szybko i energicznie, na napiętych mięśniach",
+          "bledne": [
+            "Powoli i delikatnie, na rozluźnionych mięśniach",
+            "Wyłącznie głaskaniem, na mięśniach rozciągniętych",
+            "Tylko uciskiem punktowym, na przyczepach"
+          ],
+          "wyjasnienie": "Skurcz trwa 15–30 sekund. Po nim następuje 10–20 sekund przerwy z delikatną wibracją lub wstrząsaniem."
+        },
+        {
+          "pytanie": "Ile razy w jednym zabiegu powtarza się cykl skurczu i przerwy?",
+          "poprawna": "6–12 razy",
+          "bledne": [
+            "1–2 razy",
+            "20–25 razy",
+            "30–40 razy"
+          ],
+          "wyjasnienie": "Cała faza właściwa trwa 5–8 minut."
+        },
+        {
+          "pytanie": "Dlaczego na początku serii obwód kończyny może się zmniejszyć?",
+          "poprawna": "Ubywa podskórnej tkanki tłuszczowej",
+          "bledne": [
+            "Zanika tkanka mięśniowa",
+            "Zmniejsza się gęstość kości",
+            "Rozciągają się ścięgna"
+          ],
+          "wyjasnienie": "Siła mięśni w tym czasie już rośnie. Później obwód zaczyna się zwiększać."
+        },
+        {
+          "pytanie": "Co jest wskazaniem do masażu izometrycznego?",
+          "poprawna": "Osłabienie mięśni po zdjęciu gipsu",
+          "bledne": [
+            "Niepełny zrost kostny",
+            "Ostra niewydolność krążeniowa",
+            "Żylaki masowanej kończyny"
+          ],
+          "wyjasnienie": "Trzy pozostałe odpowiedzi to przeciwwskazania."
+        },
+        {
+          "pytanie": "Co jest przeciwwskazaniem do masażu izometrycznego?",
+          "poprawna": "Stwardnienie rozsiane",
+          "bledne": [
+            "Stan po długotrwałej akinezie",
+            "Osłabienie mięśni po urazie",
+            "Zanik mięśni z nieczynności"
+          ],
+          "wyjasnienie": "Przeciwwskazane są też zaniki mięśni pochodzenia neurologicznego i zmęczenie mięśni."
+        },
+        {
+          "pytanie": "Pacjent wykonuje pełny ruch, pokonując ciężar kończyny, ale bez oporu. Ile to punktów w skali Lovetta?",
+          "poprawna": "3",
+          "bledne": [
+            "1",
+            "2",
+            "4"
+          ],
+          "wyjasnienie": "Stopień 3 to 50% siły. Przy 2 potrzebne jest odciążenie, a przy 4 pacjent pokonuje pewien opór."
+        },
+        {
+          "pytanie": "Co oznacza 1 w skali Lovetta?",
+          "poprawna": "Ślad skurczu mięśnia bez ruchu",
+          "bledne": [
+            "Całkowity brak skurczu mięśnia",
+            "Ruch w odciążeniu",
+            "Ruch z pełnym oporem"
+          ],
+          "wyjasnienie": "Brak skurczu to 0, ruch w odciążeniu to 2, a ruch z pełnym oporem to 5."
+        },
+        {
+          "pytanie": "Jakiemu procentowi prawidłowej siły mięśnia odpowiada 4 w skali Lovetta?",
+          "poprawna": "75%",
+          "bledne": [
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "wyjasnienie": "Kolejne stopnie od 0 do 5 to: 0, 10, 25, 50, 75 i 100%."
+        }
+      ]
+    },
+    {
+      "id": "masaz-stawowy-okostnowy-lacznotkankowy",
+      "nazwa": "10. Masaż stawowy, okostnowy i łącznotkankowy",
+      "pytania": [
+        {
+          "pytanie": "Jak inaczej nazywa się masaż stawowy?",
+          "poprawna": "Centryfugalny",
+          "bledne": [
+            "Segmentarny",
+            "Izometryczny",
+            "Synkardialny"
+          ],
+          "wyjasnienie": "Masaż centryfugalny stosuje się głównie po urazach stawów, np. skręceniach i zwichnięciach."
+        },
+        {
+          "pytanie": "W jakim kierunku wykonuje się masaż stawowy?",
+          "poprawna": "W stronę szpary stawowej",
+          "bledne": [
+            "Wyłącznie odsercowo",
+            "Od szpary stawowej na zewnątrz",
+            "Wyłącznie poprzecznie do kończyny"
+          ],
+          "wyjasnienie": "Masaż prowadzi się zbieżnie, z użyciem środka poślizgowego."
+        },
+        {
+          "pytanie": "Kiedy po urazie można rozpocząć masaż stawowy?",
+          "poprawna": "Po ustąpieniu obrzęku i stanu zapalnego",
+          "bledne": [
+            "Bezpośrednio po urazie",
+            "W pierwszej dobie po urazie",
+            "Dopiero po roku od urazu"
+          ],
+          "wyjasnienie": "Stan bezpośrednio po urazie jest przeciwwskazaniem."
+        },
+        {
+          "pytanie": "Jaka jest kolejność faz masażu stawowego?",
+          "poprawna": "Wstępna, przygotowawcza, zasadnicza, utrwalająca",
+          "bledne": [
+            "Przygotowawcza, wstępna, utrwalająca, zasadnicza",
+            "Zasadnicza, wstępna, przygotowawcza, utrwalająca",
+            "Wstępna, zasadnicza, utrwalająca, przygotowawcza"
+          ],
+          "wyjasnienie": "Faza wstępna odciąża staw, przygotowawcza go przekrwia, w zasadniczej wprowadza się środek leczniczy, a w utrwalającej uruchamia staw."
+        },
+        {
+          "pytanie": "Jaki jest cel fazy wstępnej masażu stawowego?",
+          "poprawna": "Rozluźnienie mięśni i odciążenie stawu",
+          "bledne": [
+            "Wtarcie środka rozgrzewającego",
+            "Uruchomienie stawu ćwiczeniami",
+            "Schłodzenie okolicy stawu"
+          ],
+          "wyjasnienie": "Mięśnie opracowuje się w ustalonej kolejności, zaczynając od zginaczy i przywodzicieli."
+        },
+        {
+          "pytanie": "Co wykonuje się w fazie utrwalającej masażu stawowego?",
+          "poprawna": "Ćwiczenia uruchamiające staw",
+          "bledne": [
+            "Wklepywanie żelu leczniczego",
+            "Uciski okostnowe",
+            "Pomiar obwodu stawu"
+          ],
+          "wyjasnienie": "Faza utrwalająca trwa 5–10 minut."
+        },
+        {
+          "pytanie": "Co oceniamy, badając bierny zakres ruchu?",
+          "poprawna": "Ruch wykonywany przez terapeutę",
+          "bledne": [
+            "Ruch wykonywany samodzielnie przez pacjenta",
+            "Siłę mięśni w skali od 0 do 5",
+            "Ruch przeciwko oporowi terapeuty"
+          ],
+          "wyjasnienie": "Zakres bierny jest zwykle nieco większy od czynnego, bo nie ogranicza go siła mięśni."
+        },
+        {
+          "pytanie": "Ile wynosi prawidłowe zgięcie w stawie kolanowym?",
+          "poprawna": "130–150°",
+          "bledne": [
+            "70–90°",
+            "100–110°",
+            "170–180°"
+          ],
+          "wyjasnienie": "Wyprost w stawie kolanowym wynosi 0–3°."
+        },
+        {
+          "pytanie": "Ile wynosi prawidłowe zgięcie podeszwowe stopy?",
+          "poprawna": "45–50°",
+          "bledne": [
+            "15–20°",
+            "70–80°",
+            "5–10°"
+          ],
+          "wyjasnienie": "Zgięcie grzbietowe jest mniejsze i wynosi 15–20°."
+        },
+        {
+          "pytanie": "Na czym polega masaż okostnowy?",
+          "poprawna": "Na punktowym ucisku wybranych powierzchni kostnych",
+          "bledne": [
+            "Na przesuwaniu tkanki łącznej opuszkami palców",
+            "Na masowaniu mięśni w napięciu",
+            "Na zasysaniu fałdu skórnego"
+          ],
+          "wyjasnienie": "Masaż okostnowy działa miejscowo na okostną i odruchowo na narządy wewnętrzne."
+        },
+        {
+          "pytanie": "Kto wprowadził masaż okostnowy?",
+          "poprawna": "Paul Vogler",
+          "bledne": [
+            "Elisabeth Dicke",
+            "Emil Vodder",
+            "Johan Mezger"
+          ],
+          "wyjasnienie": "Vogler (zapisywany też jako Fogler) wprowadził tę metodę w 1928 roku."
+        },
+        {
+          "pytanie": "Jak długo masuje się jeden punkt w masażu okostnowym?",
+          "poprawna": "4–10 sekund",
+          "bledne": [
+            "30–60 sekund",
+            "2–4 minuty",
+            "5–10 minut"
+          ],
+          "wyjasnienie": "Zabieg w tym samym punkcie można powtórzyć po 2–4 minutach."
+        },
+        {
+          "pytanie": "W której fazie oddechu stosuje się ucisk okostnowy na klatce piersiowej?",
+          "poprawna": "Na początku wydechu",
+          "bledne": [
+            "Na początku wdechu",
+            "Na szczycie wdechu",
+            "Przy wstrzymanym oddechu"
+          ],
+          "wyjasnienie": "Palec wprowadza się w tkanki podczas wdechu, a uciska, gdy pacjent zaczyna wydech."
+        },
+        {
+          "pytanie": "Na których żebrach leżą punkty okostnowe związane z sercem?",
+          "poprawna": "Na żebrach I–VI po stronie lewej",
+          "bledne": [
+            "Na żebrach I–VI po stronie prawej",
+            "Na żebrach XI–XII po stronie lewej",
+            "Na prawym łuku żebrowym"
+          ],
+          "wyjasnienie": "Wykorzystuje się też mostek. Prawy łuk żebrowy odpowiada drogom żółciowym."
+        },
+        {
+          "pytanie": "Co jest przeciwwskazaniem do masażu okostnowego?",
+          "poprawna": "Osteoporoza",
+          "bledne": [
+            "Naczynioruchowe bóle głowy",
+            "Przeciążeniowe bóle krzyża",
+            "Przewlekłe schorzenia kręgosłupa"
+          ],
+          "wyjasnienie": "Ucisk na osłabioną kość grozi złamaniem. Przeciwwskazane są też osteomalacja i guzy kości."
+        },
+        {
+          "pytanie": "Kto opracował masaż łącznotkankowy?",
+          "poprawna": "Elisabeth Dicke",
+          "bledne": [
+            "Paul Vogler",
+            "Per Henrik Ling",
+            "Frédérick Leboyer"
+          ],
+          "wyjasnienie": "Metodę ogłoszono w 1929 roku. Dicke współpracowała z Kohlrauschem i Leube."
+        },
+        {
+          "pytanie": "Jak nazywa się podstawowa technika masażu łącznotkankowego?",
+          "poprawna": "Pociągnięcie terapeutyczne",
+          "bledne": [
+            "Głaskanie powierzchowne",
+            "Wibracja punktowa",
+            "Ugniatanie poprzeczne"
+          ],
+          "wyjasnienie": "Polega na przesuwaniu tkanki łącznej w strefie wzmożonego napięcia."
+        },
+        {
+          "pytanie": "Co powinien czuć pacjent podczas prawidłowego masażu łącznotkankowego?",
+          "poprawna": "Wrażenie cięcia lub drapania paznokciem",
+          "bledne": [
+            "Głęboki, tępy ucisk na kość",
+            "Silne zimno i drętwienie",
+            "Całkowity brak odczuć"
+          ],
+          "wyjasnienie": "Wrażenie cięcia pojawia się tylko w miejscach wzmożonego napięcia tkanki łącznej."
+        },
+        {
+          "pytanie": "Jaka jest kolejność technik w masażu łącznotkankowym?",
+          "poprawna": "Skórna, podskórna, powięziowa",
+          "bledne": [
+            "Powięziowa, podskórna, skórna",
+            "Podskórna, powięziowa, skórna",
+            "Skórna, powięziowa, podskórna"
+          ],
+          "wyjasnienie": "Do kolejnej warstwy przechodzi się po usunięciu zmian w warstwie powierzchowniejszej."
+        },
+        {
+          "pytanie": "Jaka pozycja jest zalecana w masażu łącznotkankowym?",
+          "poprawna": "Leżenie na boku",
+          "bledne": [
+            "Stanie z podparciem",
+            "Siad z nogami prostymi",
+            "Leżenie na plecach z uniesionymi nogami"
+          ],
+          "wyjasnienie": "W leżeniu na boku pacjent jest najbardziej rozluźniony. Stosuje się też pozycję siedzącą."
+        },
+        {
+          "pytanie": "Ile maksymalnie powinna trwać sesja masażu łącznotkankowego?",
+          "poprawna": "30 minut",
+          "bledne": [
+            "5 minut",
+            "60 minut",
+            "90 minut"
+          ],
+          "wyjasnienie": "Zabiegi wykonuje się co drugi dzień lub dwa razy w tygodniu."
+        },
+        {
+          "pytanie": "Kiedy kończy się leczenie masażem łącznotkankowym?",
+          "poprawna": "Po ustąpieniu zmian odruchowych w tkance łącznej",
+          "bledne": [
+            "Zawsze po 10 zabiegach",
+            "Po pierwszym zaczerwienieniu skóry",
+            "Gdy pacjent przestanie czuć ucisk na kość"
+          ],
+          "wyjasnienie": "Ustąpić powinny też dolegliwości ze strony narządu wewnętrznego."
+        }
+      ]
+    },
+    {
+      "id": "masaz-relaksacyjny",
+      "nazwa": "12. Masaż relaksacyjny",
+      "pytania": [
+        {
+          "pytanie": "Jak powinny wyglądać ruchy w masażu relaksacyjnym?",
+          "poprawna": "Powolne, rytmiczne i łagodne",
+          "bledne": [
+            "Szybkie, silne i urywane",
+            "Punktowe, głębokie i bolesne",
+            "Energiczne, zmienne i krótkie"
+          ],
+          "wyjasnienie": "Taki dotyk obniża napięcie mięśni i wycisza układ nerwowy."
+        },
+        {
+          "pytanie": "Jaki czas trwania ma masaż relaksacyjny?",
+          "poprawna": "30–90 minut",
+          "bledne": [
+            "5–10 minut",
+            "10–20 minut",
+            "120–180 minut"
+          ],
+          "wyjasnienie": "Najdłużej trwa masaż synchroniczny, około 90 minut."
+        },
+        {
+          "pytanie": "Jaka temperatura jest zalecana podczas masażu relaksacyjnego?",
+          "poprawna": "22–25°C",
+          "bledne": [
+            "12–15°C",
+            "16–19°C",
+            "30–33°C"
+          ],
+          "wyjasnienie": "Jest nieco cieplej niż w zwykłym gabinecie, bo pacjent długo leży bez ruchu."
+        },
+        {
+          "pytanie": "Czy podczas masażu relaksacyjnego rozmawia się z pacjentem?",
+          "poprawna": "Nie, rozmowa zakłóca relaks",
+          "bledne": [
+            "Tak, bez przerwy przez cały zabieg",
+            "Tak, głównie o jego problemach",
+            "Tak, ale tylko o polityce i pracy"
+          ],
+          "wyjasnienie": "Potrzebne informacje zbiera się przed zabiegiem. Pacjent może oczywiście zgłosić dyskomfort."
+        },
+        {
+          "pytanie": "Co podkłada się pod brzuch pacjentowi z hiperlordozą lędźwiową leżącemu przodem?",
+          "poprawna": "Poduszkę",
+          "bledne": [
+            "Deskę",
+            "Worek z lodem",
+            "Nic, brzuch musi opadać"
+          ],
+          "wyjasnienie": "Poduszka zmniejsza wygięcie kręgosłupa lędźwiowego i ułatwia rozluźnienie."
+        },
+        {
+          "pytanie": "Kiedy najlepiej wykonać masaż relaksacyjny?",
+          "poprawna": "Wieczorem, po zakończeniu obowiązków",
+          "bledne": [
+            "W przerwie na lunch",
+            "Tuż przed rozpoczęciem pracy",
+            "Bezpośrednio przed prowadzeniem auta"
+          ],
+          "wyjasnienie": "Po zabiegu pacjent jest senny, więc powinien mieć czas na odpoczynek."
+        },
+        {
+          "pytanie": "Do czego służą olejki bazowe?",
+          "poprawna": "Do rozcieńczania olejków eterycznych",
+          "bledne": [
+            "Do dezynfekcji stołu",
+            "Do usuwania olejków ze skóry",
+            "Do schładzania mięśni"
+          ],
+          "wyjasnienie": "Olejków eterycznych prawie nigdy nie stosuje się na skórę w czystej postaci."
+        },
+        {
+          "pytanie": "Jak należy przechowywać olejki eteryczne?",
+          "poprawna": "W szczelnych naczyniach z ciemnego szkła",
+          "bledne": [
+            "W otwartych miseczkach",
+            "W przezroczystych butelkach na słońcu",
+            "W plastikowych woreczkach"
+          ],
+          "wyjasnienie": "Olejki szybko parują i są wrażliwe na światło."
+        },
+        {
+          "pytanie": "W czym dobrze rozpuszczają się olejki eteryczne?",
+          "poprawna": "W tłustych olejach",
+          "bledne": [
+            "W zimnej wodzie",
+            "W gorącej wodzie",
+            "W roztworze soli"
+          ],
+          "wyjasnienie": "Dlatego do masażu miesza się je z olejem roślinnym."
+        },
+        {
+          "pytanie": "Ile kropli olejku eterycznego dodaje się do 20 ml bazy, aby uzyskać mieszaninę standardową (2,5%)?",
+          "poprawna": "10",
+          "bledne": [
+            "1",
+            "5",
+            "40"
+          ],
+          "wyjasnienie": "Pięć kropli na 20 ml daje mieszaninę łagodną, czyli 1%."
+        },
+        {
+          "pytanie": "Jaki jest najbardziej znany efekt olejku lawendowego?",
+          "poprawna": "Uspokaja i ułatwia zasypianie",
+          "bledne": [
+            "Silnie pobudza i podnosi ciśnienie",
+            "Wywołuje uczucie zimna",
+            "Wysusza skórę i obkurcza mięśnie"
+          ],
+          "wyjasnienie": "Olejek lawendowy działa też przeciwbólowo i antyseptycznie."
+        },
+        {
+          "pytanie": "Który olejek działa pobudzająco na układ nerwowy?",
+          "poprawna": "Rozmarynowy",
+          "bledne": [
+            "Lawendowy",
+            "Majerankowy",
+            "Sandałowy"
+          ],
+          "wyjasnienie": "Trzy pozostałe olejki mają działanie uspokajające."
+        },
+        {
+          "pytanie": "Który olejek ułatwia oddychanie i działa wykrztuśnie?",
+          "poprawna": "Eukaliptusowy",
+          "bledne": [
+            "Różany",
+            "Bazyliowy",
+            "Geraniowy"
+          ],
+          "wyjasnienie": "Stosuje się go m.in. w masażu klatki piersiowej i grzbietu."
+        },
+        {
+          "pytanie": "Co wyróżnia masaż synchroniczny?",
+          "poprawna": "Łączenie masażu z ćwiczeniami biernymi",
+          "bledne": [
+            "Praca wyłącznie na stopach",
+            "Wykonywanie go na napiętych mięśniach",
+            "Użycie aparatu z mankietem"
+          ],
+          "wyjasnienie": "Obejmuje całe ciało podczas jednej sesji i ma budować świadomość ciała."
+        },
+        {
+          "pytanie": "Do czego dostosowuje się tempo w masażu rytmicznym?",
+          "poprawna": "Do programu muzycznego",
+          "bledne": [
+            "Do tętna masażysty",
+            "Do wskazań aparatu EKG",
+            "Do liczby kropli olejku"
+          ],
+          "wyjasnienie": "Najczęściej wykonuje się go na tylnej stronie ciała."
+        }
+      ]
+    },
+    {
+      "id": "masaz-przyrzadowy",
+      "nazwa": "16. Masaż przyrządowy",
+      "pytania": [
+        {
+          "pytanie": "Na który układ działa głównie masaż pneumatyczny?",
+          "poprawna": "Na żylny i limfatyczny",
+          "bledne": [
+            "Na kostny i stawowy",
+            "Na pokarmowy",
+            "Na oddechowy"
+          ],
+          "wyjasnienie": "Powietrze wtłaczane do mankietu przesuwa zalegającą chłonkę i krew."
+        },
+        {
+          "pytanie": "W jakim stanie często stosuje się masaż pneumatyczny?",
+          "poprawna": "W obrzęku kończyny po mastektomii",
+          "bledne": [
+            "W świeżym złamaniu kości",
+            "W aktywnej zakrzepicy żył",
+            "W ropnym zakażeniu skóry"
+          ],
+          "wyjasnienie": "Trzy pozostałe stany to przeciwwskazania."
+        },
+        {
+          "pytanie": "W jakiej kolejności napełniają się komory mankietu na kończynie dolnej?",
+          "poprawna": "Stopa, podudzie, udo",
+          "bledne": [
+            "Udo, podudzie, stopa",
+            "Podudzie, stopa, udo",
+            "Wszystkie losowo"
+          ],
+          "wyjasnienie": "Ucisk przesuwa się dosercowo, zgodnie z kierunkiem odpływu chłonki."
+        },
+        {
+          "pytanie": "Z czym zsynchronizowany jest masaż synkardialny?",
+          "poprawna": "Z pracą serca",
+          "bledne": [
+            "Z oddechem pacjenta",
+            "Z ruchami jelit",
+            "Z rytmem muzyki"
+          ],
+          "wyjasnienie": "Dlatego aparat do masażu synkardialnego jest połączony z EKG."
+        },
+        {
+          "pytanie": "Jaką siłę ucisku stosuje się w masażu synkardialnym przy wysokim ciśnieniu skurczowym pacjenta?",
+          "poprawna": "Mniejszą",
+          "bledne": [
+            "Większą",
+            "Zawsze maksymalną",
+            "Taką samą jak u każdego"
+          ],
+          "wyjasnienie": "Ucisk mankietu mieści się w granicach 50–100 mmHg."
+        },
+        {
+          "pytanie": "Na czym polega masaż podciśnieniowy (próżniowy)?",
+          "poprawna": "Na zasysaniu tkanek ujemnym ciśnieniem",
+          "bledne": [
+            "Na uciskaniu tkanek mankietem",
+            "Na opukiwaniu tkanek młoteczkiem",
+            "Na drażnieniu tkanek prądem"
+          ],
+          "wyjasnienie": "Podobnie działają bańki chińskie. Zabieg wywołuje silne przekrwienie."
+        },
+        {
+          "pytanie": "Co jest przeciwwskazaniem do masażu podciśnieniowego?",
+          "poprawna": "Kruchość naczyń włosowatych",
+          "bledne": [
+            "Cellulit",
+            "Napięcie mięśni grzbietu",
+            "Zmęczenie po wysiłku"
+          ],
+          "wyjasnienie": "Podciśnienie mogłoby spowodować pękanie naczyń i wybroczyny."
+        },
+        {
+          "pytanie": "Jak inaczej nazywa się masaż rolkowo-próżniowy?",
+          "poprawna": "Endermologia",
+          "bledne": [
+            "Refleksologia",
+            "Krioterapia",
+            "Foam rolling"
+          ],
+          "wyjasnienie": "Zabieg działa głównie na tkankę łączną skóry. Pacjent zakłada specjalny strój."
+        },
+        {
+          "pytanie": "Jak masażysta masuje kostką lodu?",
+          "poprawna": "Stale przesuwa ją po skórze",
+          "bledne": [
+            "Przykłada ją nieruchomo na 10 minut",
+            "Uciska nią jeden punkt przez 5 minut",
+            "Przywiązuje ją bandażem do kończyny"
+          ],
+          "wyjasnienie": "Metoda labilna (ruchoma) chroni przed odmrożeniem."
+        },
+        {
+          "pytanie": "Jak długo masuje się lodem jedną okolicę ciała?",
+          "poprawna": "Od 30 sekund do 3 minut",
+          "bledne": [
+            "Od 5 do 10 sekund",
+            "Od 10 do 15 minut",
+            "Od 20 do 30 minut"
+          ],
+          "wyjasnienie": "Czas zależy od indywidualnej reakcji pacjenta."
+        },
+        {
+          "pytanie": "Co jest przeciwwskazaniem do masażu kostką lodu?",
+          "poprawna": "Zespół Raynauda",
+          "bledne": [
+            "Entezopatia",
+            "Cellulit",
+            "Przemęczenie mięśni"
+          ],
+          "wyjasnienie": "Zimno może wywołać napadowy skurcz naczyń. Przeciwwskazane jest też nieleczone nadciśnienie."
+        },
+        {
+          "pytanie": "Co znajduje się w stemplach używanych do masażu?",
+          "poprawna": "Zioła i przyprawy",
+          "bledne": [
+            "Kostki lodu",
+            "Gorący piasek",
+            "Opiłki metalu"
+          ],
+          "wyjasnienie": "Stempel podgrzewa się przed zabiegiem. Pod wpływem ciepła uwalniają się olejki eteryczne."
+        },
+        {
+          "pytanie": "Co przenosi wibrację na tkanki w aparacie Aquavibron?",
+          "poprawna": "Gumowa membrana poruszana wodą",
+          "bledne": [
+            "Metalowa kulka pod prądem",
+            "Rolki w komorze próżniowej",
+            "Mankiet wypełniony powietrzem"
+          ],
+          "wyjasnienie": "Przepływ wody wywołuje 2000–7000 drgań na minutę."
+        },
+        {
+          "pytanie": "Co jest przeciwwskazaniem do masażu wibracyjnego aparatem Aquavibron?",
+          "poprawna": "Żylaki",
+          "bledne": [
+            "Bóle reumatyczne",
+            "Wzmożone napięcie mięśni",
+            "Zmęczenie po wysiłku"
+          ],
+          "wyjasnienie": "Przeciwwskazane są też ciąża i osteoporoza."
+        },
+        {
+          "pytanie": "W jakim kierunku szczotkuje się ciało na sucho?",
+          "poprawna": "Od stóp ku górze",
+          "bledne": [
+            "Od głowy do stóp",
+            "Od pośladków do stóp",
+            "Od barków do dłoni"
+          ],
+          "wyjasnienie": "Skóra powinna być sucha, bez olejków i balsamów. Balsam nakłada się dopiero po szczotkowaniu."
+        },
+        {
+          "pytanie": "Do czego służy foam rolling?",
+          "poprawna": "Do rozluźniania mięśni za pomocą wałka",
+          "bledne": [
+            "Do zasysania skóry pod bańką",
+            "Do podgrzewania stempli ziołowych",
+            "Do pomiaru siły mięśni"
+          ],
+          "wyjasnienie": "Ucisk wałka na punkt napięcia działa podobnie jak masaż."
+        }
+      ]
+    },
+    {
+      "id": "masaz-shantala",
+      "nazwa": "17. Masaż Shantala",
+      "pytania": [
+        {
+          "pytanie": "Dla kogo przeznaczony jest masaż Shantala?",
+          "poprawna": "Dla niemowląt i małych dzieci",
+          "bledne": [
+            "Dla kobiet w ciąży",
+            "Dla osób starszych",
+            "Dla sportowców po zawodach"
+          ],
+          "wyjasnienie": "Masaż może wykonywać rodzic, co wzmacnia jego więź z dzieckiem."
+        },
+        {
+          "pytanie": "Kto spopularyzował masaż Shantala w Europie?",
+          "poprawna": "Frédérick Leboyer",
+          "bledne": [
+            "Emil Vodder",
+            "Elisabeth Dicke",
+            "Paul Vogler"
+          ],
+          "wyjasnienie": "Francuski położnik opisał go w książce z 1976 roku. Nazwał go imieniem matki spotkanej w Kalkucie."
+        },
+        {
+          "pytanie": "Z jakiego kraju pochodzi masaż Shantala?",
+          "poprawna": "Z Indii",
+          "bledne": [
+            "Z Chin",
+            "Z Japonii",
+            "Ze Szwecji"
+          ],
+          "wyjasnienie": "Z Japonii pochodzi Shiatsu, a ze Szwecją wiąże się masaż klasyczny."
+        },
+        {
+          "pytanie": "Jaka technika dominuje w masażu Shantala?",
+          "poprawna": "Głaskanie",
+          "bledne": [
+            "Ugniatanie",
+            "Oklepywanie",
+            "Wałkowanie"
+          ],
+          "wyjasnienie": "Ruchy są lekkie, powolne i rytmiczne, bez odrywania dłoni od ciała dziecka."
+        },
+        {
+          "pytanie": "Kiedy nie należy masować dziecka?",
+          "poprawna": "Bezpośrednio po karmieniu",
+          "bledne": [
+            "Wieczorem przed kąpielą",
+            "Godzinę po posiłku",
+            "Rano po przebudzeniu"
+          ],
+          "wyjasnienie": "Masaż wykonuje się przed posiłkiem albo co najmniej godzinę po nim."
+        },
+        {
+          "pytanie": "Od której części ciała zaczyna się masaż Shantala?",
+          "poprawna": "Od klatki piersiowej",
+          "bledne": [
+            "Od twarzy",
+            "Od grzbietu",
+            "Od stóp"
+          ],
+          "wyjasnienie": "Dalej masuje się kończyny górne, brzuch, kończyny dolne, grzbiet i twarz, a na końcu wykonuje się ćwiczenia."
+        },
+        {
+          "pytanie": "Jaka temperatura jest zalecana podczas masażu Shantala?",
+          "poprawna": "22–28°C",
+          "bledne": [
+            "14–16°C",
+            "17–19°C",
+            "33–36°C"
+          ],
+          "wyjasnienie": "Dziecko jest rozebrane i szybko traci ciepło, dlatego musi być ciepło."
+        },
+        {
+          "pytanie": "W jakim kierunku masuje się dłonią brzuch dziecka wokół pępka?",
+          "poprawna": "Zgodnie z ruchem wskazówek zegara",
+          "bledne": [
+            "Przeciwnie do ruchu wskazówek zegara",
+            "Od pępka promieniście na boki",
+            "Wyłącznie od spojenia łonowego w górę"
+          ],
+          "wyjasnienie": "Ten kierunek odpowiada pracy jelit i może łagodzić kolki."
+        },
+        {
+          "pytanie": "Jaki olejek najlepiej nadaje się do masażu Shantala?",
+          "poprawna": "Naturalny, tłoczony na zimno",
+          "bledne": [
+            "Mineralny z dodatkiem perfum",
+            "Silnie rozgrzewający",
+            "Z dodatkiem mentolu"
+          ],
+          "wyjasnienie": "Balsam sprawdza się gorzej, bo szybko się wchłania."
+        },
+        {
+          "pytanie": "Od czego zależy siła bodźca w masażu dziecka?",
+          "poprawna": "Od reakcji i tolerancji dziecka",
+          "bledne": [
+            "Od siły osoby masującej",
+            "Od pory dnia",
+            "Od rodzaju muzyki"
+          ],
+          "wyjasnienie": "Bodźce zwiększa się stopniowo i nigdy nie masuje się na siłę."
+        }
+      ]
+    },
+    {
+      "id": "shiatsu",
+      "nazwa": "19. Shiatsu",
+      "pytania": [
+        {
+          "pytanie": "Co oznacza słowo „shiatsu”?",
+          "poprawna": "Ucisk palcem",
+          "bledne": [
+            "Dotyk dłoni",
+            "Przepływ energii",
+            "Spokojny oddech"
+          ],
+          "wyjasnienie": "„Shi” to palec, a „atsu” to ucisk."
+        },
+        {
+          "pytanie": "Z którego kraju pochodzi Shiatsu?",
+          "poprawna": "Z Japonii",
+          "bledne": [
+            "Z Indii",
+            "Z Tajlandii",
+            "Ze Szwecji"
+          ],
+          "wyjasnienie": "Korzenie metody sięgają także starożytnej medycyny chińskiej."
+        },
+        {
+          "pytanie": "Jak pacjent jest ubrany podczas Shiatsu?",
+          "poprawna": "W luźne, wygodne ubranie",
+          "bledne": [
+            "Wyłącznie w bieliznę",
+            "W obcisły strój do endermologii",
+            "Jest okryty mokrym prześcieradłem"
+          ],
+          "wyjasnienie": "Shiatsu wykonuje się przez ubranie, bez środka poślizgowego."
+        },
+        {
+          "pytanie": "Gdzie najczęściej wykonuje się Shiatsu?",
+          "poprawna": "Na macie na podłodze",
+          "bledne": [
+            "Na stole z podgrzewanym blatem",
+            "W wannie z ciepłą wodą",
+            "Na krześle obrotowym"
+          ],
+          "wyjasnienie": "Praca na macie pozwala masażyście używać ciężaru własnego ciała."
+        },
+        {
+          "pytanie": "Wzdłuż czego leżą punkty uciskane w Shiatsu?",
+          "poprawna": "Wzdłuż meridianów",
+          "bledne": [
+            "Wzdłuż żył powierzchownych",
+            "Wzdłuż szwów czaszki",
+            "Wzdłuż włókien kolagenowych"
+          ],
+          "wyjasnienie": "Według medycyny Wschodu meridianami płynie energia, której blokada wywołuje dolegliwości."
+        },
+        {
+          "pytanie": "Czym, oprócz palców, można uciskać w Shiatsu?",
+          "poprawna": "Dłońmi, łokciami, kolanami i stopami",
+          "bledne": [
+            "Wyłącznie drewnianymi pałeczkami",
+            "Tylko kamieniami bazaltowymi",
+            "Bańkami próżniowymi"
+          ],
+          "wyjasnienie": "Podstawowy jest jednak ucisk paliczkiem dalszym kciuka."
+        },
+        {
+          "pytanie": "Co jest przeciwwskazaniem do Shiatsu?",
+          "poprawna": "Choroba zakaźna",
+          "bledne": [
+            "Bezsenność",
+            "Migrena",
+            "Zmęczenie nóg"
+          ],
+          "wyjasnienie": "Przeciwwskazane są też m.in. hemofilia, nowotwory, złamania i ból nieznanego pochodzenia."
+        }
+      ]
+    },
+    {
+      "id": "masaz-w-ciazy",
+      "nazwa": "26. Masaż w ciąży i połogu",
+      "pytania": [
+        {
+          "pytanie": "Na którym boku najlepiej układać kobietę w ciąży?",
+          "poprawna": "Na lewym",
+          "bledne": [
+            "Na prawym",
+            "Na obu, zmieniając co minutę",
+            "Na żadnym, tylko na plecach"
+          ],
+          "wyjasnienie": "Ułożenie na lewym boku odciąża żyłę główną dolną i poprawia przepływ krwi do łożyska."
+        },
+        {
+          "pytanie": "Dlaczego w zaawansowanej ciąży unika się leżenia płasko na plecach?",
+          "poprawna": "Macica uciska żyłę główną dolną",
+          "bledne": [
+            "Zwiększa się wydzielanie relaksyny",
+            "Zmniejsza się lordoza szyjna",
+            "Skóra brzucha szybciej wysycha"
+          ],
+          "wyjasnienie": "Ucisk żyły ogranicza powrót krwi do serca. Może to wywołać spadek ciśnienia i zasłabnięcie."
+        },
+        {
+          "pytanie": "Których okolic bezwzględnie nie masuje się w pierwszym trymestrze ciąży?",
+          "poprawna": "Jamy brzusznej",
+          "bledne": [
+            "Barków",
+            "Karku",
+            "Przedramion"
+          ],
+          "wyjasnienie": "W pierwszym trymestrze masaż uznaje się za przeciwwskazany, a brzuch jest wykluczony całkowicie."
+        },
+        {
+          "pytanie": "Który hormon rozluźnia więzadła w ciąży?",
+          "poprawna": "Relaksyna",
+          "bledne": [
+            "Adrenalina",
+            "Insulina",
+            "Tyroksyna"
+          ],
+          "wyjasnienie": "Stawy są wtedy mniej stabilne, dlatego unika się przeprostów i intensywnego rozciągania."
+        },
+        {
+          "pytanie": "Jak zmienia się krzywizna lędźwiowa w ciąży?",
+          "poprawna": "Lordoza się pogłębia",
+          "bledne": [
+            "Lordoza się spłyca",
+            "Powstaje kifoza lędźwiowa",
+            "Nie zmienia się"
+          ],
+          "wyjasnienie": "Rosnący brzuch przesuwa środek ciężkości do przodu, co przeciąża odcinek lędźwiowo-krzyżowy."
+        },
+        {
+          "pytanie": "Które objawy w kończynie dolnej ciężarnej wykluczają masaż?",
+          "poprawna": "Ocieplenie, tkliwość i zaczerwienienie",
+          "bledne": [
+            "Uczucie lekkiego zmęczenia",
+            "Sucha skóra podudzi",
+            "Chłodne stopy wieczorem"
+          ],
+          "wyjasnienie": "Takie objawy mogą świadczyć o zakrzepicy żył głębokich. Potrzebna jest pilna konsultacja lekarska."
+        },
+        {
+          "pytanie": "Co jest bezwzględnym przeciwwskazaniem do masażu w ciąży?",
+          "poprawna": "Stan przedrzucawkowy",
+          "bledne": [
+            "Ból okolicy lędźwiowej",
+            "Napięcie mięśni karku",
+            "Uczucie ciężkich nóg"
+          ],
+          "wyjasnienie": "Przeciwwskazane są też m.in. krwawienie, łożysko przodujące i brak ruchów płodu."
+        },
+        {
+          "pytanie": "Jak masuje się brzuch w ciąży, jeśli nie ma przeciwwskazań?",
+          "poprawna": "Delikatnie, otwartą dłonią",
+          "bledne": [
+            "Głęboko, opuszkami kciuków",
+            "Energicznie, oklepywaniem",
+            "Mocno, techniką ugniatania"
+          ],
+          "wyjasnienie": "Potrzebna jest zgoda pacjentki, a ruch prowadzi się zgodnie ze wskazówkami zegara."
+        },
+        {
+          "pytanie": "Jak długo po amniopunkcji nie wykonuje się masażu?",
+          "poprawna": "Przez tydzień",
+          "bledne": [
+            "Przez godzinę",
+            "Przez jeden dzień",
+            "Przez trzy miesiące"
+          ],
+          "wyjasnienie": "Dotyczy to także innych inwazyjnych badań prenatalnych, np. biopsji kosmówki."
+        },
+        {
+          "pytanie": "Jakich technik unika się na kończynach dolnych ciężarnej?",
+          "poprawna": "Głębokich",
+          "bledne": [
+            "Głaskania powierzchownego",
+            "Powierzchownego drenażu limfatycznego",
+            "Delikatnego rozcierania stóp"
+          ],
+          "wyjasnienie": "W ciąży rośnie ryzyko zakrzepicy, a głęboki masaż mógłby oderwać skrzeplinę."
+        },
+        {
+          "pytanie": "Od którego tygodnia ciąży zaleca się masaż krocza?",
+          "poprawna": "Od 34.",
+          "bledne": [
+            "Od 12.",
+            "Od 20.",
+            "Od 28."
+          ],
+          "wyjasnienie": "Masaż krocza zwiększa elastyczność tkanek i zmniejsza ryzyko pęknięcia przy porodzie."
+        }
+      ]
+    },
+    {
+      "id": "masaz-konczyny-gornej",
+      "nazwa": "Masaż klasyczny kończyny górnej",
+      "pytania": [
+        {
+          "pytanie": "Które techniki stosuje się w masażu palców ręki?",
+          "poprawna": "Głaskanie, rozcieranie, uciski i trakcję",
+          "bledne": [
+            "Oklepywanie karatowe i łyżeczkowe",
+            "Roztrząsanie i oklepywanie miotełkowe",
+            "Ugniatanie podłużne i ugniatanie ze skręceniem"
+          ],
+          "wyjasnienie": "Na palcach nie ma dużych brzuśców mięśniowych, więc nie stosuje się ugniatania ani oklepywania."
+        },
+        {
+          "pytanie": "Które mięśnie ręki ugniata się w masażu śródręcza?",
+          "poprawna": "Mięśnie kłębu i kłębika",
+          "bledne": [
+            "Mięsień naramienny",
+            "Mięsień ramienny",
+            "Mięśnie czworoboczne"
+          ],
+          "wyjasnienie": "Kłąb leży u podstawy kciuka, a kłębik po stronie małego palca."
+        },
+        {
+          "pytanie": "Po której stronie przedramienia wykonuje się rozcieranie „grzebyczkowe”?",
+          "poprawna": "Tylko po grzbietowej",
+          "bledne": [
+            "Tylko po dłoniowej",
+            "Po dłoniowej i grzbietowej",
+            "Tylko w dole łokciowym"
+          ],
+          "wyjasnienie": "Po stronie dłoniowej przebiegają powierzchownie naczynia i nerwy, dlatego bodziec jest tam łagodniejszy."
+        },
+        {
+          "pytanie": "W jakiej pozycji kończyny masuje się staw łokciowy z ręką opartą o udo?",
+          "poprawna": "Z łokciem zgiętym",
+          "bledne": [
+            "Z łokciem w przeproście",
+            "Z ręką nad głową",
+            "Z barkiem w pełnym odwiedzeniu"
+          ],
+          "wyjasnienie": "Część technik wykonuje się też przy swobodnie zwisającej kończynie."
+        },
+        {
+          "pytanie": "Głaskanie „widełkowe”, „budkowe”, „daszkowe” i „pętlowe” stosuje się w masażu:",
+          "poprawna": "stawu łokciowego i ramiennego",
+          "bledne": [
+            "śródręcza i palców",
+            "przedramienia i nadgarstka",
+            "kłębu i kłębika"
+          ],
+          "wyjasnienie": "Nazwy opisują ułożenie dłoni, które dopasowują się do kształtu stawu."
+        },
+        {
+          "pytanie": "Między którymi mięśniami wykonuje się uciski w rowku na ramieniu?",
+          "poprawna": "Między dwugłowym a trójgłowym",
+          "bledne": [
+            "Między naramiennym a czworobocznym",
+            "Między ramiennym a nawrotnym obłym",
+            "Między nadgrzebieniowym a podgrzebieniowym"
+          ],
+          "wyjasnienie": "Po stronie przyśrodkowej biegnie tam pęczek naczyniowo-nerwowy, dlatego ucisk musi być ostrożny."
+        },
+        {
+          "pytanie": "U jakich pacjentów stosuje się oklepywanie karatowe ramienia?",
+          "poprawna": "U dobrze umięśnionych",
+          "bledne": [
+            "U bardzo szczupłych",
+            "U niemowląt",
+            "U osób z siniakami"
+          ],
+          "wyjasnienie": "Przy słabo rozwiniętych mięśniach uderzenia trafiałyby w kość i sprawiały ból."
+        }
+      ]
+    },
+    {
+      "id": "wskazania-przeciwwskazania",
+      "nazwa": "Wskazania i przeciwwskazania – lista chorób",
+      "pytania": [
+        {
+          "pytanie": "Przez jaki czas zawał serca stanowi przeciwwskazanie do masażu?",
+          "poprawna": "Do 6 miesięcy",
+          "bledne": [
+            "Do 2 tygodni",
+            "Do 1 miesiąca",
+            "Do 5 lat"
+          ],
+          "wyjasnienie": "Później o zabiegu decyduje stan pacjenta i zgoda lekarza."
+        },
+        {
+          "pytanie": "Jak postąpić z pacjentem, który ma gorączkę?",
+          "poprawna": "Odłożyć masaż",
+          "bledne": [
+            "Wykonać masaż krótszy o połowę",
+            "Wykonać masaż rozgrzewający",
+            "Wykonać masaż tylko kończyn"
+          ],
+          "wyjasnienie": "Gorączka świadczy o toczącej się chorobie, a masaż mógłby pogorszyć stan pacjenta."
+        },
+        {
+          "pytanie": "Które stwierdzenie o nadciśnieniu tętniczym jest prawdziwe?",
+          "poprawna": "Leczone nadciśnienie nie jest przeciwwskazaniem",
+          "bledne": [
+            "Każde nadciśnienie wyklucza masaż",
+            "Nieleczone nadciśnienie jest wskazaniem",
+            "Ciśnienie nie ma znaczenia dla masażu"
+          ],
+          "wyjasnienie": "Nieleczone nadciśnienie to przeciwwskazanie względne. Przed zabiegiem warto zmierzyć ciśnienie."
+        },
+        {
+          "pytanie": "Obrzęk limfatyczny jest wskazaniem do:",
+          "poprawna": "drenażu limfatycznego",
+          "bledne": [
+            "masażu klasycznego",
+            "masażu sportowego",
+            "masażu okostnowego"
+          ],
+          "wyjasnienie": "Masaż klasyczny jest przy nim przeciwwskazany, bo może nasilić obrzęk."
+        },
+        {
+          "pytanie": "Które schorzenie skóry jest przeciwwskazaniem do masażu?",
+          "poprawna": "Półpasiec",
+          "bledne": [
+            "Sucha skóra",
+            "Cellulit",
+            "Wygojona blizna"
+          ],
+          "wyjasnienie": "Półpasiec to aktywna choroba wirusowa z bolesnymi pęcherzykami."
+        },
+        {
+          "pytanie": "Kiedy można masować okolicę po złamaniu kości?",
+          "poprawna": "Po uzyskaniu pełnego zrostu",
+          "bledne": [
+            "Po trzech dniach od urazu",
+            "Zaraz po założeniu gipsu",
+            "Gdy ustąpi zaczerwienienie"
+          ],
+          "wyjasnienie": "Masaż przed zrostem grozi przemieszczeniem odłamów."
+        },
+        {
+          "pytanie": "Który kręgozmyk stanowi przeciwwskazanie do masażu?",
+          "poprawna": "Niestabilny",
+          "bledne": [
+            "Stabilny",
+            "Każdy",
+            "Żaden"
+          ],
+          "wyjasnienie": "Przy niestabilnym kręgozmyku kręg może się przemieszczać i uciskać struktury nerwowe."
+        },
+        {
+          "pytanie": "Reumatoidalne zapalenie stawów (RZS) jest wskazaniem do masażu:",
+          "poprawna": "w okresie przewlekłym, poza zaostrzeniem",
+          "bledne": [
+            "w okresie ostrego zapalenia",
+            "niezależnie od okresu choroby",
+            "tylko przy obrzęku stawów"
+          ],
+          "wyjasnienie": "W stanie ostrym masaż nasila stan zapalny. Ta sama zasada dotyczy ZZSK i dny moczanowej."
+        },
+        {
+          "pytanie": "Którą chorobę uznaje się za przeciwwskazanie bez względu na okres?",
+          "poprawna": "Hemofilię",
+          "bledne": [
+            "Dnę moczanową",
+            "Chorobę zwyrodnieniową stawów",
+            "Entezopatię"
+          ],
+          "wyjasnienie": "W hemofilii masaż może wywołać krwawienie. Pozostałe choroby można masować poza zaostrzeniem."
+        },
+        {
+          "pytanie": "Który stan jest wskazaniem do masażu?",
+          "poprawna": "Bezsenność",
+          "bledne": [
+            "Krwotok",
+            "Żółtaczka",
+            "Grypa"
+          ],
+          "wyjasnienie": "Wskazaniem są też m.in. zaniki mięśni z unieruchomienia, miogelozy i napięciowe bóle głowy."
+        },
+        {
+          "pytanie": "Jak postąpić przy świeżym krwiaku?",
+          "poprawna": "Nie masować tego miejsca",
+          "bledne": [
+            "Wykonać silne oklepywanie",
+            "Wykonać głębokie ugniatanie",
+            "Wykonać masaż rozgrzewający"
+          ],
+          "wyjasnienie": "Masaż mógłby nasilić krwawienie i ból."
+        },
+        {
+          "pytanie": "Kiedy można masować okolicę skręconego stawu?",
+          "poprawna": "Po ustąpieniu stanu ostrego",
+          "bledne": [
+            "Natychmiast po skręceniu",
+            "Tylko w pierwszej dobie",
+            "Nigdy"
+          ],
+          "wyjasnienie": "Wtedy skręcenie staje się wskazaniem, np. do masażu stawowego."
+        },
+        {
+          "pytanie": "Jaka jest zasada masażu przy łuszczycy?",
+          "poprawna": "Nie masuje się miejsc zajętych zmianami",
+          "bledne": [
+            "Masuje się głównie zmienione miejsca",
+            "Masuje się całe ciało bardzo intensywnie",
+            "Masuje się tylko skórę głowy"
+          ],
+          "wyjasnienie": "Drażnienie zmian łuszczycowych może je nasilić."
+        },
+        {
+          "pytanie": "Kiedy masaż kikuta po amputacji jest wskazany?",
+          "poprawna": "Po wygojeniu rany",
+          "bledne": [
+            "W pierwszej dobie po operacji",
+            "Przed zdjęciem szwów",
+            "Nigdy"
+          ],
+          "wyjasnienie": "Masaż hartuje kikut, uelastycznia bliznę i przygotowuje do protezy."
+        },
+        {
+          "pytanie": "Kiedy można masować pacjenta z chorobą zakrzepowo-zatorową?",
+          "poprawna": "Po 6 miesiącach od wyleczenia",
+          "bledne": [
+            "W trakcie ostrego epizodu",
+            "Po tygodniu od rozpoznania",
+            "Po ustąpieniu samego bólu"
+          ],
+          "wyjasnienie": "Wcześniej istnieje ryzyko oderwania skrzepliny i zatoru."
+        },
+        {
+          "pytanie": "Jaka jest zasada masażu w stwardnieniu rozsianym?",
+          "poprawna": "Tylko w remisji i według specjalnej metodyki",
+          "bledne": [
+            "Tylko podczas rzutu choroby",
+            "Zawsze bardzo silnymi bodźcami",
+            "Bez żadnych ograniczeń"
+          ],
+          "wyjasnienie": "Poza remisją stwardnienie rozsiane jest przeciwwskazaniem."
+        },
+        {
+          "pytanie": "Dlaczego nie masuje się brzucha przy tętniaku aorty?",
+          "poprawna": "Ucisk grozi pęknięciem tętniaka",
+          "bledne": [
+            "Masaż zwęża światło jelit",
+            "Masaż może wywołać kamicę",
+            "Skóra brzucha jest nadwrażliwa"
+          ],
+          "wyjasnienie": "Masaż innych okolic wymaga zgody lekarza."
+        },
+        {
+          "pytanie": "Które stwierdzenie o odleżynach jest prawdziwe?",
+          "poprawna": "Samej odleżyny nie wolno masować",
+          "bledne": [
+            "Odleżynę masuje się głęboko",
+            "Odleżynę oklepuje się codziennie",
+            "Masaż nie ma znaczenia w profilaktyce"
+          ],
+          "wyjasnienie": "Masaż pomaga w zapobieganiu odleżynom, ale miejsca z uszkodzoną skórą się nie masuje."
+        },
+        {
+          "pytanie": "Przy jakiej wadzie masaż jest zwykle wskazany?",
+          "poprawna": "Przy płaskostopiu",
+          "bledne": [
+            "Przy rozerwaniu powięzi",
+            "Przy zerwaniu mięśnia",
+            "Przy odmie opłucnowej"
+          ],
+          "wyjasnienie": "Wskazaniem są też plecy okrągłe, kolana koślawe i większość skolioz."
+        },
+        {
+          "pytanie": "Pacjent zgłasza ból łydki, obrzęk i ocieplenie jednej nogi. Co robisz?",
+          "poprawna": "Nie masuję i kieruję do lekarza",
+          "bledne": [
+            "Wykonuję głęboki masaż łydki",
+            "Wykonuję oklepywanie łydki",
+            "Proponuję masaż kostką lodu"
+          ],
+          "wyjasnienie": "Objawy mogą oznaczać zakrzepicę żył głębokich. Masaż mógłby wywołać zator płucny."
+        }
+      ]
+    }
+  ]
+}

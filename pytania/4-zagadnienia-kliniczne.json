@@ -1,0 +1,121 @@
+{
+  "kategoria": "Zagadnienia kliniczne",
+  "prezentacje": [
+    {
+      "id": "zagadnienia-kliniczne",
+      "nazwa": "Wybrane zagadnienia kliniczne",
+      "pytania": [
+        {
+          "pytanie": "Który nowotwór jest łagodny?",
+          "poprawna": "Tłuszczak",
+          "bledne": [
+            "Czerniak",
+            "Chłoniak",
+            "Mięsak"
+          ],
+          "wyjasnienie": "Łagodne są też m.in. włókniak, mięśniak, brodawczak i naczyniak."
+        },
+        {
+          "pytanie": "Który nowotwór jest złośliwy?",
+          "poprawna": "Glejak",
+          "bledne": [
+            "Włókniak",
+            "Gruczolak",
+            "Naczyniak"
+          ],
+          "wyjasnienie": "Do złośliwych należą też białaczka, chłoniak, mięsak, czerniak i rak."
+        },
+        {
+          "pytanie": "Jaka jest kolejność etapów kancerogenezy?",
+          "poprawna": "Inicjacja, promocja, progresja",
+          "bledne": [
+            "Promocja, inicjacja, progresja",
+            "Progresja, promocja, inicjacja",
+            "Inicjacja, progresja, promocja"
+          ],
+          "wyjasnienie": "Najpierw powstaje mutacja, potem zmienione komórki się namnażają, a na końcu nabierają cech złośliwych."
+        },
+        {
+          "pytanie": "Co dzieje się z genami podczas kancerogenezy?",
+          "poprawna": "Aktywują się onkogeny, a geny supresorowe są blokowane",
+          "bledne": [
+            "Aktywują się geny supresorowe, a onkogeny są blokowane",
+            "Wszystkie geny komórki przestają działać",
+            "Zwiększa się liczba genów supresorowych"
+          ],
+          "wyjasnienie": "Geny supresorowe hamują podziały komórek. Ich blokada działa jak utrata hamulca."
+        },
+        {
+          "pytanie": "Czym są przerzuty?",
+          "poprawna": "Wtórnymi ogniskami nowotworu",
+          "bledne": [
+            "Nawrotami bólu po leczeniu",
+            "Łagodnymi zmianami skóry",
+            "Powikłaniami po radioterapii"
+          ],
+          "wyjasnienie": "Komórki nowotworowe rozprzestrzeniają się przez naczynia krwionośne i limfatyczne."
+        },
+        {
+          "pytanie": "Do czego służy klasyfikacja TNM?",
+          "poprawna": "Do oceny zaawansowania nowotworu",
+          "bledne": [
+            "Do oceny siły mięśniowej",
+            "Do oceny nasilenia bólu",
+            "Do oceny zakresu ruchu"
+          ],
+          "wyjasnienie": "T opisuje guz pierwotny, N węzły chłonne, a M przerzuty odległe."
+        },
+        {
+          "pytanie": "Które badanie ocenia wycinek tkanki pod mikroskopem?",
+          "poprawna": "Histopatologiczne",
+          "bledne": [
+            "Endoskopowe",
+            "Ultrasonograficzne",
+            "Elektromiograficzne"
+          ],
+          "wyjasnienie": "Badanie histopatologiczne pozwala potwierdzić rozpoznanie i rodzaj nowotworu."
+        },
+        {
+          "pytanie": "Na czym polega leczenie paliatywne?",
+          "poprawna": "Na łagodzeniu objawów i poprawie komfortu życia",
+          "bledne": [
+            "Na operacyjnym usunięciu całego guza",
+            "Na zapobieganiu powstaniu choroby",
+            "Na badaniach przesiewowych zdrowych osób"
+          ],
+          "wyjasnienie": "Stosuje się je, gdy wyleczenie nie jest możliwe."
+        },
+        {
+          "pytanie": "Na jakie dwa rodzaje dzieli się ból nocyceptywny?",
+          "poprawna": "Na somatyczny i trzewny",
+          "bledne": [
+            "Na neuropatyczny i psychogenny",
+            "Na ostry i przewlekły",
+            "Na miejscowy i odległy"
+          ],
+          "wyjasnienie": "Ból somatyczny pochodzi m.in. ze skóry, mięśni i stawów, a trzewny z narządów wewnętrznych."
+        },
+        {
+          "pytanie": "Jaki ból powstaje w wyniku uszkodzenia układu nerwowego?",
+          "poprawna": "Neuropatyczny",
+          "bledne": [
+            "Somatyczny",
+            "Zapalny",
+            "Trzewny"
+          ],
+          "wyjasnienie": "Pacjenci opisują go często jako palący, piekący lub przypominający rażenie prądem."
+        },
+        {
+          "pytanie": "Na jakiej podstawie ból dzieli się na ostry i przewlekły?",
+          "poprawna": "Na podstawie czasu trwania",
+          "bledne": [
+            "Na podstawie miejsca występowania",
+            "Na podstawie wieku pacjenta",
+            "Na podstawie wyników badań krwi"
+          ],
+          "wyjasnienie": "Osobny podział uwzględnia przyczynę bólu, np. nocyceptywny, zapalny, neuropatyczny i psychogenny."
+        }
+      ]
+    }
+  ]
+}

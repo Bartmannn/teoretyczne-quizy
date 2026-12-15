@@ -1,0 +1,9 @@
+# Materiały źródłowe z zajęć nie mogą trafić do publicznego repozytorium.
+Materiały/
+*.pptx
+*.docx
+*.pdf
+*.zip
+
+# Ustawienia lokalne
+.claude/

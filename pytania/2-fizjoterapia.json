@@ -1,0 +1,829 @@
+{
+  "kategoria": "Fizjoterapia",
+  "prezentacje": [
+    {
+      "id": "podstawowe-pojecia",
+      "nazwa": "1. Podstawowe pojęcia w fizjoterapii",
+      "pytania": [
+        {
+          "pytanie": "W której płaszczyźnie odbywa się odwodzenie i przywodzenie?",
+          "poprawna": "W czołowej",
+          "bledne": [
+            "W strzałkowej",
+            "W poprzecznej",
+            "W poziomej"
+          ],
+          "wyjasnienie": "Odwodzenie i przywodzenie zachodzi w płaszczyźnie czołowej, wokół osi strzałkowej."
+        },
+        {
+          "pytanie": "Wokół której osi odbywa się zgięcie i wyprost?",
+          "poprawna": "Wokół poprzecznej",
+          "bledne": [
+            "Wokół pionowej",
+            "Wokół strzałkowej",
+            "Wokół podłużnej"
+          ],
+          "wyjasnienie": "Zgięcie i wyprost zachodzi w płaszczyźnie strzałkowej, wokół osi poprzecznej."
+        },
+        {
+          "pytanie": "Jaki ruch odbywa się w płaszczyźnie poprzecznej wokół osi pionowej?",
+          "poprawna": "Rotacja",
+          "bledne": [
+            "Zgięcie",
+            "Wyprost",
+            "Odwodzenie"
+          ],
+          "wyjasnienie": "Rotacja może być zewnętrzna albo wewnętrzna."
+        },
+        {
+          "pytanie": "Niedopuszczenie do rozwinięcia się choroby lub wady postawy to:",
+          "poprawna": "prewencja pierwotna",
+          "bledne": [
+            "prewencja wtórna",
+            "kompensacja",
+            "adaptacja"
+          ],
+          "wyjasnienie": "Prewencja wtórna zapobiega skutkom choroby, która już wystąpiła."
+        },
+        {
+          "pytanie": "Czym jest kompensacja w rehabilitacji?",
+          "poprawna": "Zastąpieniem utraconej funkcji",
+          "bledne": [
+            "Odbudową uszkodzonej tkanki",
+            "Zapobieganiem powstaniu choroby",
+            "Pogodzeniem się z niepełnosprawnością"
+          ],
+          "wyjasnienie": "Odbudowa tkanki to regeneracja, zapobieganie to prewencja, a przystosowanie do nowych warunków to adaptacja."
+        },
+        {
+          "pytanie": "Zaopatrzenie pacjenta po amputacji w protezę to przykład kompensacji:",
+          "poprawna": "sztucznej",
+          "bledne": [
+            "samoistnej",
+            "sterowanej",
+            "wrodzonej"
+          ],
+          "wyjasnienie": "Kompensacja sztuczna obejmuje też ortezy, zabiegi rekonstrukcyjne i protezoplastykę."
+        },
+        {
+          "pytanie": "Która kompensacja odgrywa główną rolę w procesie leczniczym?",
+          "poprawna": "Sterowana",
+          "bledne": [
+            "Samoistna",
+            "Przypadkowa",
+            "Bierna"
+          ],
+          "wyjasnienie": "Kompensacja samoistna często jest niekorzystna, bo utrwala nieprawidłowe wzorce ruchu."
+        },
+        {
+          "pytanie": "Prawa Anochina opisują przebieg procesu:",
+          "poprawna": "kompensacji",
+          "bledne": [
+            "regeneracji",
+            "kostnienia",
+            "krzepnięcia krwi"
+          ],
+          "wyjasnienie": "Mówią m.in., że kompensacja jest zdolnością wrodzoną, a jej wyniki są nietrwałe."
+        },
+        {
+          "pytanie": "Co w rehabilitacji oznacza adaptacja?",
+          "poprawna": "Przystosowanie do nowych warunków",
+          "bledne": [
+            "Odbudowę uszkodzonych tkanek",
+            "Zapobieganie powikłaniom choroby",
+            "Zastąpienie narządu protezą"
+          ],
+          "wyjasnienie": "Za najważniejsze w adaptacji uważa się odzyskanie samodzielności w życiu codziennym i zawodowym."
+        },
+        {
+          "pytanie": "Kiedy należy rozpocząć rehabilitację zawodową?",
+          "poprawna": "Już podczas rehabilitacji medycznej",
+          "bledne": [
+            "Dopiero po zakończeniu leczenia",
+            "Po przyznaniu świadczenia rentowego",
+            "Po roku od powrotu do domu"
+          ],
+          "wyjasnienie": "Wczesne działanie ułatwia powrót do pracy lub jej podjęcie."
+        },
+        {
+          "pytanie": "Metoda lecznicza, w której bodźcem jest ruch, to:",
+          "poprawna": "kinezyterapia",
+          "bledne": [
+            "fizykoterapia",
+            "balneoterapia",
+            "klimatoterapia"
+          ],
+          "wyjasnienie": "Fizykoterapia korzysta z bodźców sztucznych, np. prądu, a balneoterapia z naturalnych tworzyw uzdrowiskowych."
+        },
+        {
+          "pytanie": "Peloidy i wody lecznicze wykorzystuje się w:",
+          "poprawna": "balneoterapii",
+          "bledne": [
+            "kinezyterapii",
+            "fizykoterapii",
+            "psychoterapii"
+          ],
+          "wyjasnienie": "Peloidy to m.in. borowiny i muły lecznicze dostępne w uzdrowiskach."
+        },
+        {
+          "pytanie": "Jakim bodźcem działa na organizm masaż leczniczy?",
+          "poprawna": "Mechanicznym",
+          "bledne": [
+            "Elektrycznym",
+            "Świetlnym",
+            "Chemicznym"
+          ],
+          "wyjasnienie": "Masaż odkształca tkanki, a organizm odpowiada na ten bodziec reakcją miejscową i ogólną."
+        }
+      ]
+    },
+    {
+      "id": "masazysta-fizjoterapeuta",
+      "nazwa": "2. Masażysta – fizjoterapeuta",
+      "pytania": [
+        {
+          "pytanie": "Co trzeba zrobić, aby zdobyć uprawnienia technika masażysty?",
+          "poprawna": "Ukończyć szkołę policealną i zdać egzamin zawodowy",
+          "bledne": [
+            "Ukończyć weekendowy kurs masażu klasycznego",
+            "Uzyskać tytuł magistra fizjoterapii",
+            "Odbyć roczną praktykę w gabinecie masażu"
+          ],
+          "wyjasnienie": "Dyplom studiów z fizjoterapii nie jest równoważny z dyplomem technika masażysty."
+        },
+        {
+          "pytanie": "Na jakiej podstawie technik masażysta wykonuje masaż leczniczy?",
+          "poprawna": "Na zlecenie lekarza i zgodnie z zaleceniami fizjoterapeuty",
+          "bledne": [
+            "Na podstawie własnej diagnozy lekarskiej",
+            "Wyłącznie na życzenie pacjenta",
+            "Na podstawie opinii farmaceuty"
+          ],
+          "wyjasnienie": "Masaż relaksacyjny i profilaktyczny u osób zdrowych nie wymaga skierowania."
+        },
+        {
+          "pytanie": "Która czynność wykracza poza uprawnienia technika masażysty?",
+          "poprawna": "Prowadzenie kinezyterapii",
+          "bledne": [
+            "Wywiad przed zabiegiem",
+            "Masaż sportowy",
+            "Manualny drenaż limfatyczny"
+          ],
+          "wyjasnienie": "Ćwiczenia lecznicze i fizykoterapia należą do kompetencji fizjoterapeuty."
+        },
+        {
+          "pytanie": "Który masaż technik masażysta może wykonać bez skierowania?",
+          "poprawna": "Relaksacyjny u osoby zdrowej",
+          "bledne": [
+            "Leczniczy po operacji kręgosłupa",
+            "Leczniczy po udarze mózgu",
+            "Leczniczy u pacjenta szpitala"
+          ],
+          "wyjasnienie": "Skierowanie lub zlecenie dotyczy masażu leczniczego."
+        },
+        {
+          "pytanie": "Kto może posługiwać się tytułem „fizjoterapeuta”?",
+          "poprawna": "Osoba z prawem wykonywania zawodu fizjoterapeuty",
+          "bledne": [
+            "Każdy technik masażysta z dyplomem",
+            "Każda osoba po kursie terapii manualnej",
+            "Każdy pracownik ośrodka rehabilitacji"
+          ],
+          "wyjasnienie": "Tytuł jest chroniony ustawą. Bezprawne posługiwanie się nim to wykroczenie."
+        },
+        {
+          "pytanie": "Która ustawa reguluje m.in. zawód technika masażysty?",
+          "poprawna": "Ustawa o niektórych zawodach medycznych",
+          "bledne": [
+            "Ustawa o zawodzie fizjoterapeuty",
+            "Ustawa o zawodach lekarza i lekarza dentysty",
+            "Ustawa o rzemiośle"
+          ],
+          "wyjasnienie": "Ustawa z 2023 roku określa m.in. zasady wykonywania zawodu i obowiązek doskonalenia zawodowego."
+        },
+        {
+          "pytanie": "Czego nie wolno robić technikowi masażyście?",
+          "poprawna": "Stawiać diagnozy lekarskiej",
+          "bledne": [
+            "Prowadzić dokumentacji zabiegów",
+            "Oceniać palpacyjnie napięcia tkanek",
+            "Udzielać porad o ergonomii"
+          ],
+          "wyjasnienie": "Masażysta ocenia tkanki na potrzeby zabiegu, ale nie rozpoznaje chorób ani nie ustala leczenia."
+        },
+        {
+          "pytanie": "Do kompetencji fizjoterapeuty, a nie masażysty, należy:",
+          "poprawna": "diagnostyka funkcjonalna",
+          "bledne": [
+            "masaż prozdrowotny",
+            "masaż sportowy podtrzymujący",
+            "palpacja przed masażem"
+          ],
+          "wyjasnienie": "Fizjoterapeuta kwalifikuje pacjenta, planuje i prowadzi cały proces fizjoterapii."
+        }
+      ]
+    },
+    {
+      "id": "prezentacja-fizjoterapia",
+      "nazwa": "2. Prezentacja fizjoterapia",
+      "pytania": [
+        {
+          "pytanie": "Komu przypisuje się słowa, że ruch może zastąpić prawie każdy lek, ale żaden lek nie zastąpi ruchu?",
+          "poprawna": "Wojciechowi Oczce",
+          "bledne": [
+            "Wiktorowi Dedze",
+            "Hipokratesowi",
+            "Izydorowi Zabłudowskiemu"
+          ],
+          "wyjasnienie": "Wojciech Oczko był nadwornym lekarzem m.in. Stefana Batorego, w XVI wieku."
+        },
+        {
+          "pytanie": "Jaka jest relacja między fizjoterapią a rehabilitacją?",
+          "poprawna": "Fizjoterapia jest częścią rehabilitacji",
+          "bledne": [
+            "Rehabilitacja jest częścią fizjoterapii",
+            "To dwie nazwy tego samego działania",
+            "To dziedziny, które się wykluczają"
+          ],
+          "wyjasnienie": "Rehabilitacja obejmuje też wsparcie psychologiczne, społeczne i zawodowe."
+        },
+        {
+          "pytanie": "Trzy główne dziedziny fizjoterapii to:",
+          "poprawna": "fizykoterapia, kinezyterapia i terapie manualne",
+          "bledne": [
+            "farmakoterapia, chirurgia i psychoterapia",
+            "ortopedia, neurologia i reumatologia",
+            "masaż, akupunktura i ziołolecznictwo"
+          ],
+          "wyjasnienie": "Podział wynika z rodzaju bodźca: czynniki fizyczne, ruch oraz oddziaływanie rąk terapeuty."
+        },
+        {
+          "pytanie": "Ultradźwięki, laser i pole magnetyczne wykorzystuje się w:",
+          "poprawna": "fizykoterapii",
+          "bledne": [
+            "kinezyterapii",
+            "terapii manualnej",
+            "ergoterapii"
+          ],
+          "wyjasnienie": "Fizykoterapia stosuje bodźce fizykalne, m.in. w celu zmniejszenia bólu i wspomagania gojenia."
+        },
+        {
+          "pytanie": "Kinezyterapia miejscowa różni się od ogólnoustrojowej tym, że:",
+          "poprawna": "dotyczy wybranej okolicy ciała",
+          "bledne": [
+            "nie wymaga udziału pacjenta",
+            "korzysta z prądu elektrycznego",
+            "trwa zawsze krócej niż 5 minut"
+          ],
+          "wyjasnienie": "Kinezyterapia ogólnoustrojowa oddziałuje na cały układ ruchu i wydolność."
+        },
+        {
+          "pytanie": "Mobilizacje i manipulacje stawowe należą do:",
+          "poprawna": "terapii manualnej",
+          "bledne": [
+            "fizykoterapii",
+            "balneoterapii",
+            "hydroterapii"
+          ],
+          "wyjasnienie": "Terapia manualna opiera się na biomechanice i oddziaływaniu rąk terapeuty."
+        },
+        {
+          "pytanie": "Na czym polega leczenie zachowawcze?",
+          "poprawna": "Na leczeniu bez operacji",
+          "bledne": [
+            "Na leczeniu tuż po operacji",
+            "Na wymianie stawu na protezę",
+            "Na wstrzymaniu wszelkich zabiegów"
+          ],
+          "wyjasnienie": "Fizjoterapia jako leczenie zachowawcze może opóźnić operację albo pozwolić jej uniknąć."
+        },
+        {
+          "pytanie": "Na czym polega aloplastyka stawu?",
+          "poprawna": "Na zastąpieniu stawu lub jego części protezą",
+          "bledne": [
+            "Na wypłukaniu stawu płynem fizjologicznym",
+            "Na unieruchomieniu stawu w opatrunku gipsowym",
+            "Na ręcznym nastawieniu zwichniętego stawu"
+          ],
+          "wyjasnienie": "Fizjoterapia towarzyszy pacjentowi przed operacją, tuż po niej i w okresie rekonwalescencji."
+        }
+      ]
+    },
+    {
+      "id": "cele-rehabilitacji",
+      "nazwa": "Cele i zadania rehabilitacji",
+      "pytania": [
+        {
+          "pytanie": "Jakie cztery cechy ma polski model rehabilitacji?",
+          "poprawna": "Powszechność, wczesność, kompleksowość i ciągłość",
+          "bledne": [
+            "Dobrowolność, odpłatność, krótkotrwałość i prostota",
+            "Systematyczność, stopniowanie, indywidualizacja i aktywność",
+            "Dostępność, anonimowość, jednorazowość i szybkość"
+          ],
+          "wyjasnienie": "Ten model został doceniony w świecie. Współtworzył go m.in. prof. Wiktor Dega."
+        },
+        {
+          "pytanie": "Zasada wczesności rehabilitacji oznacza jej rozpoczęcie:",
+          "poprawna": "od pierwszych dni hospitalizacji",
+          "bledne": [
+            "po wypisie pacjenta ze szpitala",
+            "po pełnym wygojeniu tkanek",
+            "po miesiącu od zachorowania"
+          ],
+          "wyjasnienie": "Chodzi przede wszystkim o rehabilitację przyłóżkową."
+        },
+        {
+          "pytanie": "Co oznacza kompleksowość rehabilitacji?",
+          "poprawna": "Wszechstronne podejście do pacjenta",
+          "bledne": [
+            "Dostępność zabiegów dla każdego",
+            "Prowadzenie terapii bez przerw",
+            "Rozpoczęcie terapii już w szpitalu"
+          ],
+          "wyjasnienie": "Obejmuje usprawnianie lecznicze, psychologiczne, zawodowe i społeczne. Leczy się człowieka, a nie chorobę."
+        },
+        {
+          "pytanie": "Kogo uważa się za twórcę polskiej szkoły rehabilitacji?",
+          "poprawna": "Wiktora Degę",
+          "bledne": [
+            "Wojciecha Oczkę",
+            "Johana Mezgera",
+            "Pera Henrika Linga"
+          ],
+          "wyjasnienie": "Prof. Dega mówił, że ruch jako lek nie ma substancji ani opakowania. Ling i Mezger to postacie z historii masażu."
+        },
+        {
+          "pytanie": "Pacjent po udarze mózgu wymaga przede wszystkim rehabilitacji:",
+          "poprawna": "neurologicznej",
+          "bledne": [
+            "pulmonologicznej",
+            "ortopedycznej",
+            "onkologicznej"
+          ],
+          "wyjasnienie": "Rehabilitacja neurologiczna obejmuje też urazy czaszkowo-mózgowe, stwardnienie rozsiane i chorobę Parkinsona."
+        },
+        {
+          "pytanie": "Dla kogo jest przeznaczona rehabilitacja pulmonologiczna?",
+          "poprawna": "Dla chorych na astmę i POChP",
+          "bledne": [
+            "Dla chorych po zawale serca",
+            "Dla kobiet po porodzie",
+            "Dla osób po złamaniu kości udowej"
+          ],
+          "wyjasnienie": "Rehabilitacja pulmonologiczna, czyli oddechowa, poprawia wydolność płuc i ułatwia oddychanie."
+        },
+        {
+          "pytanie": "Definicja masażu używana w rehabilitacji mówi o:",
+          "poprawna": "sprężystym odkształcaniu tkanek",
+          "bledne": [
+            "trwałym odkształcaniu tkanek",
+            "przepływie prądu przez tkanki",
+            "biernym ruchu w stawach"
+          ],
+          "wyjasnienie": "Po sprężystym odkształceniu tkanki wracają do pierwotnego kształtu. Odkształcenie trwałe oznaczałoby uszkodzenie."
+        },
+        {
+          "pytanie": "Od czego w dużej mierze zależy powodzenie rehabilitacji?",
+          "poprawna": "Od współpracy i motywacji pacjenta",
+          "bledne": [
+            "Od liczby przyjmowanych leków",
+            "Od ceny wykonywanych zabiegów",
+            "Od płci prowadzącego terapeuty"
+          ],
+          "wyjasnienie": "Same zajęcia nie wystarczą. Pacjent powinien stosować zalecenia także w domu."
+        }
+      ]
+    },
+    {
+      "id": "badanie-podmiotowe",
+      "nazwa": "Badanie podmiotowe i przedmiotowe",
+      "pytania": [
+        {
+          "pytanie": "Jak inaczej nazywa się badanie podmiotowe?",
+          "poprawna": "Wywiad",
+          "bledne": [
+            "Oglądanie",
+            "Palpacja",
+            "Osłuchiwanie"
+          ],
+          "wyjasnienie": "Oglądanie, palpacja i osłuchiwanie należą do badania przedmiotowego."
+        },
+        {
+          "pytanie": "Z jakich części składa się wywiad?",
+          "poprawna": "Z osobowej, chorobowej i socjalnej",
+          "bledne": [
+            "Z oglądania, opukiwania i osłuchiwania",
+            "Z pomiaru tętna, ciśnienia i oddechów",
+            "Z testów kodowych i instrumentalnych"
+          ],
+          "wyjasnienie": "Część socjalna mówi m.in. o warunkach mieszkaniowych i możliwości uzyskania pomocy w domu."
+        },
+        {
+          "pytanie": "O co pytamy w wywiadzie socjalnym?",
+          "poprawna": "O warunki mieszkaniowe pacjenta",
+          "bledne": [
+            "O charakter i miejsce bólu",
+            "O przebyte operacje",
+            "O przyjmowane leki"
+          ],
+          "wyjasnienie": "Ból należy do wywiadu chorobowego, a leki i operacje do osobowego."
+        },
+        {
+          "pytanie": "Do czego służy goniometr?",
+          "poprawna": "Do pomiaru zakresu ruchu w stawach",
+          "bledne": [
+            "Do pomiaru siły uścisku dłoni",
+            "Do pomiaru pojemności płuc",
+            "Do pomiaru grubości fałdu skórnego"
+          ],
+          "wyjasnienie": "Siłę uścisku mierzy siłomierz, a pojemność płuc spirometr."
+        },
+        {
+          "pytanie": "Które badanie jest testem instrumentalnym?",
+          "poprawna": "Elektromiografia (EMG)",
+          "bledne": [
+            "Test Lovetta",
+            "Wskaźnik Barthel",
+            "Analogowa skala bólu"
+          ],
+          "wyjasnienie": "Testy instrumentalne dają wynik obiektywny w jednostkach miary. Pozostałe to testy kodowe, czyli skale punktowe."
+        },
+        {
+          "pytanie": "Co ocenia test Lovetta?",
+          "poprawna": "Siłę mięśniową",
+          "bledne": [
+            "Napięcie spastyczne",
+            "Samodzielność pacjenta",
+            "Równowagę w staniu"
+          ],
+          "wyjasnienie": "Spastyczność ocenia skala Ashwortha, a samodzielność w codziennych czynnościach wskaźnik Barthel."
+        },
+        {
+          "pytanie": "Co można wykryć za pomocą dotyku (palpacji)?",
+          "poprawna": "Obrzęki i wzmożone napięcie mięśni",
+          "bledne": [
+            "Szmery nad polami płucnymi",
+            "Odgłos opukowy jamy brzusznej",
+            "Pojemność życiową płuc"
+          ],
+          "wyjasnienie": "Palpacja pozwala też znaleźć punkty bolesne i zgrubienia. To podstawowe narzędzie masażysty."
+        },
+        {
+          "pytanie": "Jaki zakres tętna spoczynkowego uznaje się za prawidłowy?",
+          "poprawna": "60–90 uderzeń na minutę",
+          "bledne": [
+            "30–50 uderzeń na minutę",
+            "90–120 uderzeń na minutę",
+            "120–150 uderzeń na minutę"
+          ],
+          "wyjasnienie": "Tętno poniżej 60/min jest wolne, a powyżej 90/min przyspieszone, co może świadczyć o chorobie."
+        },
+        {
+          "pytanie": "O czym świadczy szybki powrót tętna do normy po wysiłku?",
+          "poprawna": "O dobrym przystosowaniu układu krążenia",
+          "bledne": [
+            "O niedoborze witaminy D",
+            "O osłabieniu mięśni oddechowych",
+            "O podwyższonym ciśnieniu krwi"
+          ],
+          "wyjasnienie": "Dlatego tętno mierzy się przed wysiłkiem i po nim, np. po 20 przysiadach."
+        },
+        {
+          "pytanie": "Dlaczego zakres ruchu mierzy się po obu stronach ciała?",
+          "poprawna": "Aby porównać strony ze sobą",
+          "bledne": [
+            "Aby rozgrzać stawy przed zabiegiem",
+            "Aby wyłączyć działanie grawitacji",
+            "Aby skrócić czas badania"
+          ],
+          "wyjasnienie": "Strona zdrowa jest punktem odniesienia dla strony objętej dolegliwościami."
+        }
+      ]
+    },
+    {
+      "id": "postawa-ciala",
+      "nazwa": "Prawidłowa postawa ciała",
+      "pytania": [
+        {
+          "pytanie": "Prawidłowa postawa ciała powinna wymagać:",
+          "poprawna": "małego wydatku energetycznego",
+          "bledne": [
+            "stałego, silnego napięcia mięśni",
+            "pogłębienia lordozy lędźwiowej",
+            "przeprostu w stawach kolanowych"
+          ],
+          "wyjasnienie": "Dobra postawa jest stabilna i zrównoważona, a przy tym zapewnia właściwe ułożenie narządów wewnętrznych."
+        },
+        {
+          "pytanie": "Z których stron ocenia się sylwetkę w badaniu statycznym?",
+          "poprawna": "Z przodu, z tyłu i z boku",
+          "bledne": [
+            "Tylko z przodu i z tyłu",
+            "Tylko z boku",
+            "Tylko z tyłu i z góry"
+          ],
+          "wyjasnienie": "Każda strona daje inne informacje, np. krzywizny kręgosłupa najlepiej widać z boku."
+        },
+        {
+          "pytanie": "Które punkty ocenia się, patrząc na sylwetkę od tyłu?",
+          "poprawna": "Kąty dolne łopatek i doły podkolanowe",
+          "bledne": [
+            "Rzepki i obojczyki",
+            "Kolce biodrowe przednie górne i pępek",
+            "Mostek i paluchy"
+          ],
+          "wyjasnienie": "Z tyłu widać także ustawienie ścięgien Achillesa i wysokość pośladków."
+        },
+        {
+          "pytanie": "W prawidłowej postawie, oglądanej z boku, w jednej pionowej linii leżą:",
+          "poprawna": "płatek ucha, środek stawu ramiennego i staw biodrowy",
+          "bledne": [
+            "czubek nosa, mostek i paluch",
+            "potylica, kąt dolny łopatki i pięta",
+            "broda, pępek i rzepka"
+          ],
+          "wyjasnienie": "Linia przechodzi też przez przejście piersiowo-lędźwiowe, staw kolanowy i skokowy."
+        },
+        {
+          "pytanie": "Jak powinny być ustawione łopatki w prawidłowej postawie?",
+          "poprawna": "Na tej samej wysokości, przylegające do pleców",
+          "bledne": [
+            "Jedna wyżej po stronie ręki dominującej",
+            "Z odstającymi brzegami przyśrodkowymi",
+            "Z kątami dolnymi uniesionymi do góry"
+          ],
+          "wyjasnienie": "Odstawanie łopatek może świadczyć m.in. o osłabieniu mięśnia zębatego przedniego."
+        },
+        {
+          "pytanie": "Co zwykle dzieje się, gdy jeden odcinek ciała jest ustawiony nieprawidłowo?",
+          "poprawna": "Inne odcinki kompensują to ustawienie",
+          "bledne": [
+            "Pozostałe odcinki nie reagują",
+            "Zwiększa się wzrost całego ciała",
+            "Zanika napięcie wszystkich mięśni"
+          ],
+          "wyjasnienie": "Dlatego ból może pojawić się daleko od jego pierwotnej przyczyny."
+        }
+      ]
+    },
+    {
+      "id": "badania-konczyna-gorna",
+      "nazwa": "Statyczne badania odcinkowe – kończyna górna",
+      "pytania": [
+        {
+          "pytanie": "Między jakimi punktami mierzy się względną długość kończyny górnej?",
+          "poprawna": "Od wyrostka barkowego do wyrostka rylcowatego kości promieniowej",
+          "bledne": [
+            "Od guzka większego do wyrostka rylcowatego kości promieniowej",
+            "Od guzka większego do opuszki palca III",
+            "Od wyrostka łokciowego do opuszki palca III"
+          ],
+          "wyjasnienie": "Pomiar względny zaczyna się na sąsiedniej kości (łopatce), a bezwzględny na kości ramiennej."
+        },
+        {
+          "pytanie": "Skąd rozpoczyna się pomiar bezwzględnej długości kończyny górnej?",
+          "poprawna": "Od guzka większego kości ramiennej",
+          "bledne": [
+            "Od wyrostka barkowego łopatki",
+            "Od końca mostkowego obojczyka",
+            "Od wyrostka kruczego łopatki"
+          ],
+          "wyjasnienie": "Pomiar kończy się na wyrostku rylcowatym kości promieniowej."
+        },
+        {
+          "pytanie": "Na czym kończy się pomiar absolutnej długości kończyny górnej?",
+          "poprawna": "Na opuszce palca III",
+          "bledne": [
+            "Na wyrostku rylcowatym kości promieniowej",
+            "Na wyrostku łokciowym",
+            "Na głowie III kości śródręcza"
+          ],
+          "wyjasnienie": "Gdy brakuje palca III, mierzy się do najdłuższego palca."
+        },
+        {
+          "pytanie": "W jakiej pozycji mierzy się długość ramienia?",
+          "poprawna": "Z łokciem zgiętym do 90°",
+          "bledne": [
+            "Z łokciem w pełnym wyproście",
+            "W leżeniu przodem",
+            "Z ręką uniesioną nad głowę"
+          ],
+          "wyjasnienie": "Pacjent siedzi na krześle z oparciem."
+        },
+        {
+          "pytanie": "Jak mierzy się długość przedramienia?",
+          "poprawna": "Od wyrostka łokciowego do wyrostka rylcowatego kości promieniowej",
+          "bledne": [
+            "Od nadkłykcia bocznego do opuszki palca III",
+            "Od wyrostka barkowego do wyrostka łokciowego",
+            "Od guzowatości promieniowej do kości grochowatej"
+          ],
+          "wyjasnienie": "Odcinek od wyrostka barkowego do łokciowego to długość względna ramienia."
+        },
+        {
+          "pytanie": "Szerokość ręki mierzy się między kośćmi śródręcza:",
+          "poprawna": "II i V",
+          "bledne": [
+            "I i V",
+            "I i IV",
+            "III i V"
+          ],
+          "wyjasnienie": "Punkty zaznacza się na grzbietowej stronie ręki."
+        }
+      ]
+    },
+    {
+      "id": "badania-konczyna-dolna",
+      "nazwa": "Statyczne badania odcinkowe – kończyna dolna",
+      "pytania": [
+        {
+          "pytanie": "Co należy sprawdzić przed pomiarem długości kończyn dolnych?",
+          "poprawna": "Ustawienie miednicy",
+          "bledne": [
+            "Siłę mięśni brzucha",
+            "Tętno na tętnicy udowej",
+            "Wysklepienie stóp"
+          ],
+          "wyjasnienie": "Kolce biodrowe przednie górne i pępek powinny tworzyć trójkąt równoramienny."
+        },
+        {
+          "pytanie": "Skąd mierzy się względną długość kończyny dolnej?",
+          "poprawna": "Od kolca biodrowego przedniego górnego",
+          "bledne": [
+            "Od krętarza większego kości udowej",
+            "Od górnego brzegu spojenia łonowego",
+            "Od guza kulszowego kości miednicznej"
+          ],
+          "wyjasnienie": "Pomiar kończy się na kostce przyśrodkowej lub bocznej."
+        },
+        {
+          "pytanie": "Skąd mierzy się bezwzględną długość kończyny dolnej?",
+          "poprawna": "Od krętarza większego kości udowej",
+          "bledne": [
+            "Od kolca biodrowego przedniego górnego",
+            "Od grzebienia kości biodrowej",
+            "Od szpary stawu kolanowego"
+          ],
+          "wyjasnienie": "Pomiar biegnie do kostki bocznej goleni."
+        },
+        {
+          "pytanie": "Do którego miejsca mierzy się absolutną długość kończyny dolnej?",
+          "poprawna": "Do zewnętrznego brzegu stopy",
+          "bledne": [
+            "Do kostki bocznej",
+            "Do kostki przyśrodkowej",
+            "Do podstawy rzepki"
+          ],
+          "wyjasnienie": "Pomiar zaczyna się na krętarzu większym, a stopa jest ustawiona pod kątem 90°."
+        },
+        {
+          "pytanie": "Jak najłatwiej odnaleźć krętarz większy?",
+          "poprawna": "Wykonując rotację kończyny dolnej",
+          "bledne": [
+            "Prosząc o napięcie mięśni łydki",
+            "Zginając grzbietowo stopę",
+            "Uciskając dół pachwinowy"
+          ],
+          "wyjasnienie": "Podczas rotacji krętarz przesuwa się pod palcami badającego."
+        },
+        {
+          "pytanie": "Do czego służy pomiar obwodu kończyny?",
+          "poprawna": "Do oceny masy mięśniowej i obrzęku",
+          "bledne": [
+            "Do oceny długości kości",
+            "Do oceny ruchomości stawu",
+            "Do oceny czucia głębokiego"
+          ],
+          "wyjasnienie": "Obwody mierzy się zawsze na tych samych poziomach i porównuje z drugą kończyną."
+        },
+        {
+          "pytanie": "Od czego do czego mierzy się długość stopy?",
+          "poprawna": "Od guza piętowego do najdłuższego palca",
+          "bledne": [
+            "Od kostki bocznej do palca V",
+            "Od kości łódkowatej do palucha",
+            "Od ścięgna Achillesa do głowy I kości śródstopia"
+          ],
+          "wyjasnienie": "Pomiar wykonuje się po stronie podeszwowej."
+        }
+      ]
+    },
+    {
+      "id": "unieruchomienie",
+      "nazwa": "Wpływ unieruchomienia dla funkcji organizmu",
+      "pytania": [
+        {
+          "pytanie": "Jak często należy zmieniać pozycję pacjenta leżącego, aby zapobiec odleżynom?",
+          "poprawna": "Co 1–2 godziny",
+          "bledne": [
+            "Co 4–5 godzin",
+            "Co 8–10 godzin",
+            "Raz na dobę"
+          ],
+          "wyjasnienie": "Odleżyny powstają przez długotrwały ucisk, który prowadzi do niedotlenienia i martwicy tkanek."
+        },
+        {
+          "pytanie": "Które miejsce jest szczególnie narażone na odleżyny u osoby leżącej na plecach?",
+          "poprawna": "Okolica kości krzyżowej",
+          "bledne": [
+            "Przednia strona uda",
+            "Okolica pępka",
+            "Dół łokciowy"
+          ],
+          "wyjasnienie": "Zagrożone są miejsca, gdzie kość leży tuż pod skórą: pięty, łopatki, łokcie i potylica."
+        },
+        {
+          "pytanie": "Dlaczego nie wolno masować kończyny z aktywną zakrzepicą żył głębokich?",
+          "poprawna": "Skrzep może się oderwać i spowodować zator płucny",
+          "bledne": [
+            "Masaż może wywołać trwały przykurcz stawu",
+            "Masaż może przyspieszyć utratę masy kostnej",
+            "Skóra może ulec trwałemu przebarwieniu"
+          ],
+          "wyjasnienie": "Zator tętnicy płucnej jest stanem zagrożenia życia."
+        },
+        {
+          "pytanie": "Czego skutkiem dla układu ruchu jest długotrwałe unieruchomienie?",
+          "poprawna": "Zaników mięśni i przykurczów stawów",
+          "bledne": [
+            "Przerostu mięśni i wzrostu siły",
+            "Zwiększenia gęstości kości",
+            "Nadmiernej ruchomości stawów"
+          ],
+          "wyjasnienie": "Spada też gęstość kości, co zwiększa ryzyko złamań."
+        },
+        {
+          "pytanie": "Dlaczego osteoporozę nazywa się „cichym złodziejem kości”?",
+          "poprawna": "Długo nie daje objawów",
+          "bledne": [
+            "Powoduje utratę słuchu",
+            "Dotyczy wyłącznie kości czaszki",
+            "Rozwija się tylko podczas snu"
+          ],
+          "wyjasnienie": "Pierwszym sygnałem bywa dopiero złamanie po niewielkim urazie."
+        },
+        {
+          "pytanie": "Co przyspiesza spadek gęstości kości u kobiet po menopauzie?",
+          "poprawna": "Spadek poziomu estrogenów",
+          "bledne": [
+            "Wzrost poziomu insuliny",
+            "Nadmiar witaminy D",
+            "Umiarkowany wysiłek fizyczny"
+          ],
+          "wyjasnienie": "Sprzyjają mu także niedobór wapnia i witaminy D oraz niektóre leki."
+        },
+        {
+          "pytanie": "W jakim kierunku masuje się brzuch przy zaparciach?",
+          "poprawna": "Zgodnie z ruchem wskazówek zegara",
+          "bledne": [
+            "Przeciwnie do ruchu wskazówek zegara",
+            "Wyłącznie od pępka na zewnątrz",
+            "Wyłącznie od mostka do spojenia łonowego"
+          ],
+          "wyjasnienie": "To kierunek przesuwania treści w jelicie grubym: w górę po prawej, w poprzek i w dół po lewej stronie."
+        },
+        {
+          "pytanie": "Kiedy najlepiej wykonać masaż brzucha przy spowolnionej perystaltyce?",
+          "poprawna": "Około godzinę po posiłku",
+          "bledne": [
+            "Bezpośrednio po posiłku",
+            "W trakcie posiłku",
+            "Tuż przed posiłkiem"
+          ],
+          "wyjasnienie": "Pacjent leży z rozluźnionym brzuchem, a ruchy są delikatne i okrężne."
+        },
+        {
+          "pytanie": "Drenaż ułożeniowy polega na:",
+          "poprawna": "ułatwianiu odpływu wydzieliny z płuc przez zmianę pozycji",
+          "bledne": [
+            "uciskaniu kończyn mankietem wypełnionym powietrzem",
+            "układaniu pacjenta z nogami w górze po wysiłku",
+            "opukiwaniu klatki piersiowej dłońmi w kształcie łyżek"
+          ],
+          "wyjasnienie": "Często łączy się go z oklepywaniem klatki piersiowej, które pomaga oderwać wydzielinę."
+        },
+        {
+          "pytanie": "Które ćwiczenie pomaga zapobiegać zapaleniu płuc u osoby unieruchomionej?",
+          "poprawna": "Dmuchanie balonów",
+          "bledne": [
+            "Zaciskanie pięści",
+            "Krążenia stóp",
+            "Napinanie pośladków"
+          ],
+          "wyjasnienie": "Ćwiczenia oddechowe przeciwdziałają zaleganiu wydzieliny i wzmacniają mięśnie oddechowe."
+        },
+        {
+          "pytanie": "Czego należy unikać podczas zmiany pozycji pacjenta leżącego?",
+          "poprawna": "Przeciągania go po pościeli",
+          "bledne": [
+            "Używania poduszek pozycjonujących",
+            "Układania go na boku",
+            "Informowania go o ruchu"
+          ],
+          "wyjasnienie": "Przeciąganie wywołuje siły rozdzierające, które uszkadzają skórę."
+        }
+      ]
+    }
+  ]
+}

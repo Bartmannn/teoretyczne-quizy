@@ -1,0 +1,1911 @@
+{
+  "kategoria": "Anatomia i fizjologia",
+  "prezentacje": [
+    {
+      "id": "anatomia-wstep",
+      "nazwa": "Anatomia i fizjologia – wstęp",
+      "pytania": [
+        {
+          "pytanie": "Czym zajmuje się anatomia topograficzna?",
+          "poprawna": "Wzajemnym położeniem narządów i struktur ciała",
+          "bledne": [
+            "Zmianami chorobowymi powstającymi w narządach",
+            "Budową tkanek oglądanych pod mikroskopem",
+            "Czynnościami życiowymi całego organizmu"
+          ],
+          "wyjasnienie": "Zmiany chorobowe bada anatomia patologiczna, obraz spod mikroskopu – anatomia mikroskopowa, a czynności życiowe – fizjologia."
+        },
+        {
+          "pytanie": "Homeostaza to:",
+          "poprawna": "zdolność organizmu do utrzymywania stałych parametrów wewnętrznych",
+          "bledne": [
+            "proces rozpadu glikogenu zachodzący w pracujących mięśniach",
+            "przekazywanie impulsu nerwowego przez połączenia synaptyczne",
+            "odkładanie się soli mineralnych w macierzy tkanki kostnej"
+          ],
+          "wyjasnienie": "Homeostaza to równowaga fizykochemiczna utrzymywana dzięki samoregulacji procesów biologicznych."
+        },
+        {
+          "pytanie": "Który układ stanowi czynny aparat ruchu?",
+          "poprawna": "Mięśniowy",
+          "bledne": [
+            "Kostny",
+            "Limfatyczny",
+            "Dokrewny"
+          ],
+          "wyjasnienie": "Układ kostny to bierny aparat ruchu. Czynnie poruszają nim kurczące się mięśnie."
+        },
+        {
+          "pytanie": "Nauka o mięśniach szkieletowych to:",
+          "poprawna": "miologia",
+          "bledne": [
+            "osteologia",
+            "histologia",
+            "angiologia"
+          ],
+          "wyjasnienie": "Osteologia zajmuje się kośćmi, histologia tkankami, a angiologia naczyniami."
+        },
+        {
+          "pytanie": "Z ilu kości składa się przeciętnie szkielet dorosłego człowieka?",
+          "poprawna": "Około 206",
+          "bledne": [
+            "Około 156",
+            "Około 256",
+            "Około 306"
+          ],
+          "wyjasnienie": "Noworodek ma około 270 kości. Z wiekiem część z nich się zrasta, dlatego dorosły ma ich mniej."
+        },
+        {
+          "pytanie": "Staw złożony to taki, który:",
+          "poprawna": "jest zbudowany z więcej niż dwóch kości",
+          "bledne": [
+            "wykonuje ruch w więcej niż jednej osi",
+            "zawiera łąkotki albo krążek stawowy",
+            "nie ma własnej torebki stawowej"
+          ],
+          "wyjasnienie": "Podział na stawy proste i złożone zależy wyłącznie od liczby kości. Prosty tworzą dwie kości."
+        },
+        {
+          "pytanie": "Który staw jest przykładem stawu siodełkowatego?",
+          "poprawna": "Staw nadgarstkowo-śródręczny kciuka",
+          "bledne": [
+            "Staw promieniowo-nadgarstkowy",
+            "Staw międzypaliczkowy palca II",
+            "Staw szczytowo-obrotowy"
+          ],
+          "wyjasnienie": "Dzięki siodełkowatemu kształtowi powierzchni kciuk może się przeciwstawiać pozostałym palcom."
+        },
+        {
+          "pytanie": "Staw biodrowy zalicza się do stawów:",
+          "poprawna": "kulistych panewkowych",
+          "bledne": [
+            "kulistych wolnych",
+            "zawiasowych",
+            "eliptycznych"
+          ],
+          "wyjasnienie": "Kulisty wolny jest staw ramienny. W biodrze głowa jest głęboko objęta panewką, co daje stabilność kosztem ruchomości."
+        },
+        {
+          "pytanie": "Staw promieniowo-nadgarstkowy jest stawem:",
+          "poprawna": "eliptycznym",
+          "bledne": [
+            "siodełkowatym",
+            "obrotowym",
+            "śrubowym"
+          ],
+          "wyjasnienie": "Staw eliptyczny (kłykciowy) jest dwuosiowy: pozwala na zgięcie i wyprost oraz odwodzenie i przywodzenie ręki."
+        },
+        {
+          "pytanie": "Z jakich dwóch warstw zbudowana jest torebka stawowa?",
+          "poprawna": "Z błony włóknistej i błony maziowej",
+          "bledne": [
+            "Z błony surowiczej i błony śluzowej",
+            "Z istoty zbitej i istoty gąbczastej",
+            "Z warstwy chrzęstnej i warstwy kostnej"
+          ],
+          "wyjasnienie": "Zewnętrzna błona włóknista stabilizuje staw, a wewnętrzna błona maziowa wytwarza maź."
+        },
+        {
+          "pytanie": "Jaka chrząstka pokrywa powierzchnie stawowe?",
+          "poprawna": "Szklista",
+          "bledne": [
+            "Włóknista",
+            "Sprężysta",
+            "Nasadowa"
+          ],
+          "wyjasnienie": "Chrząstka szklista jest gładka i sprężysta, dzięki czemu zmniejsza tarcie w stawie."
+        },
+        {
+          "pytanie": "Do kości pneumatycznych należy:",
+          "poprawna": "kość czołowa",
+          "bledne": [
+            "kość łokciowa",
+            "kość grochowata",
+            "kość ciemieniowa"
+          ],
+          "wyjasnienie": "Kości pneumatyczne zawierają przestrzenie wysłane błoną śluzową i wypełnione powietrzem, np. zatokę czołową."
+        },
+        {
+          "pytanie": "Kręgi zalicza się do kości:",
+          "poprawna": "różnokształtnych",
+          "bledne": [
+            "pneumatycznych",
+            "płaskich",
+            "długich"
+          ],
+          "wyjasnienie": "Kształtu kręgu nie da się opisać trzema prostymi wymiarami, stąd osobna grupa."
+        },
+        {
+          "pytanie": "Która kość jest przykładem kości płaskiej?",
+          "poprawna": "Łopatka",
+          "bledne": [
+            "Kość udowa",
+            "Kość łódeczkowata",
+            "Trzon kręgu"
+          ],
+          "wyjasnienie": "Kości płaskie mają dużą powierzchnię i małą grubość. Kość udowa jest długa, a łódeczkowata krótka."
+        },
+        {
+          "pytanie": "Co zawiera jama szpikowa w trzonie kości długiej?",
+          "poprawna": "Szpik kostny",
+          "bledne": [
+            "Maź stawową",
+            "Płyn mózgowo-rdzeniowy",
+            "Chrząstkę włóknistą"
+          ],
+          "wyjasnienie": "Jama szpikowa znajduje się w trzonie, czyli środkowej części kości długiej."
+        },
+        {
+          "pytanie": "Jakie jest jedno z głównych zadań układu limfatycznego?",
+          "poprawna": "Zbieranie nadmiaru płynów tkankowych",
+          "bledne": [
+            "Wytwarzanie hormonów regulujących wzrost",
+            "Doprowadzanie tlenu do tkanek",
+            "Przewodzenie bodźców czuciowych"
+          ],
+          "wyjasnienie": "Układ limfatyczny odprowadza też składniki odżywcze z przewodu pokarmowego do krwi."
+        },
+        {
+          "pytanie": "W pozycji anatomicznej dłonie są skierowane:",
+          "poprawna": "stroną dłoniową do przodu",
+          "bledne": [
+            "stroną dłoniową do tyłu",
+            "stroną dłoniową do uda",
+            "stroną grzbietową do przodu"
+          ],
+          "wyjasnienie": "To ustawienie supinacyjne: kciuki są po stronie bocznej, a kości przedramienia leżą równolegle."
+        }
+      ]
+    },
+    {
+      "id": "okreslenia-topograficzne",
+      "nazwa": "Określenia topograficzne w poszczególnych obszarach ciała",
+      "pytania": [
+        {
+          "pytanie": "Która płaszczyzna dzieli ciało na część przednią i tylną?",
+          "poprawna": "Czołowa",
+          "bledne": [
+            "Strzałkowa",
+            "Poprzeczna",
+            "Pośrodkowa"
+          ],
+          "wyjasnienie": "Płaszczyzna strzałkowa dzieli ciało na część prawą i lewą, a poprzeczna na górną i dolną."
+        },
+        {
+          "pytanie": "Która płaszczyzna dzieli ciało na część górną i dolną?",
+          "poprawna": "Poprzeczna",
+          "bledne": [
+            "Czołowa",
+            "Strzałkowa",
+            "Pośrodkowa"
+          ],
+          "wyjasnienie": "Płaszczyznę poprzeczną wyznaczają oś poprzeczna i oś strzałkowa."
+        },
+        {
+          "pytanie": "Oś strzałkowa przebiega:",
+          "poprawna": "od przodu do tyłu",
+          "bledne": [
+            "z góry na dół",
+            "od strony prawej do lewej",
+            "od barku do przeciwnego biodra"
+          ],
+          "wyjasnienie": "Oś strzałkowa wyznacza kierunek przedni i tylny, czyli brzuszny i grzbietowy."
+        },
+        {
+          "pytanie": "Określenie „proksymalny” (proximalis) na kończynie oznacza położenie:",
+          "poprawna": "bliżej tułowia",
+          "bledne": [
+            "bliżej palców",
+            "bliżej powierzchni skóry",
+            "bliżej linii środkowej"
+          ],
+          "wyjasnienie": "Przeciwieństwem jest dystalny (distalis), czyli położony dalej od tułowia."
+        },
+        {
+          "pytanie": "Łokieć w stosunku do nadgarstka leży:",
+          "poprawna": "bliżej (proksymalnie)",
+          "bledne": [
+            "dalej (dystalnie)",
+            "przyśrodkowo",
+            "powierzchownie"
+          ],
+          "wyjasnienie": "Łokieć jest bliżej nasady kończyny, dlatego leży proksymalnie względem nadgarstka."
+        },
+        {
+          "pytanie": "Termin „caudalis” oznacza kierunek:",
+          "poprawna": "ogonowy",
+          "bledne": [
+            "czaszkowy",
+            "brzuszny",
+            "grzbietowy"
+          ],
+          "wyjasnienie": "Cranialis to czaszkowy, ventralis brzuszny, a dorsalis grzbietowy."
+        },
+        {
+          "pytanie": "Jak nazywa się strona przedramienia, po której leży kciuk?",
+          "poprawna": "Promieniowa",
+          "bledne": [
+            "Łokciowa",
+            "Piszczelowa",
+            "Strzałkowa"
+          ],
+          "wyjasnienie": "Kość promieniowa leży bocznie, po stronie kciuka. Kość łokciowa leży po stronie małego palca."
+        },
+        {
+          "pytanie": "Strona strzałkowa podudzia to strona:",
+          "poprawna": "boczna",
+          "bledne": [
+            "przyśrodkowa",
+            "przednia",
+            "tylna"
+          ],
+          "wyjasnienie": "Strzałka leży po stronie małego palca stopy. Piszczel leży po stronie przyśrodkowej, od palucha."
+        },
+        {
+          "pytanie": "Dolną powierzchnię stopy określa się jako:",
+          "poprawna": "podeszwową (plantaris)",
+          "bledne": [
+            "dłoniową (palmaris)",
+            "grzbietową (dorsalis)",
+            "piszczelową (tibialis)"
+          ],
+          "wyjasnienie": "Grzbietowa jest górna powierzchnia stopy, a określenie „dłoniowy” dotyczy ręki."
+        },
+        {
+          "pytanie": "Struktura określona jako „medianus” leży:",
+          "poprawna": "dokładnie w linii środkowej ciała",
+          "bledne": [
+            "bliżej linii środkowej niż boku",
+            "z dala od linii środkowej ciała",
+            "tuż pod powierzchnią skóry"
+          ],
+          "wyjasnienie": "Nie należy mylić: medianus to pośrodkowy, a medialis to przyśrodkowy, czyli bliżej linii środkowej."
+        },
+        {
+          "pytanie": "„Profundus” to określenie struktury:",
+          "poprawna": "głębokiej",
+          "bledne": [
+            "powierzchownej",
+            "zewnętrznej",
+            "bocznej"
+          ],
+          "wyjasnienie": "Przeciwieństwem jest superficialis, czyli powierzchowny. Stąd np. mięsień zginacz głęboki i powierzchowny palców."
+        }
+      ]
+    },
+    {
+      "id": "tkanka-laczna",
+      "nazwa": "Tkanka łączna",
+      "pytania": [
+        {
+          "pytanie": "Które włókna tkanki łącznej są wytrzymałe i nierozciągliwe?",
+          "poprawna": "Kolagenowe",
+          "bledne": [
+            "Sprężyste",
+            "Mięśniowe",
+            "Nerwowe"
+          ],
+          "wyjasnienie": "Włókna kolagenowe budują m.in. ścięgna, więzadła i powięzi. Włókna sprężyste, z elastyny, dają się rozciągać."
+        },
+        {
+          "pytanie": "Jakie komórki produkują włókna istoty międzykomórkowej tkanki łącznej?",
+          "poprawna": "Fibroblasty",
+          "bledne": [
+            "Osteoklasty",
+            "Histiocyty",
+            "Erytrocyty"
+          ],
+          "wyjasnienie": "Histiocyty to makrofagi o funkcji obronnej, a osteoklasty niszczą tkankę kostną."
+        },
+        {
+          "pytanie": "Jakie substancje zawierają komórki tuczne?",
+          "poprawna": "Heparynę i histaminę",
+          "bledne": [
+            "Aktynę i miozynę",
+            "Wapń i fosfor",
+            "Kolagen i elastynę"
+          ],
+          "wyjasnienie": "Heparyna hamuje krzepnięcie krwi, a histamina zwiększa przepuszczalność naczyń włosowatych."
+        },
+        {
+          "pytanie": "Tkanka łączna zbita (włóknista) buduje:",
+          "poprawna": "ścięgna i więzadła",
+          "bledne": [
+            "krew i limfę",
+            "szpik kostny żółty",
+            "nabłonek skóry"
+          ],
+          "wyjasnienie": "Tkanka łączna zbita tworzy też powięzie, torebki stawowe i skórę właściwą."
+        },
+        {
+          "pytanie": "Dlaczego chrząstka regeneruje się wolno?",
+          "poprawna": "Nie ma własnych naczyń krwionośnych",
+          "bledne": [
+            "Nie zawiera żywych komórek",
+            "Jest całkowicie zmineralizowana",
+            "Zawiera zbyt dużo zakończeń nerwowych"
+          ],
+          "wyjasnienie": "Chrząstka nie ma naczyń ani nerwów. Odżywia się na drodze dyfuzji z naczyń ochrzęstnej."
+        },
+        {
+          "pytanie": "Z jakiej chrząstki zbudowane są krążki międzykręgowe?",
+          "poprawna": "Z włóknistej",
+          "bledne": [
+            "Ze szklistej",
+            "Ze sprężystej",
+            "Z nasadowej"
+          ],
+          "wyjasnienie": "Chrząstka włóknista zawiera grube pęczki kolagenu. Tworzy też spojenie łonowe."
+        },
+        {
+          "pytanie": "W której strukturze występuje chrząstka sprężysta?",
+          "poprawna": "W małżowinie usznej",
+          "bledne": [
+            "W spojeniu łonowym",
+            "W chrząstkach żebrowych",
+            "Na powierzchniach stawowych"
+          ],
+          "wyjasnienie": "Chrząstkę sprężystą znajdziemy też w przewodzie słuchowym i niektórych chrząstkach krtani."
+        },
+        {
+          "pytanie": "Które komórki odpowiadają za resorpcję kości?",
+          "poprawna": "Osteoklasty",
+          "bledne": [
+            "Osteoblasty",
+            "Osteocyty",
+            "Chondrocyty"
+          ],
+          "wyjasnienie": "Osteoklasty to komórki kościogubne, a osteoblasty to komórki kościotwórcze. Przewaga osteoklastów prowadzi do osteoporozy."
+        },
+        {
+          "pytanie": "Podstawową jednostką budowy tkanki kostnej zbitej jest:",
+          "poprawna": "osteon",
+          "bledne": [
+            "beleczka kostna",
+            "chondrocyt",
+            "lamella"
+          ],
+          "wyjasnienie": "W osteonie blaszki kostne układają się koncentrycznie wokół kanału Haversa."
+        },
+        {
+          "pytanie": "Co przebiega w kanale Haversa?",
+          "poprawna": "Naczynia odżywiające kość",
+          "bledne": [
+            "Włókna mięśniowe gładkie",
+            "Szpik kostny czerwony",
+            "Maź stawowa"
+          ],
+          "wyjasnienie": "Poprzecznie do kanałów Haversa biegną kanały Volkmanna, które także zawierają naczynia."
+        },
+        {
+          "pytanie": "Gdzie w kości długiej występuje głównie tkanka kostna gąbczasta?",
+          "poprawna": "W nasadach",
+          "bledne": [
+            "W trzonie",
+            "W okostnej",
+            "W chrząstce stawowej"
+          ],
+          "wyjasnienie": "Trzon buduje istota zbita. Istota gąbczasta występuje też w kościach płaskich i krótkich."
+        },
+        {
+          "pytanie": "Która część okostnej odpowiada za wzrost kości na grubość?",
+          "poprawna": "Warstwa wewnętrzna",
+          "bledne": [
+            "Warstwa zewnętrzna",
+            "Włókna Sharpeya",
+            "Blaszki międzysystemowe"
+          ],
+          "wyjasnienie": "Wewnętrzna, rozrodcza warstwa okostnej zawiera osteoblasty. Dzięki nim kość regeneruje się po złamaniu."
+        },
+        {
+          "pytanie": "Gdzie zachodzi wzrost kości długiej na długość?",
+          "poprawna": "W chrząstkach nasadowych",
+          "bledne": [
+            "W jamie szpikowej",
+            "W okostnej trzonu",
+            "W istocie zbitej"
+          ],
+          "wyjasnienie": "Wzrost kości kończy się około 20.–25. roku życia, a u kobiet często mniej więcej 2 lata wcześniej."
+        },
+        {
+          "pytanie": "Na podłożu łącznotkankowym (bezpośrednio) kostnieją głównie:",
+          "poprawna": "kości sklepienia czaszki",
+          "bledne": [
+            "kości długie kończyn",
+            "trzony kręgów",
+            "kości nadgarstka"
+          ],
+          "wyjasnienie": "Większość szkieletu powstaje pośrednio: najpierw tworzy się model chrzęstny, który potem kostnieje."
+        },
+        {
+          "pytanie": "Jaką funkcję pełni szpik kostny czerwony?",
+          "poprawna": "Krwiotwórczą",
+          "bledne": [
+            "Amortyzującą",
+            "Trawienną",
+            "Wydzielniczą"
+          ],
+          "wyjasnienie": "W szpiku czerwonym powstają krwinki czerwone, białe krwinki ziarniste i płytki krwi."
+        },
+        {
+          "pytanie": "Szpik kostny żółty składa się w dużej mierze z komórek:",
+          "poprawna": "tłuszczowych",
+          "bledne": [
+            "nerwowych",
+            "mięśniowych",
+            "krwiotwórczych"
+          ],
+          "wyjasnienie": "Szpik żółty jest nieczynny krwiotwórczo, ale w razie potrzeby może się zmienić w czerwony."
+        }
+      ]
+    },
+    {
+      "id": "szkielet-osiowy-czaszka",
+      "nazwa": "Układ kostny – szkielet osiowy i czaszka",
+      "pytania": [
+        {
+          "pytanie": "Która kość należy do mózgoczaszki?",
+          "poprawna": "Potyliczna",
+          "bledne": [
+            "Jarzmowa",
+            "Szczęka",
+            "Lemiesz"
+          ],
+          "wyjasnienie": "Pozostałe wymienione kości należą do twarzoczaszki."
+        },
+        {
+          "pytanie": "Które połączenie kości czaszki jest ruchomym stawem?",
+          "poprawna": "Skroniowo-żuchwowe",
+          "bledne": [
+            "Czołowo-ciemieniowe",
+            "Ciemieniowo-potyliczne",
+            "Skroniowo-ciemieniowe"
+          ],
+          "wyjasnienie": "Pozostałe kości czaszki łączą się nieruchomo, za pomocą więzozrostów."
+        },
+        {
+          "pytanie": "Przez który otwór jama czaszki łączy się z kanałem kręgowym?",
+          "poprawna": "Przez otwór wielki",
+          "bledne": [
+            "Przez otwór owalny",
+            "Przez otwór gruszkowaty",
+            "Przez otwór rylcowo-sutkowy"
+          ],
+          "wyjasnienie": "Otwór wielki znajduje się w kości potylicznej."
+        },
+        {
+          "pytanie": "Siodło tureckie, w którym leży przysadka mózgowa, znajduje się na kości:",
+          "poprawna": "klinowej",
+          "bledne": [
+            "sitowej",
+            "skroniowej",
+            "potylicznej"
+          ],
+          "wyjasnienie": "Siodło tureckie leży na trzonie kości klinowej, której kształt przypomina motyla."
+        },
+        {
+          "pytanie": "Na której kości znajduje się wyrostek sutkowaty?",
+          "poprawna": "Na skroniowej",
+          "bledne": [
+            "Na potylicznej",
+            "Na ciemieniowej",
+            "Na klinowej"
+          ],
+          "wyjasnienie": "Wyrostek sutkowaty jest wyczuwalny za uchem. Przyczepia się do niego mięsień mostkowo-obojczykowo-sutkowy."
+        },
+        {
+          "pytanie": "Co tworzy łuk jarzmowy?",
+          "poprawna": "Wyrostki kości skroniowej i jarzmowej",
+          "bledne": [
+            "Wyrostki szczęki i kości nosowej",
+            "Łuska czołowa i kość ciemieniowa",
+            "Trzon i gałąź żuchwy"
+          ],
+          "wyjasnienie": "Wyrostek jarzmowy kości skroniowej łączy się z wyrostkiem skroniowym kości jarzmowej."
+        },
+        {
+          "pytanie": "Która kość nie łączy się bezpośrednio z żadną inną kością?",
+          "poprawna": "Gnykowa",
+          "bledne": [
+            "Lemiesz",
+            "Łzowa",
+            "Żuchwa"
+          ],
+          "wyjasnienie": "Kość gnykowa jest zawieszona na więzadłach i mięśniach nad- i podgnykowych."
+        },
+        {
+          "pytanie": "Który wyrostek żuchwy współtworzy staw skroniowo-żuchwowy?",
+          "poprawna": "Kłykciowy",
+          "bledne": [
+            "Dziobiasty",
+            "Zębodołowy",
+            "Rylcowaty"
+          ],
+          "wyjasnienie": "Na wyrostku kłykciowym znajduje się głowa żuchwy. Dziobiasty leży przed nim, za wcięciem żuchwy."
+        },
+        {
+          "pytanie": "Ile kręgów liczy odcinek szyjny kręgosłupa?",
+          "poprawna": "7",
+          "bledne": [
+            "5",
+            "8",
+            "12"
+          ],
+          "wyjasnienie": "Odcinek piersiowy ma 12 kręgów, a lędźwiowy i krzyżowy po 5."
+        },
+        {
+          "pytanie": "Lordoza to wygięcie kręgosłupa skierowane:",
+          "poprawna": "do przodu",
+          "bledne": [
+            "do tyłu",
+            "w prawo",
+            "w lewo"
+          ],
+          "wyjasnienie": "Lordoza występuje fizjologicznie w odcinku szyjnym i lędźwiowym. Wygięcie do tyłu to kifoza."
+        },
+        {
+          "pytanie": "W których odcinkach kręgosłupa występuje fizjologiczna kifoza?",
+          "poprawna": "W piersiowym i krzyżowym",
+          "bledne": [
+            "W szyjnym i lędźwiowym",
+            "W szyjnym i piersiowym",
+            "W lędźwiowym i krzyżowym"
+          ],
+          "wyjasnienie": "Krzywizny układają się naprzemiennie, dzięki czemu kręgosłup przypomina podwójną literę S."
+        },
+        {
+          "pytanie": "Ile wyrostków odchodzi od łuku typowego kręgu?",
+          "poprawna": "7",
+          "bledne": [
+            "3",
+            "4",
+            "6"
+          ],
+          "wyjasnienie": "Są to jeden wyrostek kolczysty, dwa poprzeczne i cztery stawowe."
+        },
+        {
+          "pytanie": "Czego nie ma kręg szczytowy (atlas)?",
+          "poprawna": "Trzonu",
+          "bledne": [
+            "Łuku tylnego",
+            "Wyrostków poprzecznych",
+            "Otworu kręgowego"
+          ],
+          "wyjasnienie": "Atlas składa się z łuku przedniego i tylnego, połączonych częściami bocznymi."
+        },
+        {
+          "pytanie": "Na którym kręgu znajduje się ząb?",
+          "poprawna": "Na obrotowym (C2)",
+          "bledne": [
+            "Na szczytowym (C1)",
+            "Na wystającym (C7)",
+            "Na pierwszym piersiowym (Th1)"
+          ],
+          "wyjasnienie": "Ząb kręgu obrotowego łączy się z dołkiem zęba na łuku przednim atlasu."
+        },
+        {
+          "pytanie": "Wyrostek kolczysty kręgu C7, w odróżnieniu od typowych kręgów szyjnych, jest:",
+          "poprawna": "dłuższy i nierozwidlony",
+          "bledne": [
+            "krótszy i rozwidlony",
+            "zrośnięty z kręgiem C6",
+            "skierowany ku górze"
+          ],
+          "wyjasnienie": "Kręg C7 jest dobrze wyczuwalny pod skórą, dlatego służy jako punkt orientacyjny przy palpacji."
+        },
+        {
+          "pytanie": "Cechą charakterystyczną kręgów piersiowych są:",
+          "poprawna": "dołki żebrowe",
+          "bledne": [
+            "wyrostki sutkowate",
+            "rozwidlone wyrostki kolczyste",
+            "otwory krzyżowe"
+          ],
+          "wyjasnienie": "W dołkach żebrowych trzonów stawiają się głowy żeber. Wyrostki sutkowate mają kręgi lędźwiowe."
+        },
+        {
+          "pytanie": "Które kręgi są największe i najbardziej masywne?",
+          "poprawna": "Lędźwiowe",
+          "bledne": [
+            "Szyjne",
+            "Piersiowe",
+            "Guziczne"
+          ],
+          "wyjasnienie": "Kręgi lędźwiowe dźwigają masę górnej części ciała i przekazują ją na kość krzyżową."
+        },
+        {
+          "pytanie": "Z czego powstał grzebień krzyżowy pośrodkowy?",
+          "poprawna": "Ze zrośniętych wyrostków kolczystych",
+          "bledne": [
+            "Ze zrośniętych wyrostków stawowych",
+            "Ze zrośniętych wyrostków poprzecznych",
+            "Ze zrośniętych trzonów kręgów"
+          ],
+          "wyjasnienie": "Z wyrostków stawowych powstał grzebień pośredni, a z poprzecznych grzebień boczny."
+        },
+        {
+          "pytanie": "Ile krążków międzykręgowych ma człowiek?",
+          "poprawna": "23",
+          "bledne": [
+            "24",
+            "26",
+            "33"
+          ],
+          "wyjasnienie": "Krążka nie ma między C1 i C2 ani między zrośniętymi kręgami krzyżowymi."
+        },
+        {
+          "pytanie": "Krążek międzykręgowy składa się przede wszystkim z:",
+          "poprawna": "jądra miażdżystego i pierścienia włóknistego",
+          "bledne": [
+            "istoty zbitej i istoty gąbczastej",
+            "błony maziowej i błony włóknistej",
+            "łąkotki przyśrodkowej i bocznej"
+          ],
+          "wyjasnienie": "Gdy pierścień pęka, jądro może się przemieścić i uciskać struktury nerwowe. Tak powstaje dyskopatia."
+        },
+        {
+          "pytanie": "Do jakiej wysokości sięga rdzeń kręgowy u dorosłego człowieka?",
+          "poprawna": "Do L1–L2",
+          "bledne": [
+            "Do Th10–Th11",
+            "Do L4–L5",
+            "Do S1–S2"
+          ],
+          "wyjasnienie": "Poniżej, w worku oponowym, znajduje się ogon koński."
+        },
+        {
+          "pytanie": "Które więzadło łączy łuki sąsiednich kręgów?",
+          "poprawna": "Żółte",
+          "bledne": [
+            "Podłużne przednie",
+            "Nadkolcowe",
+            "Międzypoprzeczne"
+          ],
+          "wyjasnienie": "Więzadła żółte zamykają od tyłu kanał kręgowy. Nadkolcowe łączy szczyty wyrostków kolczystych."
+        },
+        {
+          "pytanie": "Który odcinek kręgosłupa jest najbardziej ruchomy?",
+          "poprawna": "Szyjny",
+          "bledne": [
+            "Piersiowy",
+            "Lędźwiowy",
+            "Krzyżowy"
+          ],
+          "wyjasnienie": "Najmniej ruchomy, pomijając zrośniętą część krzyżową, jest odcinek piersiowy, bo łączy się z żebrami."
+        },
+        {
+          "pytanie": "Ile par żeber łączy się bezpośrednio z mostkiem?",
+          "poprawna": "7",
+          "bledne": [
+            "5",
+            "10",
+            "12"
+          ],
+          "wyjasnienie": "To żebra prawdziwe. Pary VIII–X łączą się z mostkiem pośrednio, a XI i XII są wolne."
+        },
+        {
+          "pytanie": "Które pary żeber to żebra wolne?",
+          "poprawna": "XI i XII",
+          "bledne": [
+            "I i II",
+            "VII i VIII",
+            "IX i X"
+          ],
+          "wyjasnienie": "Ich końce tkwią w powłokach brzucha. W tej okolicy masuje się ostrożniej, także ze względu na nerki."
+        },
+        {
+          "pytanie": "Z jakich części składa się mostek?",
+          "poprawna": "Z rękojeści, trzonu i wyrostka mieczykowatego",
+          "bledne": [
+            "Z podstawy, trzonu i wierzchołka",
+            "Z głowy, szyjki i trzonu",
+            "Z trzonu, łuku i wyrostka kolczystego"
+          ],
+          "wyjasnienie": "Między rękojeścią a trzonem znajduje się kąt mostka, na którego wysokości przyczepia się II żebro."
+        },
+        {
+          "pytanie": "Co przebiega w bruździe żebra?",
+          "poprawna": "Naczynia i nerw międzyżebrowy",
+          "bledne": [
+            "Ścięgno mięśnia piersiowego",
+            "Przewód piersiowy",
+            "Więzadło podłużne przednie"
+          ],
+          "wyjasnienie": "Bruzda biegnie wzdłuż dolnego brzegu żebra, na jego powierzchni wewnętrznej."
+        },
+        {
+          "pytanie": "Co dzieje się z przeponą podczas wdechu?",
+          "poprawna": "Kurczy się i obniża",
+          "bledne": [
+            "Rozkurcza się i unosi",
+            "Kurczy się i unosi",
+            "Rozkurcza się i obniża"
+          ],
+          "wyjasnienie": "Wdech jest fazą czynną. Obniżenie przepony powiększa wymiar podłużny klatki piersiowej."
+        }
+      ]
+    },
+    {
+      "id": "szkielet-konczyn",
+      "nazwa": "Układ kostny – szkielet kończyn wolnych",
+      "pytania": [
+        {
+          "pytanie": "Które kości tworzą obręcz kończyny górnej?",
+          "poprawna": "Obojczyk i łopatka",
+          "bledne": [
+            "Obojczyk i mostek",
+            "Łopatka i kość ramienna",
+            "Mostek i pierwsze żebro"
+          ],
+          "wyjasnienie": "Jedynym połączeniem kostnym tej obręczy ze szkieletem osiowym jest obojczyk."
+        },
+        {
+          "pytanie": "Czym kończy się grzebień łopatki po stronie bocznej?",
+          "poprawna": "Wyrostkiem barkowym",
+          "bledne": [
+            "Wyrostkiem kruczym",
+            "Kątem dolnym",
+            "Guzkiem podpanewkowym"
+          ],
+          "wyjasnienie": "Wyrostek kruczy odchodzi od brzegu górnego łopatki."
+        },
+        {
+          "pytanie": "Który brzeg łopatki jest najdłuższy i biegnie równolegle do kręgosłupa?",
+          "poprawna": "Przyśrodkowy",
+          "bledne": [
+            "Boczny",
+            "Górny",
+            "Przedni"
+          ],
+          "wyjasnienie": "Do brzegu przyśrodkowego przyczepiają się m.in. mięśnie równoległoboczne."
+        },
+        {
+          "pytanie": "Co przebiega w bruździe międzyguzkowej kości ramiennej?",
+          "poprawna": "Ścięgno głowy długiej mięśnia dwugłowego",
+          "bledne": [
+            "Ścięgno mięśnia podłopatkowego",
+            "Nerw promieniowy",
+            "Nerw łokciowy"
+          ],
+          "wyjasnienie": "Bruzda oddziela guzek większy od mniejszego."
+        },
+        {
+          "pytanie": "Gdzie znajduje się szyjka chirurgiczna kości ramiennej?",
+          "poprawna": "Na granicy nasady bliższej i trzonu",
+          "bledne": [
+            "Bezpośrednio pod głową kości",
+            "W połowie długości trzonu",
+            "Nad bloczkiem i główką kości"
+          ],
+          "wyjasnienie": "Bezpośrednio pod głową leży szyjka anatomiczna. W szyjce chirurgicznej częściej dochodzi do złamań."
+        },
+        {
+          "pytanie": "Guzowatość naramienna leży na:",
+          "poprawna": "bocznej stronie trzonu kości ramiennej",
+          "bledne": [
+            "tylnej stronie nasady dalszej kości ramiennej",
+            "przedniej stronie kości promieniowej",
+            "górnym brzegu łopatki"
+          ],
+          "wyjasnienie": "Przyczepia się do niej mięsień naramienny."
+        },
+        {
+          "pytanie": "Najwyższym punktem kości łokciowej jest:",
+          "poprawna": "wyrostek łokciowy",
+          "bledne": [
+            "wyrostek dziobiasty",
+            "wyrostek rylcowaty",
+            "głowa kości łokciowej"
+          ],
+          "wyjasnienie": "To wyczuwalny szczyt łokcia, do którego przyczepia się mięsień trójgłowy ramienia."
+        },
+        {
+          "pytanie": "Z ilu kości składa się nadgarstek?",
+          "poprawna": "8",
+          "bledne": [
+            "5",
+            "7",
+            "14"
+          ],
+          "wyjasnienie": "Kości nadgarstka układają się w dwa szeregi po cztery. Siedem kości ma stęp."
+        },
+        {
+          "pytanie": "Która kość nadgarstka należy do szeregu bliższego?",
+          "poprawna": "Księżycowata",
+          "bledne": [
+            "Główkowata",
+            "Haczykowata",
+            "Czworoboczna większa"
+          ],
+          "wyjasnienie": "Szereg bliższy od strony kciuka: łódeczkowata, księżycowata, trójgraniasta, grochowata."
+        },
+        {
+          "pytanie": "Co zamyka kanał nadgarstka od strony dłoniowej?",
+          "poprawna": "Troczek zginaczy",
+          "bledne": [
+            "Rozcięgno podeszwowe",
+            "Więzadło pierścieniowate",
+            "Błona międzykostna"
+          ],
+          "wyjasnienie": "W kanale nadgarstka biegną ścięgna zginaczy i nerw pośrodkowy. Jego ucisk to zespół cieśni nadgarstka."
+        },
+        {
+          "pytanie": "Z ilu kości zbudowany jest szkielet ręki?",
+          "poprawna": "27",
+          "bledne": [
+            "26",
+            "24",
+            "30"
+          ],
+          "wyjasnienie": "To 8 kości nadgarstka, 5 śródręcza i 14 paliczków. Stopa ma 26 kości, bo stęp liczy ich 7."
+        },
+        {
+          "pytanie": "Które kości zrastają się w kość miedniczną?",
+          "poprawna": "Biodrowa, łonowa i kulszowa",
+          "bledne": [
+            "Biodrowa, krzyżowa i guziczna",
+            "Łonowa, udowa i kulszowa",
+            "Biodrowa, krzyżowa i łonowa"
+          ],
+          "wyjasnienie": "Wszystkie trzy współtworzą panewkę stawu biodrowego."
+        },
+        {
+          "pytanie": "Która struktura jest podparciem ciała w pozycji siedzącej?",
+          "poprawna": "Guz kulszowy",
+          "bledne": [
+            "Kolec kulszowy",
+            "Grzebień biodrowy",
+            "Guzek łonowy"
+          ],
+          "wyjasnienie": "Od guza kulszowego rozpoczynają się też mięśnie grupy tylnej uda."
+        },
+        {
+          "pytanie": "Co oznacza skrót KBPG?",
+          "poprawna": "Kolec biodrowy przedni górny",
+          "bledne": [
+            "Kolec biodrowy pośredni główny",
+            "Kresa biodrowa przednia górna",
+            "Krętarz boczny przedni górny"
+          ],
+          "wyjasnienie": "To ważny punkt pomiarowy, np. przy względnej długości kończyny dolnej."
+        },
+        {
+          "pytanie": "Krętarz większy kości udowej leży względem jej głowy:",
+          "poprawna": "bocznie",
+          "bledne": [
+            "przyśrodkowo",
+            "z przodu",
+            "poniżej nasady dalszej"
+          ],
+          "wyjasnienie": "Głowa kości udowej skierowana jest przyśrodkowo, do panewki."
+        },
+        {
+          "pytanie": "Kresa chropawa znajduje się na kości udowej po stronie:",
+          "poprawna": "tylnej",
+          "bledne": [
+            "przedniej",
+            "bocznej",
+            "przyśrodkowej"
+          ],
+          "wyjasnienie": "Składa się z wargi przyśrodkowej i bocznej, które u dołu ograniczają powierzchnię podkolanową."
+        },
+        {
+          "pytanie": "Rzepka jest trzeszczką leżącą w ścięgnie mięśnia:",
+          "poprawna": "czworogłowego uda",
+          "bledne": [
+            "dwugłowego uda",
+            "brzuchatego łydki",
+            "krawieckiego"
+          ],
+          "wyjasnienie": "Od wierzchołka rzepki do guzowatości piszczeli biegnie więzadło rzepki."
+        },
+        {
+          "pytanie": "Kostkę boczną tworzy:",
+          "poprawna": "kość strzałkowa",
+          "bledne": [
+            "kość piszczelowa",
+            "kość skokowa",
+            "kość piętowa"
+          ],
+          "wyjasnienie": "Kostka przyśrodkowa należy do kości piszczelowej."
+        },
+        {
+          "pytanie": "Które kości tworzą szereg bliższy stępu?",
+          "poprawna": "Skokowa i piętowa",
+          "bledne": [
+            "Skokowa i łódkowata",
+            "Piętowa i sześcienna",
+            "Łódkowata i klinowate"
+          ],
+          "wyjasnienie": "Kość łódkowata leży między szeregami, a szereg dalszy to trzy kości klinowate i sześcienna."
+        },
+        {
+          "pytanie": "Z którymi kośćmi śródstopia łączy się kość sześcienna?",
+          "poprawna": "Z IV i V",
+          "bledne": [
+            "Z I i II",
+            "Z II i III",
+            "Z III i IV"
+          ],
+          "wyjasnienie": "Kości klinowate łączą się kolejno z I, II i III kością śródstopia."
+        },
+        {
+          "pytanie": "Guzowatość, do której przyczepia się mięsień strzałkowy krótki, znajduje się na podstawie kości śródstopia:",
+          "poprawna": "V",
+          "bledne": [
+            "I",
+            "II",
+            "III"
+          ],
+          "wyjasnienie": "Guzowatość V kości śródstopia można wyczuć na bocznym brzegu stopy."
+        }
+      ]
+    },
+    {
+      "id": "struktury-konczyny-gornej",
+      "nazwa": "Struktury kostne kończyny górnej",
+      "pytania": [
+        {
+          "pytanie": "Do której kości należy guzek stożkowaty?",
+          "poprawna": "Do obojczyka",
+          "bledne": [
+            "Do łopatki",
+            "Do kości ramiennej",
+            "Do kości promieniowej"
+          ],
+          "wyjasnienie": "Do guzka stożkowatego przyczepia się więzadło kruczo-obojczykowe."
+        },
+        {
+          "pytanie": "Trójkąt grzebienia to element:",
+          "poprawna": "łopatki",
+          "bledne": [
+            "obojczyka",
+            "kości ramiennej",
+            "kości łokciowej"
+          ],
+          "wyjasnienie": "To gładkie, trójkątne pole u nasady grzebienia, przy brzegu przyśrodkowym łopatki."
+        },
+        {
+          "pytanie": "Guzek nadpanewkowy łopatki leży:",
+          "poprawna": "powyżej wydrążenia stawowego",
+          "bledne": [
+            "poniżej wydrążenia stawowego",
+            "na wyrostku kruczym",
+            "na kącie dolnym łopatki"
+          ],
+          "wyjasnienie": "Na guzku nadpanewkowym zaczyna się głowa długa mięśnia dwugłowego, a na podpanewkowym głowa długa trójgłowego."
+        },
+        {
+          "pytanie": "Dół łokciowy znajduje się na:",
+          "poprawna": "tylnej powierzchni kości ramiennej",
+          "bledne": [
+            "przedniej powierzchni kości ramiennej",
+            "bliższym końcu kości łokciowej",
+            "dalszym końcu kości promieniowej"
+          ],
+          "wyjasnienie": "Przy wyproście łokcia wchodzi w niego wyrostek łokciowy. Z przodu leżą doły dziobiasty i promieniowy."
+        },
+        {
+          "pytanie": "Która struktura należy do kości promieniowej?",
+          "poprawna": "Guzek Listera",
+          "bledne": [
+            "Wcięcie bloczkowe",
+            "Wyrostek dziobiasty",
+            "Guzek mniejszy"
+          ],
+          "wyjasnienie": "Guzek Listera (grzbietowy) leży na grzbietowej stronie nasady dalszej kości promieniowej."
+        },
+        {
+          "pytanie": "Wcięcie promieniowe jest elementem kości:",
+          "poprawna": "łokciowej",
+          "bledne": [
+            "promieniowej",
+            "ramiennej",
+            "łódeczkowatej"
+          ],
+          "wyjasnienie": "Wcięcia noszą nazwę sąsiada: wcięcie promieniowe ma kość łokciowa, a wcięcie łokciowe kość promieniowa."
+        },
+        {
+          "pytanie": "Gdzie znajduje się haczyk, który współtworzy wyniosłość łokciową nadgarstka?",
+          "poprawna": "Na kości haczykowatej",
+          "bledne": [
+            "Na kości grochowatej",
+            "Na kości główkowatej",
+            "Na kości łódeczkowatej"
+          ],
+          "wyjasnienie": "Drugim elementem wyniosłości łokciowej jest kość grochowata."
+        },
+        {
+          "pytanie": "Co odróżnia paliczek dalszy od bliższego i środkowego?",
+          "poprawna": "Ma guzowatość zamiast głowy",
+          "bledne": [
+            "Nie ma podstawy",
+            "Nie ma trzonu",
+            "Ma dwie głowy"
+          ],
+          "wyjasnienie": "Guzowatość paliczka dalszego stanowi oparcie dla opuszki palca."
+        }
+      ]
+    },
+    {
+      "id": "struktury-konczyny-dolnej",
+      "nazwa": "Struktury kostne kończyny dolnej",
+      "pytania": [
+        {
+          "pytanie": "Na której kości znajduje się kresa łukowata?",
+          "poprawna": "Na biodrowej",
+          "bledne": [
+            "Na kulszowej",
+            "Na udowej",
+            "Na piszczelowej"
+          ],
+          "wyjasnienie": "Kresa łukowata oddziela trzon kości biodrowej od jej talerza."
+        },
+        {
+          "pytanie": "Powierzchnia uchowata kości biodrowej łączy się z:",
+          "poprawna": "kością krzyżową",
+          "bledne": [
+            "kością udową",
+            "kością łonową",
+            "kością kulszową"
+          ],
+          "wyjasnienie": "W ten sposób powstaje staw krzyżowo-biodrowy."
+        },
+        {
+          "pytanie": "Które kości ograniczają otwór zasłonowy?",
+          "poprawna": "Łonowa i kulszowa",
+          "bledne": [
+            "Biodrowa i krzyżowa",
+            "Biodrowa i udowa",
+            "Krzyżowa i guziczna"
+          ],
+          "wyjasnienie": "Otwór zamyka błona zasłonowa."
+        },
+        {
+          "pytanie": "Kresy pośladkowe przednia, tylna i dolna leżą na kości:",
+          "poprawna": "biodrowej",
+          "bledne": [
+            "krzyżowej",
+            "udowej",
+            "kulszowej"
+          ],
+          "wyjasnienie": "Kresy rozdzielają przyczepy mięśni pośladkowych na talerzu kości biodrowej."
+        },
+        {
+          "pytanie": "Krętarze kości udowej od strony tylnej łączy:",
+          "poprawna": "grzebień międzykrętarzowy",
+          "bledne": [
+            "kresa międzykrętarzowa",
+            "kresa chropawa",
+            "guzowatość pośladkowa"
+          ],
+          "wyjasnienie": "Od przodu krętarze łączy kresa międzykrętarzowa."
+        },
+        {
+          "pytanie": "Na której kości znajduje się guzek przywodzicieli?",
+          "poprawna": "Na udowej",
+          "bledne": [
+            "Na piszczelowej",
+            "Na łonowej",
+            "Na strzałkowej"
+          ],
+          "wyjasnienie": "Leży nad nadkłykciem przyśrodkowym. Przyczepia się tam mięsień przywodziciel wielki."
+        },
+        {
+          "pytanie": "Wyniosłość międzykłykciowa jest elementem kości:",
+          "poprawna": "piszczelowej",
+          "bledne": [
+            "udowej",
+            "strzałkowej",
+            "skokowej"
+          ],
+          "wyjasnienie": "Tworzą ją dwa guzki. Przed nią i za nią przyczepiają się więzadła krzyżowe. Na kości udowej leży dół międzykłykciowy."
+        },
+        {
+          "pytanie": "Która część kości skokowej łączy się z kośćmi podudzia?",
+          "poprawna": "Bloczek",
+          "bledne": [
+            "Głowa",
+            "Szyjka",
+            "Guz"
+          ],
+          "wyjasnienie": "Głowa kości skokowej łączy się z kością łódkowatą. Guz piętowy należy do kości piętowej."
+        },
+        {
+          "pytanie": "Z jakich części składa się każda kość śródstopia?",
+          "poprawna": "Z podstawy, trzonu i głowy",
+          "bledne": [
+            "Z głowy, szyjki i bloczka",
+            "Z trzonu, łuku i wyrostka",
+            "Z podstawy i wierzchołka"
+          ],
+          "wyjasnienie": "Tak samo zbudowane są kości śródręcza. Podstawę i wierzchołek ma rzepka."
+        }
+      ]
+    },
+    {
+      "id": "stawy-konczyny-gornej",
+      "nazwa": "Stawy kończyny górnej",
+      "pytania": [
+        {
+          "pytanie": "Który staw łączy kończynę górną bezpośrednio z klatką piersiową?",
+          "poprawna": "Mostkowo-obojczykowy",
+          "bledne": [
+            "Barkowo-obojczykowy",
+            "Ramienny",
+            "Ramienno-łokciowy"
+          ],
+          "wyjasnienie": "Pozostałe stawy łączą ze sobą kości obręczy i części wolnej kończyny."
+        },
+        {
+          "pytanie": "Co znajduje się między powierzchniami stawu mostkowo-obojczykowego?",
+          "poprawna": "Krążek stawowy",
+          "bledne": [
+            "Łąkotka boczna",
+            "Obrąbek stawowy",
+            "Trzeszczka"
+          ],
+          "wyjasnienie": "Krążek wyrównuje niedopasowanie powierzchni stawowych. Obrąbek występuje np. w stawie ramiennym i biodrowym."
+        },
+        {
+          "pytanie": "Które więzadło biegnie poprzecznie między końcami mostkowymi obu obojczyków?",
+          "poprawna": "Międzyobojczykowe",
+          "bledne": [
+            "Żebrowo-obojczykowe",
+            "Kruczo-obojczykowe",
+            "Barkowo-obojczykowe"
+          ],
+          "wyjasnienie": "Więzadło międzyobojczykowe jest nieparzyste i hamuje ruch obojczyka ku dołowi."
+        },
+        {
+          "pytanie": "Z jakich dwóch pasm składa się więzadło kruczo-obojczykowe?",
+          "poprawna": "Z czworobocznego i stożkowatego",
+          "bledne": [
+            "Z przedniego i tylnego",
+            "Z pierścieniowatego i promienistego",
+            "Z pobocznego i krzyżowego"
+          ],
+          "wyjasnienie": "Więzadło to łączy wyrostek kruczy z obojczykiem i stabilizuje jego położenie."
+        },
+        {
+          "pytanie": "Co pogłębia panewkę stawu ramiennego?",
+          "poprawna": "Obrąbek stawowy",
+          "bledne": [
+            "Krążek stawowy",
+            "Łąkotka",
+            "Więzadło pierścieniowate"
+          ],
+          "wyjasnienie": "Mimo obrąbka z panewką styka się tylko około 1/3 powierzchni głowy kości ramiennej."
+        },
+        {
+          "pytanie": "Jaka jest torebka stawowa stawu ramiennego?",
+          "poprawna": "Luźna i obszerna",
+          "bledne": [
+            "Krótka i silnie napięta",
+            "Podzielona na dwie jamy",
+            "Zrośnięta z łąkotkami"
+          ],
+          "wyjasnienie": "Luźna torebka zapewnia dużą ruchomość, ale sprzyja zwichnięciom."
+        },
+        {
+          "pytanie": "Ile stawów obejmuje wspólna torebka stawu łokciowego?",
+          "poprawna": "3",
+          "bledne": [
+            "2",
+            "4",
+            "5"
+          ],
+          "wyjasnienie": "Są to stawy ramienno-łokciowy, ramienno-promieniowy i promieniowo-łokciowy bliższy."
+        },
+        {
+          "pytanie": "Który ze stawów tworzących staw łokciowy jest zawiasowy?",
+          "poprawna": "Ramienno-łokciowy",
+          "bledne": [
+            "Ramienno-promieniowy",
+            "Promieniowo-łokciowy bliższy",
+            "Promieniowo-łokciowy dalszy"
+          ],
+          "wyjasnienie": "Ramienno-promieniowy jest kulisty, a promieniowo-łokciowe są obrotowe."
+        },
+        {
+          "pytanie": "Jakie ruchy umożliwiają wspólnie stawy promieniowo-łokciowe bliższy i dalszy?",
+          "poprawna": "Nawracanie i odwracanie przedramienia",
+          "bledne": [
+            "Zgięcie i wyprost w stawie łokciowym",
+            "Odwodzenie i przywodzenie ręki",
+            "Zgięcie dłoniowe i grzbietowe ręki"
+          ],
+          "wyjasnienie": "Nawracanie to pronacja, a odwracanie to supinacja."
+        },
+        {
+          "pytanie": "Co tworzy głowę stawową stawu ramienno-łokciowego?",
+          "poprawna": "Bloczek kości ramiennej",
+          "bledne": [
+            "Główka kości ramiennej",
+            "Głowa kości promieniowej",
+            "Głowa kości łokciowej"
+          ],
+          "wyjasnienie": "Bloczek łączy się z wcięciem bloczkowym kości łokciowej. Główka kości ramiennej łączy się z kością promieniową."
+        },
+        {
+          "pytanie": "Które więzadło obejmuje głowę kości promieniowej i uzupełnia panewkę stawu promieniowo-łokciowego bliższego?",
+          "poprawna": "Pierścieniowate",
+          "bledne": [
+            "Poboczne łokciowe",
+            "Kruczo-ramienne",
+            "Międzyobojczykowe"
+          ],
+          "wyjasnienie": "Więzadło przyczepia się do przedniego i tylnego brzegu wcięcia promieniowego kości łokciowej."
+        },
+        {
+          "pytanie": "Więzadło poboczne łokciowe rozpoczyna się na:",
+          "poprawna": "nadkłykciu przyśrodkowym kości ramiennej",
+          "bledne": [
+            "nadkłykciu bocznym kości ramiennej",
+            "guzowatości kości promieniowej",
+            "wyrostku rylcowatym kości łokciowej"
+          ],
+          "wyjasnienie": "Od nadkłykcia bocznego rozpoczyna się więzadło poboczne promieniowe."
+        },
+        {
+          "pytanie": "Która kość szeregu bliższego nie tworzy głowy stawu promieniowo-nadgarstkowego?",
+          "poprawna": "Grochowata",
+          "bledne": [
+            "Łódeczkowata",
+            "Księżycowata",
+            "Trójgraniasta"
+          ],
+          "wyjasnienie": "Kość grochowata leży na powierzchni dłoniowej kości trójgraniastej i nie sięga do tego stawu."
+        },
+        {
+          "pytanie": "Ile wynosi zakres zgięcia w stawie łokciowym?",
+          "poprawna": "135–140°",
+          "bledne": [
+            "90–100°",
+            "110–120°",
+            "165–175°"
+          ],
+          "wyjasnienie": "Wyprost w stawie łokciowym wynosi 0°, a nawracanie i odwracanie po około 80–90°."
+        },
+        {
+          "pytanie": "Ile stawów międzypaliczkowych ma kciuk?",
+          "poprawna": "1",
+          "bledne": [
+            "2",
+            "3",
+            "4"
+          ],
+          "wyjasnienie": "Kciuk ma tylko dwa paliczki. Palce II–V mają po trzy paliczki, więc po dwa stawy międzypaliczkowe."
+        }
+      ]
+    },
+    {
+      "id": "karta-pracy-1",
+      "nazwa": "Karty pracy – szkielet kończyn wolnych",
+      "pytania": [
+        {
+          "pytanie": "Głowę kości ramiennej od reszty kości oddziela:",
+          "poprawna": "szyjka anatomiczna",
+          "bledne": [
+            "szyjka chirurgiczna",
+            "bruzda międzyguzkowa",
+            "guzowatość naramienna"
+          ],
+          "wyjasnienie": "Wokół szyjki anatomicznej przyczepia się torebka stawu ramiennego."
+        },
+        {
+          "pytanie": "Która struktura znajduje się na tylnej powierzchni trzonu kości ramiennej?",
+          "poprawna": "Bruzda nerwu promieniowego",
+          "bledne": [
+            "Bruzda międzyguzkowa",
+            "Dół dziobiasty",
+            "Guzowatość promieniowa"
+          ],
+          "wyjasnienie": "Przy złamaniu trzonu kości ramiennej może dojść do uszkodzenia tego nerwu i objawu opadającej ręki."
+        },
+        {
+          "pytanie": "Które wyrostki ograniczają wcięcie bloczkowe?",
+          "poprawna": "Łokciowy i dziobiasty",
+          "bledne": [
+            "Barkowy i kruczy",
+            "Rylcowaty i łokciowy",
+            "Kruczy i dziobiasty"
+          ],
+          "wyjasnienie": "Wszystko to elementy bliższego końca kości łokciowej."
+        },
+        {
+          "pytanie": "Wyniosłość promieniową nadgarstka tworzą guzki kości:",
+          "poprawna": "łódeczkowatej i czworobocznej większej",
+          "bledne": [
+            "grochowatej i haczykowatej",
+            "księżycowatej i trójgraniastej",
+            "główkowatej i czworobocznej mniejszej"
+          ],
+          "wyjasnienie": "Kość grochowata i haczyk kości haczykowatej tworzą wyniosłość łokciową."
+        },
+        {
+          "pytanie": "Ile paliczków mają palce jednej ręki?",
+          "poprawna": "14",
+          "bledne": [
+            "12",
+            "15",
+            "10"
+          ],
+          "wyjasnienie": "Kciuk ma dwa paliczki, a każdy z pozostałych palców po trzy."
+        },
+        {
+          "pytanie": "Kolec kulszowy rozdziela:",
+          "poprawna": "wcięcie kulszowe większe i mniejsze",
+          "bledne": [
+            "dół biodrowy i powierzchnię pośladkową",
+            "krętarz większy i krętarz mniejszy",
+            "gałąź górną i dolną kości łonowej"
+          ],
+          "wyjasnienie": "Przez wcięcie kulszowe większe przechodzi m.in. mięsień gruszkowaty, a w jego sąsiedztwie nerw kulszowy."
+        },
+        {
+          "pytanie": "Górną część rzepki nazywa się:",
+          "poprawna": "podstawą",
+          "bledne": [
+            "wierzchołkiem",
+            "głową",
+            "grzebieniem"
+          ],
+          "wyjasnienie": "Nazwa bywa myląca: podstawa rzepki jest u góry, a wierzchołek na dole."
+        },
+        {
+          "pytanie": "Która kość stępu łączy się z trzema kośćmi klinowatymi?",
+          "poprawna": "Łódkowata",
+          "bledne": [
+            "Piętowa",
+            "Skokowa",
+            "Sześcienna"
+          ],
+          "wyjasnienie": "Z tyłu kość łódkowata łączy się z głową kości skokowej."
+        }
+      ]
+    },
+    {
+      "id": "karta-pracy-2",
+      "nazwa": "Dodatkowa karta pracy – szkielet kończyn, zestaw 2",
+      "pytania": [
+        {
+          "pytanie": "Wklęsłość na powierzchni żebrowej łopatki to:",
+          "poprawna": "dół podłopatkowy",
+          "bledne": [
+            "dół nadgrzebieniowy",
+            "dół podgrzebieniowy",
+            "wydrążenie stawowe"
+          ],
+          "wyjasnienie": "Doły nadgrzebieniowy i podgrzebieniowy leżą na powierzchni grzbietowej."
+        },
+        {
+          "pytanie": "Przyczep mięśnia dwugłowego ramienia na kości promieniowej to:",
+          "poprawna": "guzowatość promieniowa",
+          "bledne": [
+            "guzek grzbietowy",
+            "wyrostek rylcowaty",
+            "wcięcie łokciowe"
+          ],
+          "wyjasnienie": "Mięsień dwugłowy zgina staw łokciowy i odwraca przedramię."
+        },
+        {
+          "pytanie": "Która kość szeregu bliższego nadgarstka leży najbardziej bocznie?",
+          "poprawna": "Łódeczkowata",
+          "bledne": [
+            "Księżycowata",
+            "Trójgraniasta",
+            "Grochowata"
+          ],
+          "wyjasnienie": "Bocznie oznacza po stronie kciuka. Ból w tym miejscu po upadku na rękę może wskazywać na złamanie łódeczkowatej."
+        },
+        {
+          "pytanie": "Podpórka kości skokowej jest częścią kości:",
+          "poprawna": "piętowej",
+          "bledne": [
+            "skokowej",
+            "łódkowatej",
+            "sześciennej"
+          ],
+          "wyjasnienie": "Podpórka leży po przyśrodkowej stronie kości piętowej i podtrzymuje kość skokową."
+        },
+        {
+          "pytanie": "Która kość przenosi ciężar ciała z uda na stopę?",
+          "poprawna": "Piszczelowa",
+          "bledne": [
+            "Strzałkowa",
+            "Rzepka",
+            "Krzyżowa"
+          ],
+          "wyjasnienie": "Piszczel jest masywniejsza od strzałki i łączy się z kością udową w stawie kolanowym."
+        },
+        {
+          "pytanie": "Nasada bliższa strzałki tworzy:",
+          "poprawna": "głowę strzałki",
+          "bledne": [
+            "kostkę boczną",
+            "kostkę przyśrodkową",
+            "guzowatość piszczeli"
+          ],
+          "wyjasnienie": "Głowa strzałki jest wyczuwalna z boku, poniżej kolana. W pobliżu biegnie powierzchownie nerw strzałkowy wspólny."
+        },
+        {
+          "pytanie": "Z którą kością łączy się od przodu kość piętowa?",
+          "poprawna": "Z sześcienną",
+          "bledne": [
+            "Z łódkowatą",
+            "Z klinowatą pośrednią",
+            "Z I kością śródstopia"
+          ],
+          "wyjasnienie": "Kość skokowa, leżąca na piętowej, łączy się od przodu z łódkowatą."
+        },
+        {
+          "pytanie": "Wskaż poprawne zdanie:",
+          "poprawna": "Kresa międzykrętarzowa łączy krętarze od strony przedniej.",
+          "bledne": [
+            "Rzepka leży w ścięgnie mięśnia dwugłowego uda.",
+            "Kostkę przyśrodkową tworzy kość strzałkowa.",
+            "Wydrążenie stawowe łopatki leży w kącie górnym."
+          ],
+          "wyjasnienie": "Rzepka leży w ścięgnie czworogłowego, kostka przyśrodkowa należy do piszczeli, a wydrążenie stawowe leży w kącie bocznym."
+        }
+      ]
+    },
+    {
+      "id": "skrypt-pfs",
+      "nazwa": "Skrypt PFS – anatomia i fizjologia",
+      "pytania": [
+        {
+          "pytanie": "Wokół której osi odbywają się ruchy obrotowe (rotacja)?",
+          "poprawna": "Wokół pionowej",
+          "bledne": [
+            "Wokół strzałkowej",
+            "Wokół poprzecznej",
+            "Wokół czołowej"
+          ],
+          "wyjasnienie": "Wokół osi strzałkowej zachodzi odwodzenie i przywodzenie, a wokół poprzecznej zgięcie i wyprost."
+        },
+        {
+          "pytanie": "Jaki procent tkanki kostnej stanowią składniki nieorganiczne (sole mineralne)?",
+          "poprawna": "Około 70%",
+          "bledne": [
+            "Około 10%",
+            "Około 30%",
+            "Około 95%"
+          ],
+          "wyjasnienie": "Pozostałe około 30% to część organiczna: komórki oraz włókna kolagenowe."
+        },
+        {
+          "pytanie": "Przykładem chrząstkozrostu jest połączenie:",
+          "poprawna": "rękojeści z trzonem mostka",
+          "bledne": [
+            "głowy kości udowej z panewką",
+            "kości czołowej z ciemieniowymi",
+            "obojczyka z wyrostkiem barkowym"
+          ],
+          "wyjasnienie": "Materiałem łączącym jest chrząstka. Szwy czaszki to więzozrosty, które z wiekiem kostnieją."
+        },
+        {
+          "pytanie": "Jaka część krążka międzykręgowego najczęściej ulega uszkodzeniu?",
+          "poprawna": "Tylna część pierścienia włóknistego",
+          "bledne": [
+            "Przednia część pierścienia włóknistego",
+            "Górna płytka chrzęstna",
+            "Dolna płytka chrzęstna"
+          ],
+          "wyjasnienie": "Pierścień włóknisty jest z tyłu cieńszy niż z przodu."
+        },
+        {
+          "pytanie": "Który zestaw ruchów najbardziej przeciąża krążek międzykręgowy?",
+          "poprawna": "Zgięcie z rotacją i skłonem w bok",
+          "bledne": [
+            "Sam wyprost w pozycji stojącej",
+            "Samo zgięcie bez obciążenia",
+            "Wydłużenie w osi w leżeniu"
+          ],
+          "wyjasnienie": "Rotacja w zgięciu rozluźnia połowę włókien pierścienia, więc krążek jest słabiej chroniony. Pamiętaj o tym także przy własnej pracy przy stole."
+        },
+        {
+          "pytanie": "Co dzieli jamę stawu kolanowego na część górną i dolną?",
+          "poprawna": "Łąkotki",
+          "bledne": [
+            "Więzadła krzyżowe",
+            "Rzepka",
+            "Więzadła poboczne"
+          ],
+          "wyjasnienie": "Łąkotka przyśrodkowa i boczna wyrównują też dopasowanie kłykci i amortyzują obciążenia."
+        },
+        {
+          "pytanie": "Z którą strukturą jest zrośnięte więzadło poboczne piszczelowe?",
+          "poprawna": "Z łąkotką przyśrodkową",
+          "bledne": [
+            "Z łąkotką boczną",
+            "Z rzepką",
+            "Z głową strzałki"
+          ],
+          "wyjasnienie": "Dlatego przy urazie tego więzadła często uszkadza się też łąkotka przyśrodkowa."
+        },
+        {
+          "pytanie": "Które z wymienionych są narządami pomocniczymi mięśni?",
+          "poprawna": "Powięzie, kaletki maziowe i pochewki ścięgien",
+          "bledne": [
+            "Łąkotki, obrąbki i krążki stawowe",
+            "Okostna, szpik i chrząstka nasadowa",
+            "Osierdzie, opłucna i otrzewna"
+          ],
+          "wyjasnienie": "Kaletki i pochewki zmniejszają tarcie, a powięzie otaczają pojedyncze mięśnie lub ich grupy."
+        },
+        {
+          "pytanie": "Jak nazywa się tkanka łączna otaczająca pojedyncze włókna mięśniowe?",
+          "poprawna": "Śródmięsna",
+          "bledne": [
+            "Omięsna",
+            "Namięsna",
+            "Ochrzęstna"
+          ],
+          "wyjasnienie": "Omięsna okrywa pęczki włókien, a namięsna cały mięsień."
+        },
+        {
+          "pytanie": "Która tkanka mięśniowa podlega naszej woli?",
+          "poprawna": "Poprzecznie prążkowana szkieletowa",
+          "bledne": [
+            "Poprzecznie prążkowana serca",
+            "Gładka ścian naczyń",
+            "Gładka jelit"
+          ],
+          "wyjasnienie": "Mięśniówka gładka i mięsień sercowy działają bez udziału świadomości."
+        },
+        {
+          "pytanie": "Gdzie znajduje się przyczep końcowy mięśnia naramiennego?",
+          "poprawna": "Na guzowatości naramiennej",
+          "bledne": [
+            "Na guzku większym kości ramiennej",
+            "Na wyrostku kruczym",
+            "Na wyrostku łokciowym"
+          ],
+          "wyjasnienie": "Przyczepy początkowe leżą na obojczyku, wyrostku barkowym i grzebieniu łopatki."
+        },
+        {
+          "pytanie": "Który mięsień przyczepia się do guzka mniejszego kości ramiennej?",
+          "poprawna": "Podłopatkowy",
+          "bledne": [
+            "Nadgrzebieniowy",
+            "Podgrzebieniowy",
+            "Obły mniejszy"
+          ],
+          "wyjasnienie": "Trzy pozostałe mięśnie stożka rotatorów przyczepiają się do guzka większego."
+        },
+        {
+          "pytanie": "Jaki ruch wykonuje w stawie ramiennym mięsień podgrzebieniowy?",
+          "poprawna": "Rotację zewnętrzną",
+          "bledne": [
+            "Rotację wewnętrzną",
+            "Zgięcie",
+            "Przywodzenie"
+          ],
+          "wyjasnienie": "Rotatorem wewnętrznym stożka jest mięsień podłopatkowy."
+        },
+        {
+          "pytanie": "Skąd rozpoczyna się mięsień dźwigacz łopatki?",
+          "poprawna": "Z wyrostków poprzecznych kręgów C1–C4",
+          "bledne": [
+            "Z wyrostków kolczystych kręgów Th1–Th4",
+            "Z kresy karkowej górnej i potylicy",
+            "Z żeber I–IX po stronie bocznej"
+          ],
+          "wyjasnienie": "Kończy się na przyśrodkowym brzegu łopatki przy kącie górnym. Często jest napięty przy pracy siedzącej."
+        },
+        {
+          "pytanie": "Gdzie kończy się mięsień czworoboczny grzbietu?",
+          "poprawna": "Na obojczyku, wyrostku barkowym i grzebieniu łopatki",
+          "bledne": [
+            "Na guzku większym i mniejszym kości ramiennej",
+            "Na brzegu bocznym i kącie dolnym łopatki",
+            "Na wyrostku kruczym i żebrach III–V"
+          ],
+          "wyjasnienie": "Część górna unosi bark, a środkowa i dolna zbliżają łopatkę do kręgosłupa i ją obniżają."
+        },
+        {
+          "pytanie": "Który mięsień przyczepia się do wyrostka kruczego łopatki?",
+          "poprawna": "Piersiowy mniejszy",
+          "bledne": [
+            "Piersiowy większy",
+            "Zębaty przedni",
+            "Najszerszy grzbietu"
+          ],
+          "wyjasnienie": "Na wyrostku kruczym zaczynają się też głowa krótka mięśnia dwugłowego i mięsień kruczo-ramienny."
+        },
+        {
+          "pytanie": "Który mięsień prostuje staw łokciowy?",
+          "poprawna": "Trójgłowy ramienia",
+          "bledne": [
+            "Dwugłowy ramienia",
+            "Ramienny",
+            "Ramienno-promieniowy"
+          ],
+          "wyjasnienie": "Pozostałe trzy mięśnie zginają staw łokciowy."
+        },
+        {
+          "pytanie": "Mięśnie międzyżebrowe zewnętrzne działają podczas:",
+          "poprawna": "wdechu, unosząc żebra",
+          "bledne": [
+            "wydechu, opuszczając żebra",
+            "kaszlu, obniżając mostek",
+            "wydechu, unosząc przeponę"
+          ],
+          "wyjasnienie": "Międzyżebrowe wewnętrzne opuszczają żebra i wspomagają wydech."
+        },
+        {
+          "pytanie": "Jaki jest przyczep końcowy mięśnia biodrowo-lędźwiowego?",
+          "poprawna": "Krętarz mniejszy kości udowej",
+          "bledne": [
+            "Krętarz większy kości udowej",
+            "Guzowatość piszczeli",
+            "Guz kulszowy"
+          ],
+          "wyjasnienie": "Mięsień biodrowo-lędźwiowy jest silnym zginaczem stawu biodrowego."
+        },
+        {
+          "pytanie": "Które mięśnie są głównymi odwodzicielami stawu biodrowego?",
+          "poprawna": "Pośladkowy średni i mały",
+          "bledne": [
+            "Pośladkowy wielki i gruszkowaty",
+            "Biodrowy i lędźwiowy większy",
+            "Grzebieniowy i smukły"
+          ],
+          "wyjasnienie": "Ich druga ważna rola to stabilizacja miednicy podczas chodu."
+        },
+        {
+          "pytanie": "Gdzie rozpoczyna się mięsień półścięgnisty?",
+          "poprawna": "Na guzie kulszowym",
+          "bledne": [
+            "Na kolcu biodrowym przednim górnym",
+            "Na głowie strzałki",
+            "Na kresie chropawej"
+          ],
+          "wyjasnienie": "Na guzie kulszowym zaczynają się też mięsień półbłoniasty i głowa długa dwugłowego uda."
+        },
+        {
+          "pytanie": "Gdzie kończy się mięsień dwugłowy uda?",
+          "poprawna": "Na głowie strzałki",
+          "bledne": [
+            "Na guzowatości piszczeli",
+            "Na guzie piętowym",
+            "Na rzepce"
+          ],
+          "wyjasnienie": "Pozostałe mięśnie kulszowo-goleniowe kończą się po przyśrodkowej stronie piszczeli."
+        },
+        {
+          "pytanie": "Która głowa mięśnia czworogłowego uda działa także na staw biodrowy?",
+          "poprawna": "Mięsień prosty uda",
+          "bledne": [
+            "Mięsień obszerny boczny",
+            "Mięsień obszerny pośredni",
+            "Mięsień obszerny przyśrodkowy"
+          ],
+          "wyjasnienie": "Mięsień prosty uda zaczyna się na kolcu biodrowym przednim dolnym, więc zgina biodro i prostuje kolano."
+        },
+        {
+          "pytanie": "Mięsień krawiecki rozpoczyna się na:",
+          "poprawna": "kolcu biodrowym przednim górnym",
+          "bledne": [
+            "kolcu biodrowym przednim dolnym",
+            "guzku łonowym",
+            "krętarzu większym"
+          ],
+          "wyjasnienie": "Dzięki niemu możemy „założyć nogę na nogę”."
+        },
+        {
+          "pytanie": "Które mięśnie przyczepiają się do guza piętowego przez ścięgno Achillesa?",
+          "poprawna": "Brzuchaty łydki i płaszczkowaty",
+          "bledne": [
+            "Piszczelowy przedni i tylny",
+            "Strzałkowy długi i krótki",
+            "Krawiecki i smukły"
+          ],
+          "wyjasnienie": "Oba wykonują zgięcie podeszwowe stopy, a brzuchaty pomaga też zginać kolano."
+        },
+        {
+          "pytanie": "Jaki ruch wykonuje mięsień piszczelowy przedni?",
+          "poprawna": "Zgięcie grzbietowe stopy",
+          "bledne": [
+            "Zgięcie podeszwowe stopy",
+            "Wyprost kolana",
+            "Nawracanie stopy"
+          ],
+          "wyjasnienie": "Mięsień piszczelowy przedni dodatkowo odwraca stopę, czyli unosi jej brzeg przyśrodkowy."
+        },
+        {
+          "pytanie": "Z której jamy serca wychodzi aorta?",
+          "poprawna": "Z lewej komory",
+          "bledne": [
+            "Z prawej komory",
+            "Z lewego przedsionka",
+            "Z prawego przedsionka"
+          ],
+          "wyjasnienie": "Z prawej komory wychodzi pień płucny, który prowadzi krew do płuc."
+        },
+        {
+          "pytanie": "Dokąd uchodzą żyły główne górna i dolna?",
+          "poprawna": "Do prawego przedsionka",
+          "bledne": [
+            "Do lewego przedsionka",
+            "Do prawej komory",
+            "Do lewej komory"
+          ],
+          "wyjasnienie": "Do lewego przedsionka uchodzą żyły płucne z krwią utlenowaną."
+        },
+        {
+          "pytanie": "Co zapobiega cofaniu się krwi w żyłach?",
+          "poprawna": "Zastawki",
+          "bledne": [
+            "Gruba warstwa mięśniowa",
+            "Wysokie ciśnienie krwi",
+            "Sieć dziwna"
+          ],
+          "wyjasnienie": "Krew w żyłach płynie pod małym ciśnieniem. Kierunek masażu do serca wspomaga jej powrót."
+        },
+        {
+          "pytanie": "Które elementy krwi transportują tlen?",
+          "poprawna": "Erytrocyty",
+          "bledne": [
+            "Leukocyty",
+            "Trombocyty",
+            "Limfocyty"
+          ],
+          "wyjasnienie": "Tlen wiąże się z hemoglobiną zawartą w krwinkach czerwonych."
+        },
+        {
+          "pytanie": "Trombocyty (płytki krwi) uczestniczą w:",
+          "poprawna": "krzepnięciu krwi",
+          "bledne": [
+            "transporcie tlenu",
+            "zwalczaniu bakterii",
+            "wytwarzaniu hormonów"
+          ],
+          "wyjasnienie": "Za obronę przed infekcją odpowiadają leukocyty, a za transport tlenu erytrocyty."
+        },
+        {
+          "pytanie": "Gdzie zachodzi wymiana gazowa między powietrzem a krwią?",
+          "poprawna": "W pęcherzykach płucnych",
+          "bledne": [
+            "W oskrzelach głównych",
+            "W tchawicy",
+            "W jamie opłucnej"
+          ],
+          "wyjasnienie": "Ściana pęcherzyka ma tylko jedną warstwę komórek, co ułatwia przenikanie tlenu i dwutlenku węgla."
+        },
+        {
+          "pytanie": "Z ilu płatów składa się prawe płuco?",
+          "poprawna": "Z 3",
+          "bledne": [
+            "Z 2",
+            "Z 4",
+            "Z 5"
+          ],
+          "wyjasnienie": "Lewe płuco jest nieco mniejsze i ma dwa płaty, bo więcej miejsca po lewej stronie zajmuje serce."
+        },
+        {
+          "pytanie": "Która wypustka neuronu przewodzi impuls od ciała komórki?",
+          "poprawna": "Akson",
+          "bledne": [
+            "Dendryt",
+            "Synapsa",
+            "Mielina"
+          ],
+          "wyjasnienie": "Dendryty przyjmują impulsy, a osłonka mielinowa izoluje akson."
+        },
+        {
+          "pytanie": "Jak nazywa się neuron unerwiający mięsień szkieletowy?",
+          "poprawna": "Motoneuron",
+          "bledne": [
+            "Neuron czuciowy",
+            "Receptor",
+            "Interneuron"
+          ],
+          "wyjasnienie": "Motoneuron wraz z unerwianymi włóknami mięśniowymi tworzy jednostkę ruchową."
+        },
+        {
+          "pytanie": "W rdzeniu kręgowym istota szara leży:",
+          "poprawna": "wewnątrz, a biała na zewnątrz",
+          "bledne": [
+            "na zewnątrz, a biała wewnątrz",
+            "tylko w odcinku szyjnym",
+            "tylko po stronie brzusznej"
+          ],
+          "wyjasnienie": "W mózgu jest odwrotnie: kora, czyli istota szara, leży na powierzchni."
+        },
+        {
+          "pytanie": "Który płat mózgu odpowiada za czynności ruchowe?",
+          "poprawna": "Czołowy",
+          "bledne": [
+            "Ciemieniowy",
+            "Skroniowy",
+            "Potyliczny"
+          ],
+          "wyjasnienie": "Płat ciemieniowy analizuje czucie, skroniowy słuch, a potyliczny wzrok."
+        },
+        {
+          "pytanie": "Cechą włókien mięśniowych wolnokurczliwych (ST) jest:",
+          "poprawna": "duża odporność na zmęczenie",
+          "bledne": [
+            "beztlenowy rodzaj metabolizmu",
+            "duża siła skurczu",
+            "mała liczba naczyń włosowatych"
+          ],
+          "wyjasnienie": "Włókna ST, czyli czerwone, pracują tlenowo. Białe włókna FT są silne, ale szybko się męczą."
+        },
+        {
+          "pytanie": "Które białka kurczliwe tworzą miofibryle?",
+          "poprawna": "Aktyna i miozyna",
+          "bledne": [
+            "Kolagen i elastyna",
+            "Albumina i globulina",
+            "Keratyna i melanina"
+          ],
+          "wyjasnienie": "W skurczu cienkie filamenty aktynowe ślizgają się względem grubych filamentów miozynowych."
+        },
+        {
+          "pytanie": "Co jest bezpośrednim źródłem energii do skurczu mięśnia?",
+          "poprawna": "ATP",
+          "bledne": [
+            "Glikogen",
+            "Kwas mlekowy",
+            "Białko"
+          ],
+          "wyjasnienie": "Zapas ATP odbudowuje najpierw rozpad fosfokreatyny, a potem przemiany glikogenu i tłuszczów."
+        },
+        {
+          "pytanie": "Co powstaje w mięśniach przy beztlenowym rozpadzie glikogenu?",
+          "poprawna": "Kwas mlekowy",
+          "bledne": [
+            "Kwas foliowy",
+            "Hemoglobina",
+            "Mocznik"
+          ],
+          "wyjasnienie": "Krew zabiera kwas mlekowy do wątroby, gdzie może on zostać ponownie zamieniony w glikogen."
+        },
+        {
+          "pytanie": "Ile wynosi w spoczynku prawidłowe ciśnienie tętnicze skurczowe?",
+          "poprawna": "Około 120 mmHg",
+          "bledne": [
+            "Około 80 mmHg",
+            "Około 160 mmHg",
+            "Około 60 mmHg"
+          ],
+          "wyjasnienie": "Wartość około 80 mmHg to ciśnienie rozkurczowe."
+        },
+        {
+          "pytanie": "Objętość wyrzutowa serca to:",
+          "poprawna": "ilość krwi tłoczona przez komorę podczas jednego skurczu",
+          "bledne": [
+            "ilość krwi przepompowana przez serce w ciągu minuty",
+            "liczba skurczów serca w ciągu minuty",
+            "opór przepływu krwi w naczyniach"
+          ],
+          "wyjasnienie": "Objętość na minutę to objętość minutowa, czyli objętość wyrzutowa pomnożona przez częstość skurczów."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technik masażysta – pytania z teorii</title>
+  <meta name="description" content="Darmowe pytania do nauki teorii masażu i próbny egzamin dla przyszłych techników masażystów.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#2b4c9b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <h1>Technik masażysta <span>pytania z teorii</span></h1>
+      <nav class="tabs" aria-label="Tryb">
+        <a href="#nauka" data-tab="nauka">Nauka</a>
+        <a href="#egzamin" data-tab="egzamin">Egzamin<span id="tab-time" hidden></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p id="status" class="status" role="status">Wczytywanie pytań…</p>
+    <div id="learn" class="layout" hidden></div>
+    <div id="exam" hidden></div>
+  </main>
+
+  <footer class="foot">
+    <p>Pytania ułożono z pomocą AI na podstawie materiałów z zajęć, więc mogą zawierać błędy. To nie są oficjalne zadania egzaminacyjne CKE.</p>
+  </footer>
+
+  <noscript><p class="status">Ta strona wymaga włączonej obsługi JavaScript.</p></noscript>
+  <script>
+    // Przeglądarki blokują wczytywanie JSON-a, gdy plik jest otwarty prosto z dysku.
+    if (location.protocol === 'file:') {
+      document.getElementById('status').textContent =
+        'Strony nie da się otworzyć bezpośrednio z pliku. W folderze projektu uruchom: python -m http.server 8000, a potem wejdź na http://localhost:8000';
+    }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
