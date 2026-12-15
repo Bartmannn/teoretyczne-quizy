@@ -31,7 +31,7 @@ export function initLearn(root, data) {
     const left = inScope().filter((q) => !isDone(q));
     const others = left.filter((q) => q !== current?.q);
     const q = others.length ? pick(others) : left[0];
-    current = q ? { q, options: shuffle([q.correct, ...q.wrong]), picked: -1 } : null;
+    current = q ? { q, options: shuffle([q.correct, ...q.wrong]), picked: -1, done: false } : null;
   }
 
   // ---------- Zakres ----------
@@ -146,18 +146,20 @@ export function initLearn(root, data) {
     const { q, options } = current;
     const list = optionList(options, answer);
     const feedback = el('div', { class: 'feedback', role: 'status' });
-    const next = el('button', { type: 'button', class: 'btn quiet', text: 'Pomiń', onclick: advance });
+    const next = el('button', { type: 'button', class: 'btn quiet', text: 'Nie wiem', onclick: () => (current.done ? advance() : answer(-1)) });
     const heading = el('h2', { class: 'question', tabindex: '-1', text: q.text });
     view = { list, feedback, next, heading };
     stage.replaceChildren(score,
       el('p', { class: 'source' }, `${q.category} `, el('span', { text: q.deck })),
       heading, list.node, feedback, el('div', { class: 'actions' }, next));
-    if (current.picked >= 0) reveal();
+    if (current.done) reveal();
   }
 
+  /** i = numer wybranej odpowiedzi albo -1 dla „Nie wiem”, które liczy się jak błąd, żeby pytanie trafiło do powtórki. */
   function answer(i) {
-    if (!current || current.picked >= 0) return;
+    if (!current || current.done) return;
     current.picked = i;
+    current.done = true;
     progress[current.q.id] = current.options[i] === current.q.correct ? 1 : 0;
     store.set('postep', progress);
     render();
@@ -176,7 +178,9 @@ export function initLearn(root, data) {
       else button.classList.add('is-dim');
     });
     view.feedback.append(
-      el('p', { class: picked === right ? 'verdict good' : 'verdict bad', text: picked === right ? 'Dobrze!' : `Źle. Prawidłowa odpowiedź: ${letter(right)}` }),
+      picked === right ? el('p', { class: 'verdict good', text: 'Dobrze!' })
+        : picked < 0 ? el('p', { class: 'verdict', text: `Prawidłowa odpowiedź: ${letter(right)}` })
+        : el('p', { class: 'verdict bad', text: `Źle. Prawidłowa odpowiedź: ${letter(right)}` }),
       el('p', { text: q.why }));
     view.next.textContent = 'Następne pytanie';
     view.next.classList.remove('quiet');
