@@ -1,0 +1,679 @@
+{
+  "kategoria": "Teoria masażu",
+  "prezentacje": [
+    {
+      "id": "zajecia-pierwsze",
+      "nazwa": "Teoria masażu – zajęcia pierwsze",
+      "pytania": [
+        {
+          "pytanie": "Kto jako pierwszy stosował masaż jako oficjalną, lekarską metodę leczenia?",
+          "poprawna": "Ambroży Paré",
+          "bledne": [
+            "Johan Mezger",
+            "Emil Vodder",
+            "Elisabeth Dicke"
+          ],
+          "wyjasnienie": "Paré był francuskim chirurgiem i lekarzem królów. Zapisywał swoje obserwacje i rozwijał masaż metodą uciskową."
+        },
+        {
+          "pytanie": "W którym wieku działał Ambroży Paré?",
+          "poprawna": "W XVI",
+          "bledne": [
+            "W XIII",
+            "W XVIII",
+            "W XX"
+          ],
+          "wyjasnienie": "Paré żył w latach około 1510–1590."
+        },
+        {
+          "pytanie": "Co zawdzięczamy Johanowi Mezgerowi?",
+          "poprawna": "Uznanie masażu za samodzielną dyscyplinę leczniczą",
+          "bledne": [
+            "Opracowanie ręcznego drenażu limfatycznego",
+            "Opisanie stref odruchowych na powierzchni skóry",
+            "Rozpowszechnienie w Europie masażu niemowląt"
+          ],
+          "wyjasnienie": "Drenaż opracował Vodder, strefy na skórze opisał Head, a masaż Shantala rozpowszechnił Leboyer."
+        },
+        {
+          "pytanie": "Co robiono z ciałem po kąpieli w średniowiecznych łaźniach parowych w Polsce?",
+          "poprawna": "Klepano je i ugniatano",
+          "bledne": [
+            "Masowano je lodem",
+            "Uciskano na nim meridiany",
+            "Owijano je bandażami"
+          ],
+          "wyjasnienie": "Klepanie i ugniatanie miało poprawić ukrwienie ciała. Takie łaźnie działały w Polsce do połowy XIV wieku."
+        },
+        {
+          "pytanie": "Dlaczego pacjent nie powinien napinać mięśni podczas masażu klasycznego?",
+          "poprawna": "Utrudnia to wykonanie zabiegu",
+          "bledne": [
+            "Obniża to temperaturę skóry",
+            "Zwiększa to zużycie oliwki",
+            "Zmienia to kierunek krążenia krwi"
+          ],
+          "wyjasnienie": "Masaż klasyczny jest dla pacjenta zabiegiem biernym. Wyjątkiem jest masaż izometryczny, który wykonuje się na napiętych mięśniach."
+        },
+        {
+          "pytanie": "Jak należy ułożyć pacjenta do masażu?",
+          "poprawna": "Tak, aby jego mięśnie były rozluźnione",
+          "bledne": [
+            "Tak, aby sam podtrzymywał masowaną kończynę",
+            "Zawsze na plecach i bez podparcia",
+            "Tak, aby jego stawy były w przeproście"
+          ],
+          "wyjasnienie": "Rozluźnienie ułatwiają wałki i kliny podłożone pod masowaną okolicę."
+        },
+        {
+          "pytanie": "Kiedy podczas masażu nie zawsze da się całkowicie uniknąć bólu?",
+          "poprawna": "Przy wzmożonym napięciu mięśni",
+          "bledne": [
+            "Przy pełnym rozluźnieniu mięśni",
+            "Podczas głaskania wstępnego",
+            "Podczas okrywania pacjenta"
+          ],
+          "wyjasnienie": "Zasada jest taka, że masaż nie powinien wywoływać bólu. Bodziec dobiera się do reakcji pacjenta."
+        },
+        {
+          "pytanie": "Kiedy masażysta powinien myć ręce?",
+          "poprawna": "Przed każdym zabiegiem i po nim",
+          "bledne": [
+            "Tylko przed pierwszym pacjentem",
+            "Tylko po zakończeniu pracy",
+            "Tylko gdy są widocznie brudne"
+          ],
+          "wyjasnienie": "Mycie rąk chroni przed przenoszeniem drobnoustrojów i pacjenta, i masażystę."
+        },
+        {
+          "pytanie": "Po co w gabinecie jest stół z regulowaną wysokością?",
+          "poprawna": "Aby masażysta pracował ergonomicznie",
+          "bledne": [
+            "Aby zabieg trwał o połowę krócej",
+            "Aby pacjent szybciej się rozgrzał",
+            "Aby zużywać mniej ręczników"
+          ],
+          "wyjasnienie": "Wysokość dopasowuje się do wzrostu masażysty i pozycji pacjenta, co chroni kręgosłup."
+        },
+        {
+          "pytanie": "Do czego służy lampa Sollux?",
+          "poprawna": "Do nagrzewania tkanek",
+          "bledne": [
+            "Do dezynfekcji rąk",
+            "Do pomiaru napięcia mięśni",
+            "Do zasysania skóry"
+          ],
+          "wyjasnienie": "Lampa Sollux emituje promieniowanie podczerwone i światło widzialne. Ciepło przygotowuje tkanki do masażu."
+        },
+        {
+          "pytanie": "Czym oddziela się dwa stoły do masażu w jednym gabinecie?",
+          "poprawna": "Ścianką lub parawanem",
+          "bledne": [
+            "Taśmą na podłodze",
+            "Regałem z ręcznikami",
+            "Niczym, oddzielenie jest zbędne"
+          ],
+          "wyjasnienie": "Przegroda zapewnia pacjentom poczucie intymności."
+        }
+      ]
+    },
+    {
+      "id": "masaz-klasyczny",
+      "nazwa": "Masaż klasyczny",
+      "pytania": [
+        {
+          "pytanie": "Co zawsze towarzyszy miejscowemu działaniu masażu klasycznego?",
+          "poprawna": "Działanie ogólne",
+          "bledne": [
+            "Ból mięśni",
+            "Obrzęk tkanek",
+            "Spadek ciśnienia"
+          ],
+          "wyjasnienie": "Związki uwolnione z masowanych tkanek krew roznosi po całym organizmie."
+        },
+        {
+          "pytanie": "Co jest miejscowym skutkiem masażu klasycznego?",
+          "poprawna": "Lepsze ukrwienie tkanek",
+          "bledne": [
+            "Wzrost napięcia mięśni",
+            "Zmniejszenie gęstości kości",
+            "Trwałe zwężenie naczyń"
+          ],
+          "wyjasnienie": "Miejscowo masaż usprawnia też przepływ płynów, uelastycznia tkanki i zmienia pobudliwość zakończeń nerwowych."
+        },
+        {
+          "pytanie": "Skąd bierze się przeciwbólowe działanie masażu?",
+          "poprawna": "Z rozluźnienia mięśni i lepszego ukrwienia",
+          "bledne": [
+            "Z uszkodzenia zakończeń nerwowych skóry",
+            "Z wychłodzenia masowanej okolicy",
+            "Z wchłaniania środka poślizgowego do krwi"
+          ],
+          "wyjasnienie": "Napięty, słabo ukrwiony mięsień boli. Masaż przerywa ten mechanizm."
+        },
+        {
+          "pytanie": "Który efekt zalicza się do ogólnego działania masażu?",
+          "poprawna": "Usprawnienie krążenia i oddychania",
+          "bledne": [
+            "Zaczerwienienie masowanej skóry",
+            "Rozluźnienie masowanego mięśnia",
+            "Uelastycznienie masowanego ścięgna"
+          ],
+          "wyjasnienie": "Trzy pozostałe efekty to odczyn miejscowy, czyli zmiany w masowanym miejscu."
+        },
+        {
+          "pytanie": "Na czym polega odruchowe działanie masażu?",
+          "poprawna": "Masaż powłok wpływa na narząd z tego samego odcinka rdzenia",
+          "bledne": [
+            "Masaż działa tylko w miejscu, którego dotyka masażysta",
+            "Krew roznosi po organizmie związki uwolnione z masowanych tkanek",
+            "Pacjent odruchowo napina mięśnie w trakcie zabiegu"
+          ],
+          "wyjasnienie": "Tą drogą można np. usuwać skurcze w narządach wewnętrznych. Roznoszenie związków przez krew to działanie ogólne."
+        },
+        {
+          "pytanie": "Który sposób masowania działa uspokajająco i nasennie?",
+          "poprawna": "Rytmiczny, na dużej powierzchni",
+          "bledne": [
+            "Szybki, z silnym oklepywaniem",
+            "Urywany, na małej powierzchni",
+            "Punktowy, wywołujący ból"
+          ],
+          "wyjasnienie": "Równomierne, spokojne bodźce wywołują procesy hamowania w układzie nerwowym."
+        },
+        {
+          "pytanie": "Którą technikę wykonuje się w masażu klasycznym zaraz po głaskaniu wstępnym?",
+          "poprawna": "Rozcieranie",
+          "bledne": [
+            "Oklepywanie",
+            "Wałkowanie",
+            "Roztrząsanie"
+          ],
+          "wyjasnienie": "Pełna kolejność: głaskanie, rozcieranie, wyciskanie, ugniatanie, roztrząsanie, wałkowanie, oklepywanie i głaskanie."
+        },
+        {
+          "pytanie": "Która technika to ruch ze stałym uciskiem wzdłuż całego masowanego odcinka?",
+          "poprawna": "Wyciskanie",
+          "bledne": [
+            "Roztrząsanie",
+            "Oklepywanie",
+            "Wałkowanie"
+          ],
+          "wyjasnienie": "Wyciskanie jest często stosowane także w masażu sportowym."
+        },
+        {
+          "pytanie": "Która technika łączy elementy ugniatania i roztrząsania?",
+          "poprawna": "Wałkowanie",
+          "bledne": [
+            "Rozcieranie",
+            "Wyciskanie",
+            "Głaskanie"
+          ],
+          "wyjasnienie": "W zależności od siły ruchu wałkowanie pobudza albo rozluźnia mięśnie."
+        },
+        {
+          "pytanie": "Na których częściach ciała najczęściej stosuje się wałkowanie?",
+          "poprawna": "Na ramionach i udach",
+          "bledne": [
+            "Na dłoniach i stopach",
+            "Na karku i głowie",
+            "Na brzuchu i klatce piersiowej"
+          ],
+          "wyjasnienie": "Mięśnie ramienia i uda otaczają kość, więc można je objąć i przetaczać między dłońmi."
+        },
+        {
+          "pytanie": "Jak układa się palce podczas roztrząsania?",
+          "poprawna": "Szeroko rozstawione",
+          "bledne": [
+            "Zaciśnięte w pięść",
+            "Złączone w „łyżeczkę”",
+            "Zgięte jak do pukania"
+          ],
+          "wyjasnienie": "Rozstawione palce przekazują drżenia w głąb mięśnia, co obniża jego napięcie."
+        },
+        {
+          "pytanie": "Czym, oprócz otwartej dłoni, można wykonywać głaskanie?",
+          "poprawna": "Zaciśniętą pięścią",
+          "bledne": [
+            "Łokciem",
+            "Kolanem",
+            "Piętą stopy"
+          ],
+          "wyjasnienie": "Nacisk może być różny: od bardzo delikatnego po mocny."
+        },
+        {
+          "pytanie": "Co daje odciąganie mięśnia od kości podczas ugniatania?",
+          "poprawna": "Lepszą elastyczność i odżywienie mięśnia",
+          "bledne": [
+            "Trwałe wydłużenie ścięgna mięśnia",
+            "Zmniejszenie masy i siły mięśnia",
+            "Zwężenie naczyń krwionośnych mięśnia"
+          ],
+          "wyjasnienie": "Chwytanie i odciąganie mięśnia od podłoża kostnego to podstawa ugniatania."
+        },
+        {
+          "pytanie": "Od czego nie zależy czas masażu u osoby dorosłej?",
+          "poprawna": "Od płci pacjenta",
+          "bledne": [
+            "Od rozpoznanego schorzenia",
+            "Od stanu zdrowia pacjenta",
+            "Od wielkości masowanej powierzchni"
+          ],
+          "wyjasnienie": "Trzy pozostałe czynniki decydują o tym, jak długo trwa zabieg."
+        },
+        {
+          "pytanie": "Która choroba jest przeciwwskazaniem do masażu klasycznego?",
+          "poprawna": "Zaawansowana miażdżyca tętnic",
+          "bledne": [
+            "Statyczne przeciążenie mięśni",
+            "Zaburzenia przemiany materii",
+            "Nadmierne napięcie mięśni"
+          ],
+          "wyjasnienie": "Przeciwwskazane są też m.in. gorączka, krwawienia, nowotwory i wady serca z niewydolnością krążenia."
+        },
+        {
+          "pytanie": "Który stan po urazie kończyny wyklucza masaż?",
+          "poprawna": "Ostry zespół Sudecka",
+          "bledne": [
+            "Zanik mięśni po unieruchomieniu",
+            "Przewlekłe przeciążenie mięśni",
+            "Złamanie po pełnym zroście"
+          ],
+          "wyjasnienie": "Ostry zespół Sudecka objawia się m.in. silnym bólem, obrzękiem i zmianą ucieplenia kończyny. Masaż mógłby go nasilić."
+        },
+        {
+          "pytanie": "W której chorobie układu oddechowego masaż może być pomocny?",
+          "poprawna": "W astmie oskrzelowej poza zaostrzeniem",
+          "bledne": [
+            "W odmie opłucnowej",
+            "W ostrym zapaleniu płuc z gorączką",
+            "W świeżej zatorowości płucnej"
+          ],
+          "wyjasnienie": "Masaż rozluźnia przeciążone mięśnie oddechowe. Stosuje się go też w rozedmie i przewlekłym zapaleniu oskrzeli."
+        }
+      ]
+    },
+    {
+      "id": "masaz-izometryczny",
+      "nazwa": "Masaż izometryczny",
+      "pytania": [
+        {
+          "pytanie": "Co zmienia się w mięśniu podczas skurczu izometrycznego?",
+          "poprawna": "Napięcie, a długość pozostaje stała",
+          "bledne": [
+            "Długość, a napięcie pozostaje stałe",
+            "Zarówno napięcie, jak i długość",
+            "Ani napięcie, ani długość"
+          ],
+          "wyjasnienie": "Skurcz ze zmianą długości przy stałym napięciu to skurcz izotoniczny."
+        },
+        {
+          "pytanie": "Które techniki wykonuje się w etapie przygotowawczym masażu izometrycznego?",
+          "poprawna": "Głaskanie, rozcieranie i ugniatanie",
+          "bledne": [
+            "Oklepywanie, wibrację i wstrząsanie",
+            "Trakcję, uciski i mobilizacje stawów",
+            "Wałkowanie, siekanie i szczypanie"
+          ],
+          "wyjasnienie": "Mięśnie są wtedy rozluźnione. Na napiętych mięśniach pracuje się dopiero w etapie właściwym."
+        },
+        {
+          "pytanie": "Jaki jest cel etapu przygotowawczego masażu izometrycznego?",
+          "poprawna": "Rozgrzanie i przekrwienie tkanek",
+          "bledne": [
+            "Zmęczenie masowanych mięśni",
+            "Schłodzenie masowanej okolicy",
+            "Rozciągnięcie torebki stawowej"
+          ],
+          "wyjasnienie": "Etap przygotowawczy pobudza też proprioceptory, czyli receptory czucia głębokiego."
+        },
+        {
+          "pytanie": "Jak silne napięcie mięśnia wywołuje się przed etapem właściwym?",
+          "poprawna": "Submaksymalne",
+          "bledne": [
+            "Minimalne",
+            "Maksymalne, aż do bólu",
+            "Żadne, mięsień jest rozluźniony"
+          ],
+          "wyjasnienie": "Submaksymalne to nieco mniejsze od maksymalnego. Pacjent musi je utrzymać przez czas masowania."
+        },
+        {
+          "pytanie": "Jak masażysta może wywołać u pacjenta napięcie izometryczne?",
+          "poprawna": "Stawiając opór dłonią, bez ruchu w stawie",
+          "bledne": [
+            "Wykonując ruch bierny w pełnym zakresie",
+            "Rozciągając mięsień do granicy bólu",
+            "Schładzając mięsień kostką lodu"
+          ],
+          "wyjasnienie": "Pacjent może też napiąć mięsień samodzielnie. Nazywa się to skurczem dowolnym."
+        },
+        {
+          "pytanie": "Które techniki stosuje się na mięśniu napiętym izometrycznie?",
+          "poprawna": "Rozcieranie, ugniatanie i oklepywanie",
+          "bledne": [
+            "Głaskanie, wibrację i wstrząsanie",
+            "Wyłącznie głaskanie powierzchowne",
+            "Wyłącznie uciski na przyczepy"
+          ],
+          "wyjasnienie": "Głaskanie, wibracja i wstrząsanie rozluźniają, więc stosuje się je w przerwach."
+        },
+        {
+          "pytanie": "Co robi masażysta w przerwach między napięciami mięśnia?",
+          "poprawna": "Stosuje techniki rozluźniające",
+          "bledne": [
+            "Zwiększa opór swojej dłoni",
+            "Mierzy obwód kończyny",
+            "Rozciąga staw do granicy bólu"
+          ],
+          "wyjasnienie": "Przerwa z wibracją lub wstrząsaniem pozwala mięśniowi odpocząć przed kolejnym napięciem."
+        },
+        {
+          "pytanie": "Ile trwa cały etap właściwy masażu izometrycznego?",
+          "poprawna": "Około 8 minut",
+          "bledne": [
+            "Około 2 minut",
+            "Około 20 minut",
+            "Około 45 minut"
+          ],
+          "wyjasnienie": "Według innych materiałów z zajęć jest to 5–8 minut."
+        },
+        {
+          "pytanie": "Ile trwa etap końcowy, rozluźniający, masażu izometrycznego?",
+          "poprawna": "Około 5 minut",
+          "bledne": [
+            "Około 15 minut",
+            "Około 25 minut",
+            "Około 40 minut"
+          ],
+          "wyjasnienie": "Stosuje się głaskanie, rozcieranie, delikatne ugniatanie, wibrację i wstrząsanie."
+        },
+        {
+          "pytanie": "Od czego zależy przyrost siły mięśni w serii masaży izometrycznych?",
+          "poprawna": "Od liczby wykonanych zabiegów",
+          "bledne": [
+            "Od rodzaju środka poślizgowego",
+            "Od pory dnia, w której się masuje",
+            "Od temperatury dłoni masażysty"
+          ],
+          "wyjasnienie": "Siła rośnie od początku serii, chociaż obwód kończyny może najpierw się zmniejszyć."
+        },
+        {
+          "pytanie": "Dlaczego masaż izometryczny jest niewskazany przy nadciśnieniu tętniczym?",
+          "poprawna": "Napinanie mięśni dodatkowo podnosi ciśnienie",
+          "bledne": [
+            "Mięśnie nie reagują wtedy na bodźce",
+            "Skóra staje się wtedy nadwrażliwa na dotyk",
+            "Zabieg trwa wtedy dwa razy dłużej"
+          ],
+          "wyjasnienie": "Przeciwwskazane są też choroby przebiegające z niewydolnością krążenia."
+        },
+        {
+          "pytanie": "Które zaburzenie jest przeciwwskazaniem do masażu izometrycznego?",
+          "poprawna": "Spastyczność mięśni",
+          "bledne": [
+            "Napięciowy ból głowy",
+            "Bezsenność",
+            "Cellulit"
+          ],
+          "wyjasnienie": "W spastyczności napięcie mięśni jest już chorobowo podwyższone. Dodatkowe napinanie mogłoby je nasilić."
+        }
+      ]
+    },
+    {
+      "id": "drenaz-limfatyczny",
+      "nazwa": "Drenaż limfatyczny",
+      "pytania": [
+        {
+          "pytanie": "Jaki jest główny cel drenażu limfatycznego?",
+          "poprawna": "Odprowadzenie nadmiaru chłonki",
+          "bledne": [
+            "Zwiększenie masy mięśni",
+            "Rozciągnięcie torebek stawowych",
+            "Pobudzenie mięśni do skurczu"
+          ],
+          "wyjasnienie": "Nadmiar płynu trafia do naczyń limfatycznych. Dzięki temu ustępuje zastój i zmniejsza się obrzęk."
+        },
+        {
+          "pytanie": "Czym drenaż limfatyczny różni się od masażu klasycznego?",
+          "poprawna": "Jest wolniejszy i łagodniejszy",
+          "bledne": [
+            "Jest szybszy i mocniejszy",
+            "Prowadzi się go odsercowo",
+            "Wykonuje się go na napiętych mięśniach"
+          ],
+          "wyjasnienie": "Naczynia limfatyczne leżą płytko i są delikatne, dlatego ucisk musi być lekki i powolny."
+        },
+        {
+          "pytanie": "Kiedy opracowano ręczny drenaż limfatyczny?",
+          "poprawna": "W latach 30. XX wieku",
+          "bledne": [
+            "W XVI wieku",
+            "W połowie XIX wieku",
+            "W latach 80. XX wieku"
+          ],
+          "wyjasnienie": "Metodę opublikował Duńczyk Emil Vodder, uznawany za jej ojca."
+        },
+        {
+          "pytanie": "Które chwyty są podstawowe w ręcznym drenażu limfatycznym?",
+          "poprawna": "Koła stojące, pompowanie i czerpanie",
+          "bledne": [
+            "Ugniatanie, wałkowanie i oklepywanie",
+            "Rozcieranie, wyciskanie i roztrząsanie",
+            "Trakcja, wibracja i uciski okostnowe"
+          ],
+          "wyjasnienie": "Drenaż łączy powolne ruchy okrężne, obrotowe, pompujące i czerpiące."
+        },
+        {
+          "pytanie": "W jakim kierunku przesuwa się chłonkę podczas drenażu kończyny?",
+          "poprawna": "Do węzłów chłonnych, dosercowo",
+          "bledne": [
+            "Od węzłów chłonnych, odsercowo",
+            "Poprzecznie do osi kończyny",
+            "W dowolnym kierunku"
+          ],
+          "wyjasnienie": "Pojedynczy ruch prowadzi od części dalszej do bliższej, np. od stawu skokowego do dołu podkolanowego."
+        },
+        {
+          "pytanie": "Dokąd odprowadza się chłonkę podczas drenażu całej kończyny dolnej?",
+          "poprawna": "Do pachwiny",
+          "bledne": [
+            "Do stawu skokowego",
+            "Do dołu podkolanowego",
+            "Do dołu pachowego"
+          ],
+          "wyjasnienie": "W pachwinie leżą węzły chłonne, które zbierają chłonkę z kończyny dolnej. Dół podkolanowy to tylko etap po drodze."
+        },
+        {
+          "pytanie": "Z jakich dwóch faz składa się każdy cykl drenażu limfatycznego?",
+          "poprawna": "Z przesuwania i odprężenia",
+          "bledne": [
+            "Z napinania i rozciągania",
+            "Z rozcierania i ugniatania",
+            "Z nagrzewania i schładzania"
+          ],
+          "wyjasnienie": "Te same fazy występują w drenażu ręcznym i mechanicznym."
+        },
+        {
+          "pytanie": "Co dzieje się w fazie przesuwania drenażu limfatycznego?",
+          "poprawna": "Powolny ucisk przemieszcza chłonkę do węzłów",
+          "bledne": [
+            "Naczynia limfatyczne napełniają się płynem",
+            "Dłonie masażysty odrywają się od skóry",
+            "Pacjent napina mięśnie masowanej okolicy"
+          ],
+          "wyjasnienie": "Chłonka płynie wtedy w stronę bliższych (proksymalnych) węzłów chłonnych."
+        },
+        {
+          "pytanie": "Co dzieje się w fazie odprężenia drenażu limfatycznego?",
+          "poprawna": "Naczynia limfatyczne ponownie napełniają się płynem",
+          "bledne": [
+            "Silny ucisk wypycha chłonkę do węzłów",
+            "Masażysta przechodzi na drugą stronę stołu",
+            "Pacjent wykonuje ćwiczenia oporowe kończyny"
+          ],
+          "wyjasnienie": "Ucisk jest zwolniony, ale dłonie nadal delikatnie dotykają skóry."
+        },
+        {
+          "pytanie": "Z czego powstaje limfa?",
+          "poprawna": "Z przesączu osocza krwi",
+          "bledne": [
+            "Z rozpadu krwinek czerwonych",
+            "Z mazi stawowej",
+            "Z płynu mózgowo-rdzeniowego"
+          ],
+          "wyjasnienie": "Osocze przesącza się z naczyń do tkanek, a część tego płynu zbierają naczynia limfatyczne."
+        },
+        {
+          "pytanie": "Gdzie limfa jest oczyszczana?",
+          "poprawna": "W węzłach chłonnych",
+          "bledne": [
+            "W nerkach",
+            "W pęcherzykach płucnych",
+            "W szpiku kostnym żółtym"
+          ],
+          "wyjasnienie": "Węzły działają jak filtr i biorą udział w obronie organizmu przed drobnoustrojami."
+        },
+        {
+          "pytanie": "O czym najczęściej świadczy powiększony, bolesny węzeł chłonny?",
+          "poprawna": "O toczącej się infekcji",
+          "bledne": [
+            "O niedoborze wapnia",
+            "O przeciążeniu mięśnia",
+            "O zwyrodnieniu stawu"
+          ],
+          "wyjasnienie": "Węzły pełnią funkcję odpornościową, dlatego powiększają się podczas infekcji. Zanim zaczniesz masaż, skieruj pacjenta do lekarza."
+        },
+        {
+          "pytanie": "Dlaczego z węzła chłonnego odpływa mniej limfy, niż do niego dopływa?",
+          "poprawna": "Część płynu wchłaniają naczynia krwionośne",
+          "bledne": [
+            "Część płynu krzepnie wewnątrz węzła",
+            "Część płynu zamienia się w szpik kostny",
+            "Część płynu wraca do mięśni szkieletowych"
+          ],
+          "wyjasnienie": "To zjawisko prawidłowe. Zmniejsza ilość limfy, którą trzeba dalej transportować."
+        },
+        {
+          "pytanie": "Kiedy powstaje zastój chłonki?",
+          "poprawna": "Gdy płynu przybywa szybciej, niż układ chłonny go odprowadza",
+          "bledne": [
+            "Gdy układ chłonny odprowadza płyn szybciej, niż go przybywa",
+            "Gdy mięśnie kończyny pracują długo, regularnie i rytmicznie",
+            "Gdy węzły chłonne wytwarzają zbyt dużo krwinek czerwonych"
+          ],
+          "wyjasnienie": "Przedłużający się zastój prowadzi do obrzęku limfatycznego."
+        },
+        {
+          "pytanie": "Który obrzęk jest wskazaniem do drenażu limfatycznego?",
+          "poprawna": "Pooperacyjny",
+          "bledne": [
+            "Sercowy",
+            "Przy ostrym zakażeniu",
+            "Przy świeżej zakrzepicy"
+          ],
+          "wyjasnienie": "Wskazaniem są też pierwotne i wtórne obrzęki limfatyczne oraz obrzęki tłuszczowe i pourazowe."
+        },
+        {
+          "pytanie": "Który stan bezwzględnie wyklucza drenaż limfatyczny?",
+          "poprawna": "Niewyrównana niewydolność serca",
+          "bledne": [
+            "Uczucie ciężkich nóg",
+            "Obrzęk tłuszczowy kończyn",
+            "Zmęczenie po treningu"
+          ],
+          "wyjasnienie": "Drenaż zwiększa ilość płynu wracającego do serca, które i tak nie radzi sobie z pracą."
+        },
+        {
+          "pytanie": "Dlaczego przy ostrym zakażeniu nie wykonuje się drenażu limfatycznego?",
+          "poprawna": "Zarazki mogłyby się rozprzestrzenić",
+          "bledne": [
+            "Skóra całkowicie traci wtedy czucie",
+            "Chłonka przestaje wtedy powstawać",
+            "Naczynia chłonne trwale zanikają"
+          ],
+          "wyjasnienie": "Ostry stan zapalny wywołany przez drobnoustroje jest przeciwwskazaniem bezwzględnym."
+        },
+        {
+          "pytanie": "Złośliwy, nowotworowy obrzęk limfatyczny to dla drenażu:",
+          "poprawna": "przeciwwskazanie względne",
+          "bledne": [
+            "przeciwwskazanie bezwzględne",
+            "podstawowe wskazanie",
+            "stan bez znaczenia"
+          ],
+          "wyjasnienie": "Przeciwwskazanie względne oznacza, że o zabiegu decyduje lekarz prowadzący."
+        },
+        {
+          "pytanie": "Która choroba jest przeciwwskazaniem do drenażu w okolicy szyi?",
+          "poprawna": "Nadczynność tarczycy",
+          "bledne": [
+            "Krótkowzroczność",
+            "Płaskostopie",
+            "Łokieć tenisisty"
+          ],
+          "wyjasnienie": "Drenaż w okolicy tarczycy mógłby nasilić objawy choroby. Przeciwwskazane są też zaburzenia rytmu serca."
+        },
+        {
+          "pytanie": "Dlaczego nadwrażliwość zatoki tętnicy szyjnej wyklucza drenaż szyi?",
+          "poprawna": "Ucisk może spowolnić serce i obniżyć ciśnienie",
+          "bledne": [
+            "Ucisk może podnieść poziom cukru we krwi",
+            "Skóra szyi może trwale zmienić zabarwienie",
+            "Pacjent może stracić głos na kilka dni"
+          ],
+          "wyjasnienie": "W zatoce szyjnej leżą receptory ciśnienia. Ich podrażnienie może doprowadzić do omdlenia."
+        },
+        {
+          "pytanie": "Kiedy nie wykonuje się drenażu jamy brzusznej?",
+          "poprawna": "Podczas ciąży i menstruacji",
+          "bledne": [
+            "Po treningu kończyn dolnych",
+            "Przy napiętych mięśniach karku",
+            "Przy uczuciu ciężkich nóg"
+          ],
+          "wyjasnienie": "Przeciwwskazaniem są też m.in. uchyłkowatość jelit, tętniak aorty brzusznej, epilepsja i znaczne zrosty pooperacyjne."
+        },
+        {
+          "pytanie": "Która choroba jest przeciwwskazaniem do drenażu jamy brzusznej?",
+          "poprawna": "Choroba Leśniowskiego-Crohna",
+          "bledne": [
+            "Choroba Osgooda-Schlattera",
+            "Choroba Scheuermanna",
+            "Choroba Dupuytrena"
+          ],
+          "wyjasnienie": "Choroba Leśniowskiego-Crohna to przewlekłe zapalenie przewodu pokarmowego. Pozostałe dotyczą kolana, kręgosłupa i ręki."
+        },
+        {
+          "pytanie": "Od jakiego wieku zaleca się konsultację z lekarzem przed drenażem limfatycznym?",
+          "poprawna": "Od 60. roku życia",
+          "bledne": [
+            "Od 18. roku życia",
+            "Od 30. roku życia",
+            "Od 40. roku życia"
+          ],
+          "wyjasnienie": "U osób starszych częściej występują choroby serca i naczyń, które mogą wykluczać zabieg."
+        },
+        {
+          "pytanie": "Na czym polega mechaniczny drenaż limfatyczny?",
+          "poprawna": "Powietrze wypełnia kolejne komory mankietu",
+          "bledne": [
+            "Prąd pobudza mięśnie kończyny do skurczu",
+            "Rolki przesuwają się po fałdzie skóry",
+            "Woda porusza gumową membranę aparatu"
+          ],
+          "wyjasnienie": "Kolejne komory uciskają obrzękniętą kończynę i przesuwają chłonkę w stronę tułowia."
+        },
+        {
+          "pytanie": "W jaki sposób drenaż limfatyczny wspiera odporność?",
+          "poprawna": "Przyspiesza transport limfocytów",
+          "bledne": [
+            "Zwiększa liczbę krwinek czerwonych",
+            "Podnosi temperaturę ciała",
+            "Pobudza wydzielanie insuliny"
+          ],
+          "wyjasnienie": "Limfocyty powstają m.in. w węzłach chłonnych i razem z limfą trafiają do krwi."
+        }
+      ]
+    }
+  ]
+}
